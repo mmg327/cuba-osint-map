@@ -8,7 +8,7 @@
   // Camera Presets
   const PRESETS = {
     theater: { center: [-79.6, 23.6], zoom: 5.5, pitch: 0, bearing: 0 },
-    havana: { center: [-82.355, 23.146], zoom: 13.4, pitch: 40, bearing: -14 },
+    havana: { center: [-82.344, 23.148], zoom: 13.2, pitch: 40, bearing: -14 },
     airspace: { center: [-79.8, 21.8], zoom: 5.9, pitch: 0, bearing: 0 },
     guantanamo: { center: [-75.15, 20.02], zoom: 9.8, pitch: 25, bearing: 0 },
   };
@@ -145,21 +145,46 @@
     tourTimer: null,
     interactionsBound: false,
     styleReady: false,
+    mobileSheet: 'peek',
   };
 
   // DOM helpers
   const $ = (sel) => document.querySelector(sel);
   const $$ = (sel) => Array.from(document.querySelectorAll(sel));
 
-  function getMapPadding(expectInspectorOpen = null) {
-    if (window.innerWidth <= 780) {
-      return { top: 64, bottom: 20, left: 16, right: 16 };
+  function isMobileViewport() {
+    return window.innerWidth <= 780;
+  }
+
+  function setMobileSheet(mode) {
+    if (!['peek', 'half', 'full'].includes(mode)) return;
+    state.mobileSheet = mode;
+    const sb = $('#sidebar');
+    if (sb) sb.setAttribute('data-sheet', mode);
+    const cta = $('#mobile-sheet-cta');
+    if (cta) {
+      cta.textContent =
+        mode === 'peek' ? 'Browse ▲' : mode === 'half' ? 'Expand ▲' : 'Map ▼';
     }
-    const sbOpen = !$('#sidebar')?.classList.contains('collapsed');
+  }
+
+  function getMapPadding(expectInspectorOpen = null) {
     const inspOpen =
       expectInspectorOpen !== null
         ? expectInspectorOpen
         : !$('#inspector')?.classList.contains('hidden');
+
+    if (isMobileViewport()) {
+      let bottomPad = 78;
+      if (inspOpen) {
+        bottomPad = Math.round(window.innerHeight * 0.58);
+      } else if (state.mobileSheet === 'half') {
+        bottomPad = Math.round(window.innerHeight * 0.54);
+      }
+      return { top: 108, bottom: bottomPad, left: 16, right: 16 };
+    }
+
+    const sbOpen = !$('#sidebar')?.classList.contains('collapsed');
     return {
       top: 76,
       bottom: 54,
@@ -282,6 +307,14 @@
     $('#stat-auto').textContent = m.counts?.automated_features ?? 0;
     $('#stat-wire').textContent = m.counts?.live_wire_items ?? 0;
     $('#stat-updated').textContent = formatUtcShort(m.last_refresh_utc);
+
+    const mobileSummary = $('#mobile-sheet-summary');
+    if (mobileSummary) {
+      const cur = m.counts?.curated_features ?? 0;
+      const auto = m.counts?.automated_features ?? 0;
+      const wire = m.counts?.live_wire_items ?? 0;
+      mobileSummary.innerHTML = `<strong>${cur}</strong> Verified · <strong>${auto}</strong> Auto · <strong>${wire}</strong> Wire`;
+    }
 
     const firms = m.sources?.nasa_firms;
     const firmsBadge = $('#firms-badge');
@@ -490,7 +523,8 @@
       btn.addEventListener('click', () => {
         const lon = Number(btn.getAttribute('data-lon'));
         const lat = Number(btn.getAttribute('data-lat'));
-        map.flyTo({ center: [lon, lat], zoom: 11.5, duration: 1100 });
+        if (isMobileViewport()) setMobileSheet('peek');
+        map.flyTo({ center: [lon, lat], zoom: 11.5, padding: getMapPadding(false), duration: 1100 });
       });
     });
   }
@@ -608,6 +642,7 @@
     `;
 
     inspector.classList.remove('hidden');
+    document.body.classList.add('inspector-open');
 
     if (coords) {
       const zoomBtn = $('#insp-zoom-btn');
@@ -954,15 +989,107 @@
         const p = PRESETS[key];
         if (!p) return;
         $$('.preset-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        if (isMobileViewport()) {
+          setMobileSheet('peek');
+          $('#inspector')?.classList.add('hidden');
+          document.body.classList.remove('inspector-open');
+        }
+        const mobileZoomDelta = !isMobileViewport()
+          ? 0
+          : key === 'theater'
+            ? -0.8
+            : key === 'airspace'
+              ? -0.9
+              : key === 'havana'
+                ? -0.5
+                : 0;
         map.flyTo({
           center: p.center,
-          zoom: p.zoom,
+          zoom: p.zoom + mobileZoomDelta,
           pitch: state.tilt3D ? Math.max(p.pitch, 48) : p.pitch,
           bearing: p.bearing,
-          padding: getMapPadding(),
+          padding: getMapPadding(false),
           duration: 1200,
         });
       });
+    });
+
+    // Mobile 3-State Bottom Sheet Tap & Vertical Swipe
+    const handleBar = $('#sheet-handle-bar');
+    if (handleBar) {
+      let touchStartY = null;
+      let swiped = false;
+
+      const cycleSheet = () => {
+        const next =
+          state.mobileSheet === 'peek'
+            ? 'half'
+            : state.mobileSheet === 'half'
+              ? 'full'
+              : 'peek';
+        setMobileSheet(next);
+      };
+
+      handleBar.addEventListener('click', () => {
+        if (swiped) {
+          swiped = false;
+          return;
+        }
+        cycleSheet();
+      });
+
+      handleBar.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          cycleSheet();
+        }
+      });
+
+      handleBar.addEventListener(
+        'touchstart',
+        (e) => {
+          touchStartY = e.touches[0].clientY;
+          swiped = false;
+        },
+        { passive: true }
+      );
+
+      handleBar.addEventListener(
+        'touchend',
+        (e) => {
+          if (touchStartY === null) return;
+          const dy = e.changedTouches[0].clientY - touchStartY;
+          touchStartY = null;
+          if (Math.abs(dy) < 28) return;
+          swiped = true;
+          if (dy < 0) {
+            // Swipe up -> expand
+            setMobileSheet(state.mobileSheet === 'peek' ? 'half' : 'full');
+          } else {
+            // Swipe down -> collapse
+            setMobileSheet(state.mobileSheet === 'full' ? 'half' : 'peek');
+          }
+        },
+        { passive: true }
+      );
+    }
+
+    // Swipe down on mobile detail sheet header to close
+    const inspEl = $('#inspector');
+    const inspHeader = inspEl?.querySelector('.inspector-header');
+    const inspGrab = inspEl?.querySelector('.inspector-grab');
+    [inspHeader, inspGrab].forEach((el) => {
+      if (!el) return;
+      let startY = null;
+      el.addEventListener('touchstart', (e) => { startY = e.touches[0].clientY; }, { passive: true });
+      el.addEventListener('touchend', (e) => {
+        if (startY === null) return;
+        const dy = e.changedTouches[0].clientY - startY;
+        startY = null;
+        if (dy > 40 && isMobileViewport()) {
+          closeInspector();
+        }
+      }, { passive: true });
     });
 
     // Basemap Switcher — toggle raster visibility in unified style (zero teardown)
@@ -1088,20 +1215,25 @@
     });
 
     // Close Inspector
-    $('#btn-close-inspector').addEventListener('click', () => {
+    function closeInspector() {
       $('#inspector').classList.add('hidden');
+      document.body.classList.remove('inspector-open');
       state.selectedId = null;
       renderIncidentList();
-    });
+    }
+
+    $('#btn-close-inspector').addEventListener('click', closeInspector);
   }
 
   // Boot
   bindUI();
+  setMobileSheet('peek');
   map.on('load', () => {
     state.styleReady = true;
+    const mobile = isMobileViewport();
     map.jumpTo({
-      center: PRESETS.theater.center,
-      zoom: PRESETS.theater.zoom,
+      center: mobile ? [-79.5, 22.8] : PRESETS.theater.center,
+      zoom: mobile ? 4.6 : PRESETS.theater.zoom,
       padding: getMapPadding(false),
     });
     loadAllData(false);
