@@ -1,0 +1,693 @@
+{
+  "type": "FeatureCollection",
+  "generated_utc": "2026-12-28T16:03:27Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "rss-a268d28a9edc",
+      "properties": {
+        "id": "rss-a268d28a9edc",
+        "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends attack and warns Havana not to retaliate – live",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T15:56:57Z",
+        "local_time_note": "Auto-ingested via The Guardian RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Guardian matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35799,
+          23.12532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gdelt-db021921650f",
+      "properties": {
+        "id": "gdelt-db021921650f",
+        "title": "From the 1898 occupation to Trump strike on Havana , a history of US - Cuba tensions",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T15:30:00Z",
+        "local_time_note": "Auto-ingested via GDELT Doc API",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from businesstimes.com.sg matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "businesstimes.com.sg",
+            "url": "https://www.businesstimes.com.sg/international/1898-occupation-trumps-strike-havana-history-us-cuba-tensions"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.38422,
+          23.10311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gdelt-31f02f3900a4",
+      "properties": {
+        "id": "gdelt-31f02f3900a4",
+        "title": "Trump says US hit Cuba in  precision strike ; Havana says military ready to repel attacks",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T15:30:00Z",
+        "local_time_note": "Auto-ingested via GDELT Doc API",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from businesstimes.com.sg matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "businesstimes.com.sg",
+            "url": "https://www.businesstimes.com.sg/international/global/trump-says-us-hit-cuba-precision-strike-havana-says-military-ready-repel-attacks"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35497,
+          23.1225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-673b04f5d6c8",
+      "properties": {
+        "id": "rss-673b04f5d6c8",
+        "title": "FAA Suspends U.S. Flights in Cuban Airspace After Havana Strikes",
+        "category": "airspace",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T14:55:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from ClashReport matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "ClashReport",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRlVzNUE2UC1rTXl5QW12cnZyU2JUdWEwcWlZV01XRFprTV9kRUgtZTJ1endfMG1NQWxiS2FRSXRaS1JCTzJhQWxaNDNlWW05bHR6WEcwQ3luTHB0Vm4wM2d0eWhHSS1DMnBkcXNVeTQ3SWE5QzhSdUFSU1A2TFZrV0lDaktXQ0xlZXZOUWwzOEdsQ091SXdXZEp4dFdWeHU5OHpWc0ZSak9xSHZxOUducFVjbE02a3VG?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35697,
+          23.12722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-f444c15e9270",
+      "properties": {
+        "id": "rss-f444c15e9270",
+        "title": "US strikes Cuba drone facility, Havana denies posing a threat",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T14:54:50Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from DW.com matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3RtMWt3LXpXMU9ERFJhbm5xSm8ydUtISXlUZGYzeGh6SXJqTTVlemZPdGpvb0x1VjVYSFcxNFlsQVNNbUZDZGl0Vmp2eDY5VXNPNEo5QVBuSlZGYUllR1hXUTNiSWo0Y2ZyUXNuQ3pvS24zMVREWXJoQ1YxM3Q2MWJDZTdoRUE5Y01vY0tZTG40X1AyMERsaWRUWEU?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3787,
+          23.11215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-78691fb2bc55",
+      "properties": {
+        "id": "rss-78691fb2bc55",
+        "title": "🚨 AFTERMATH IN CUBA: New images show damage at a Havana shipyard in Cuba following U.S. military strikes announced by President Trump.",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T14:33:41Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Facebook matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaWt6MU9wcnZ6VXp1aTJjREs2WDNiUThyYnkwVXVFU1N3eDJVWWh5SFMyVWx4MS1TeWJFcjkycUFOR2ZSTV94Z0RzNExFM3lJY0pSZVBORU9hM1N0SElUTXlEcHFMVGRTRFlYUHNZT3p0TFkxREhrdHVRZmFhX0lXcmtSTmVFT2dSbWRDekw5c29lTnEyMTZfdnFvcklzUEpoa2M2U0JaVV9iLXFmam1MbjJxSC03NTZJUUtiSDMyN0cxdWtoby03QUk3UUFNS0duQ01ZZFB4N0g?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.36143,
+          23.12448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-36b849aa0f62",
+      "properties": {
+        "id": "rss-36b849aa0f62",
+        "title": "U.S. F-35s Strike Cuban Drone Facilities in Havana, Officials Say",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T14:19:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from USNI News matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "USNI News",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0xGTVE1dmJyVVJORFd6M3hlUUhnSm5ZbDdKYzJBakthYzdrVEFHTzQ1cmpNWGRMNHhEWjlHRVc3cTFUZnZvVm9pYktJQzc4Nlg5NGJtV0hDVTZ2S1MwQkpDYjVQVGk0cllsWXQ0TUh2UF9ZVHc5NHpyX2psRXZKNzRqeTFqZ0RfTTRyT3VQanF0UFVoYS1hUEVXcnY?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.38321,
+          23.12386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-9dd501b8889f",
+      "properties": {
+        "id": "rss-9dd501b8889f",
+        "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T14:08:57Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from WSTM matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "WSTM",
+            "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPTUJlWEVpN2dYSEV5S1RqcmJnR2FWQnhZRlV0X1AxSjNTTXVibzlhMzJfRFE2Z053NEtCYlJlVThMamNoY2ZRaUdObEVyQUtwQUthajdfTHAyMTdHNlIxcXY4WThERS1WSWs4YV9lazZVNW9hMGFPenp5MkRsbFZkM1liNVRHNVF0UTd1RnU1MlI3Tk5CelNPWXB2U1RwRnlQRXZFcmYwck5ERGxhS1hOcGRac0cwTUlkNC11MnpESDlpUEtQVVd5b0kzeE40ODN3eDZyUEFNc0U1MmVKWlBEZjd2eW5QWjJFN0JFbHJRWmpWa0xRLV9Cc0tGbFZmVHZVNTlodjdnZXcwVTFwYmMtbUNNQXFSOExISnc1YUt5NzN2V0Q4QndEQUFtMUNwZmVOMXVpcDZnRUx3cG8?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.36171,
+          23.12502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-05000788c28e",
+      "properties": {
+        "id": "rss-05000788c28e",
+        "title": "Is it safe to travel to Cuba? Airspace restricted after Trump launches US strikes on Havana",
+        "category": "airspace",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T13:07:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Independent matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Independent",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0VjdllMWHFYWXhscTdUVmxWSE13aE5lN0dUMjRtS19Fb0twTldkLTJJZ1BQQUFRaUNFaEQwd1NTRUpkOTU1bThfSG1DaV9vUHhRSzBvMTFDMW1MRTRGcFNtYmR6aVJXY1htbDNSMjhFNGlVbGhhWGNZdExYMDJkbFc0bVNfRElpQWZ6dG1PMFFUU1RZRWdKeE95ZU0xMFBiXy16c3o4TGpBWmlwOXc?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35761,
+          23.1286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curated-us-embassy-shelter-diplomatic-rupture",
+      "properties": {
+        "id": "curated-us-embassy-shelter-diplomatic-rupture",
+        "title": "U.S. Embassy Havana Shelter-in-Place & Cuban Diplomatic Rupture",
+        "category": "diplomatic",
+        "verification": "advisory",
+        "is_curated": true,
+        "timestamp_utc": "2026-12-28T12:42:00Z",
+        "local_time_note": "07:42 EST Dec 28, 2026",
+        "location_name": "U.S. Embassy Havana, Malecón, Vedado, Havana",
+        "precision": "exact_facility",
+        "actors": [
+          "U.S. Embassy in Havana",
+          "Ministry of Foreign Affairs of Cuba (MINREX)"
+        ],
+        "summary": "The U.S. Embassy in Havana urged all American citizens in Cuba to shelter in place and remain out of visibility due to a complex and rapidly changing security environment, suspending routine consular services Dec 28–29 (and through the Jan 1 holiday). Cuban Foreign Minister Bruno Rodríguez announced Cuba is breaking diplomatic ties / ordering U.S. diplomats out and requested an emergency UN Security Council session.",
+        "counter_claim": "U.S. officials told CBS News the strike was localized with no further strikes currently planned, while both governments issued warnings against escalation.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "CNN / Boston 25 — U.S. Embassy Havana shelter-in-place advisory",
+            "url": "https://www.boston25news.com/news/trending/trump-says-us-has-launched-precision-military-strike-cuba/CGM2SATU6ZAZVOAYADKXXRWP5M/"
+          },
+          {
+            "name": "WLRN — Cuba orders U.S. diplomats out following Havana strikes",
+            "url": "https://www.wlrn.org/americas/2026-12-28/live-updates-cuba-us-strikes-drones-trump-havana"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3863,
+          23.1444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curated-post-strike-commercial-overflights",
+      "properties": {
+        "id": "curated-post-strike-commercial-overflights",
+        "title": "ADS-B OSINT: Commercial Overflights Observed Near Matanzas Immediately Post-Strike",
+        "category": "airspace",
+        "verification": "osint_tracked",
+        "is_curated": true,
+        "timestamp_utc": "2026-12-28T07:35:00Z",
+        "local_time_note": "02:35 EST Dec 28, 2026",
+        "location_name": "Western Cuba Air Corridor (Near Matanzas, FL350)",
+        "precision": "approximate_corridor",
+        "actors": [
+          "Commercial Aviation (ADS-B Tracked)"
+        ],
+        "summary": "Open-source flight tracking showed several U.S. commercial airliners still transiting Cuban airspace in the minutes immediately following President Trump's strike confirmation, including United UA-1703 (Panama City–Newark) at ~35,000 ft near Matanzas, as well as JetBlue B6-759 and United UA-278 crossing eastern Cuba before NOTAM rerouting cleared the corridor.",
+        "counter_claim": "FAA NOTAM A0059/26 subsequently barred U.S. civil aircraft from MUFH until 19:00 UTC.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Paddle Your Own Kanoo — U.S. Airlines Overflying Cuba After Strike",
+            "url": "https://www.paddleyourownkanoo.com/2026/12/28/u-s-airlines-still-overflying-cuba-after-president-trump-orders-precision-strike-on-island/"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5775,
+          23.0411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-a592be7dc433",
+      "properties": {
+        "id": "rss-a592be7dc433",
+        "title": "US-Cuba Tensions LIVE: Washington launches 'precision strike' on Havana, says weapons facility destroyed",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T07:33:58Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Firstpost matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Firstpost",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE81anY0a2VabGFhckd4V1ZWbExrR0dhaXJMd2xyd2kxQmoxZFQ5bU1qdUFURXlMT3VQeXZVRm9Pd2xGWWNNa3E5VzRtWE10XzNTamNyZGJhNFFVYjA0cV9TWS02bGxBal9zWko1UF9vLVlzR3J3cHMyeEdXem1YVHkyZW5XLTBQLXdUNGgxdUhHNFNqOTdCZTJwbzBHM1lkYmdRelg3U1d6MDJEVm9V0gGvAUFVX3lxTFBETzVqdjRrZVpsYWFyR3hXVlZsTGtHR2Fpckx3bHJ3aTFCajFkVDltTWp1QVRFeUxPdVB5dlVGb093bEZZY01rcTlXNG1YTXRfM1NqY3JkYmE0UVViMDRxX1NZLTZsbEFqX3NaSjVQX28tWXNHcndwczJ4R1d6bVhUeTJlblctMFAtd1Q0aDF1SEc0U2o5N0JlMnBvMEczWWRiZ1F6WDdTV3owMkRWb1U?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.38589,
+          23.10859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curated-havana-casablanca-strike",
+      "properties": {
+        "id": "curated-havana-casablanca-strike",
+        "title": "U.S. Airstrikes Hit Naval Shipyard & Military Facility (Casablanca, Port of Havana)",
+        "category": "strike",
+        "verification": "geolocated",
+        "is_curated": true,
+        "timestamp_utc": "2026-12-28T07:00:00Z",
+        "local_time_note": "02:00 EST (U.S. officials) / ~03:10 local time (Cuban government statement)",
+        "location_name": "Casablanca Ward, Regla Municipality, Port of Havana",
+        "precision": "district_facility",
+        "actors": [
+          "U.S. Southern Command (SOUTHCOM)",
+          "Cuban Revolutionary Armed Forces (FAR)"
+        ],
+        "summary": "U.S. President Donald Trump and Defense Secretary Pete Hegseth announced F-35 precision airstrikes led by SOUTHCOM targeting a naval shipyard and military facility in Havana Harbor. Trump stated 32 precision-guided munitions were used and U.S. officials told CBS News four warehouse units alleged to house aerial and amphibious/underwater attack drones were hit. CNN geolocated imagery to the northern Port of Havana while noting U.S. claims about the facility's military use could not be independently verified. An AFP journalist reported six explosions; AP photographed roof damage and military personnel inspecting the shipyard.",
+        "counter_claim": "Cuban President Miguel Díaz-Canel and Foreign Minister Bruno Rodríguez condemned the attack as unjustified, stated it hit a facility of the Revolutionary Armed Forces' business system in Casablanca (Regla) near a densely populated port area, reported one person injured and a small fire extinguished, and denied developing offensive weapons threatening the U.S.",
+        "casualties": "1 injured reported by Cuban government; no deaths reported as of Dec 28, 2026.",
+        "sources": [
+          {
+            "name": "CBS News — U.S. military launches strikes against Cuba",
+            "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+          },
+          {
+            "name": "The Guardian — Live updates on U.S. strike on Cuba",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+          },
+          {
+            "name": "AP / OPB — U.S. strikes Cuba naval shipyard",
+            "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+          },
+          {
+            "name": "Al Jazeera — U.S. launches strike on Cuba: What we know",
+            "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3418,
+          23.1489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curated-faa-easa-notam-mufh",
+      "properties": {
+        "id": "curated-faa-easa-notam-mufh",
+        "title": "FAA NOTAM A0059/26 & EASA CZIB-2026-10 Restrict Havana FIR (MUFH) Airspace",
+        "category": "airspace",
+        "verification": "advisory",
+        "is_curated": true,
+        "timestamp_utc": "2026-12-28T07:00:00Z",
+        "local_time_note": "FAA ban 07:00–19:00 UTC Dec 28; EASA advisory through Jan 4, 2027",
+        "location_name": "Havana Flight Information Region (MUFH), Cuba",
+        "precision": "fir_region",
+        "actors": [
+          "Federal Aviation Administration (FAA)",
+          "European Union Aviation Safety Agency (EASA)",
+          "UK & Canadian Aviation Authorities"
+        ],
+        "summary": "The FAA issued international NOTAM A0059/26 barring U.S. airlines, FAA-licensed pilots, and U.S.-registered civil aircraft from operating at all altitudes in the Havana FIR (MUFH) from 07:00 to 19:00 UTC on December 28, citing safety-of-flight risks from ongoing military activity. EASA issued conflict zone bulletin CZIB-2026-10 advising European carriers to avoid MUFH through January 4, 2027, citing risk of misidentification and air-defense weapon systems. Britain and Canada issued parallel avoidance advisories.",
+        "counter_claim": "Cuban airspace remained formally open to non-U.S. carriers, though Lufthansa Group halted overflights for at least 24 hours and U.S. carriers (American, Delta, Southwest) issued waivers or cancelled legs such as Southwest WN3952/WN3953 (Tampa–Havana).",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "AeroCorner — FAA Cuba Airspace Ban NOTAM A0059/26",
+            "url": "https://aerocorner.com/news/faa-cuba-airspace-ban-us-strike-december-28/"
+          },
+          {
+            "name": "Aviacionline — Flights cancelled & EASA CZIB-2026-10",
+            "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/flights-to-cuba-cancelled-and-rescheduled-after-a-us-military-operation-in-havana_a6b325d865854ea63b1483a85"
+          },
+          {
+            "name": "The Hindu — FAA, EASA, UK & Canada aviation advisories",
+            "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.5,
+          22.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curated-gtmo-training-cuban-defenses",
+      "properties": {
+        "id": "curated-gtmo-training-cuban-defenses",
+        "title": "U.S. Exercises at Guantánamo Bay & Reported Cuban Rocket Launcher Deployments",
+        "category": "posture",
+        "verification": "official_claim",
+        "is_curated": true,
+        "timestamp_utc": "2026-12-27T15:00:00Z",
+        "local_time_note": "Dec 22–27, 2026",
+        "location_name": "Guantánamo City / Naval Station Guantánamo Bay Area",
+        "precision": "municipal_area",
+        "actors": [
+          "U.S. Southern Command (GTMO)",
+          "Cuban Revolutionary Armed Forces (FAR)"
+        ],
+        "summary": "U.S. military sources confirmed to CBS News that American forces conducted maritime and amphibious training events near Naval Station Guantánamo Bay, including vessel seizures, personnel recovery, and casualty evacuation. Separately, residents of Guantánamo City told The Wall Street Journal on Dec 27 that Cuban troops positioned camouflaged rocket launchers roughly 16 km north of the U.S. base.",
+        "counter_claim": "Independent verification of specific Cuban launcher types/numbers near Guantánamo is unavailable; Cuba's military stated it updated national defense plans and deployed rocket launcher crews and snipers to municipalities.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "MiGFlug / WSJ & CBS summary — Guantánamo posture & Cuban deployments",
+            "url": "https://migflug.com/afterburner/us-military-build-up-near-cuba-sea-base-tankers-florida-2026/"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.153,
+          20.025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curated-cecil-field-deployments",
+      "properties": {
+        "id": "curated-cecil-field-deployments",
+        "title": "ADS-B OSINT: USAF Tankers & HC-130J Combat King II Arrivals at NAS Cecil Field",
+        "category": "posture",
+        "verification": "osint_tracked",
+        "is_curated": true,
+        "timestamp_utc": "2026-12-26T14:00:00Z",
+        "local_time_note": "Dec 26, 2026",
+        "location_name": "Cecil Airport / Former NAS Cecil Field, Jacksonville, Florida",
+        "precision": "exact_facility",
+        "actors": [
+          "U.S. Air Force"
+        ],
+        "summary": "Aviation OSINT tracking reported by The Aviationist logged USAF KC-135/KC-46 aerial refueling aircraft and HC-130J Combat King II combat search-and-rescue / personnel-recovery aircraft staging into Cecil Field in northeastern Florida two days before the Havana strike.",
+        "counter_claim": "Official tasking for the Jacksonville-area staging aircraft has not been publicly disclosed.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Aviationist — U.S. Military Assets Surge Closer to Cuba",
+            "url": "https://theaviationist.com/2026/12/26/u-s-military-assets-surge-closer-to-cuba-amid-rising-tensions/"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.8767,
+          30.2188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curated-macdill-tanker-surge",
+      "properties": {
+        "id": "curated-macdill-tanker-surge",
+        "title": "ADS-B OSINT: Surge of USAF KC-135 & KC-46 Aerial Tankers to MacDill AFB",
+        "category": "posture",
+        "verification": "osint_tracked",
+        "is_curated": true,
+        "timestamp_utc": "2026-12-26T02:00:00Z",
+        "local_time_note": "Dec 25–26, 2026 (pre-strike buildup)",
+        "location_name": "MacDill Air Force Base, Tampa, Florida",
+        "precision": "exact_facility",
+        "actors": [
+          "U.S. Air Force Air Mobility Command"
+        ],
+        "summary": "Open-source aviation trackers and ISS Global OSINT reporting documented between 16 and 22 U.S. Air Force KC-135 Stratotanker and KC-46 Pegasus refueling aircraft deploying from bases across the U.S. (including Fairchild and Travis) to Florida installations on December 25–26, with a major concentration landing at MacDill AFB.",
+        "counter_claim": "Neither the U.S. Air Force nor SOUTHCOM officially confirmed the exact number of tankers or linked the deployments to a specific operation prior to the Dec 28 strike.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Aviationist — Tanker deployments to MacDill AFB & Cecil Field",
+            "url": "https://theaviationist.com/2026/12/26/u-s-military-assets-surge-closer-to-cuba-amid-rising-tensions/"
+          },
+          {
+            "name": "ISS Global — OSINT Report: U.S. Military Posture & Cuba",
+            "url": "https://www.issglobal.co.uk/osint-reports/cuba-us-military-posture"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5212,
+          27.8493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curated-uss-hershel-ais-dark",
+      "properties": {
+        "id": "curated-uss-hershel-ais-dark",
+        "title": "AIS Signal Lost: USS Hershel 'Woody' Williams ~90 km From Guantánamo Bay",
+        "category": "naval",
+        "verification": "osint_tracked",
+        "is_curated": true,
+        "timestamp_utc": "2026-12-25T10:11:00Z",
+        "local_time_note": "06:11 Havana time Dec 25, 2026",
+        "location_name": "Windward Passage / ~90 km East of Guantánamo Bay",
+        "precision": "maritime_approximate",
+        "actors": [
+          "U.S. Navy (USS Hershel 'Woody' Williams, ESB-4)"
+        ],
+        "summary": "After rounding Cuba's eastern tip in the early hours of December 25, Al Jazeera's Sanad maritime tracking analysis observed USS Hershel 'Woody' Williams turning westward before its public AIS transponder ceased broadcasting at 10:11 UTC approximately 90 km (56 miles) from Naval Station Guantánamo Bay.",
+        "counter_claim": "U.S. Southern Command did not comment on operational ship locations or AIS emissions.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera Sanad — Tracking the U.S. warship spotted off Cuba",
+            "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.35,
+          19.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curated-uss-hershel-covarrubias",
+      "properties": {
+        "id": "curated-uss-hershel-covarrubias",
+        "title": "Sentinel-2 & Eyewitness Verification: USS Hershel 'Woody' Williams (ESB-4) Off North Coast",
+        "category": "naval",
+        "verification": "geolocated",
+        "is_curated": true,
+        "timestamp_utc": "2026-12-24T14:46:00Z",
+        "local_time_note": "10:46 Havana / 14:46 UTC Dec 24, 2026",
+        "location_name": "~12 km Offshore of Playa Covarrubias, Northern Coast of Cuba",
+        "precision": "maritime_verified",
+        "actors": [
+          "U.S. Navy (USS Hershel 'Woody' Williams, ESB-4)"
+        ],
+        "summary": "Passengers aboard the cruise ship MS Volendam filmed the Lewis B. Puller-class expeditionary sea base USS Hershel 'Woody' Williams roughly 12 km (7.5 miles) off Playa Covarrubias with helicopters on deck. Reuters verified the video and vessel identity, and Al Jazeera's Sanad agency corroborated the sighting with European Copernicus Sentinel-2 satellite imagery at 14:46 UTC.",
+        "counter_claim": "The Pentagon characterized regional movements as routine readiness and training. Open-source debate remained unresolved over whether helicopters on deck were USMC UH-1Y Venoms or 160th SOAR MH-60Ms; the latter claim is unconfirmed.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera Sanad — Sentinel-2 tracking of USS Hershel 'Woody' Williams",
+            "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba"
+          },
+          {
+            "name": "The Aviationist — U.S. Military Assets Surge Closer to Cuba",
+            "url": "https://theaviationist.com/2026/12/26/u-s-military-assets-surge-closer-to-cuba-amid-rising-tensions/"
+          },
+          {
+            "name": "MiGFlug / Reuters summary — Verification of Playa Covarrubias sighting",
+            "url": "https://migflug.com/afterburner/us-military-build-up-near-cuba-sea-base-tankers-florida-2026/"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.53,
+          21.425
+        ]
+      }
+    }
+  ]
+}

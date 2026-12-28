@@ -1,0 +1,103 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "mufh-havana-fir",
+      "properties": {
+        "layer_type": "airspace_fir",
+        "icao": "MUFH",
+        "name": "Havana Flight Information Region (MUFH)",
+        "notam": "FAA NOTAM A0059/26 & EASA CZIB-2026-10",
+        "status": "ACTIVE ADVISORY / RESTRICTED",
+        "effective_window": "FAA: 2026-12-28 07:00–19:00 UTC | EASA: through 2027-01-04",
+        "altitude": "ALL ALTITUDES (SFC – UNL)",
+        "summary": "Approximate operational footprint of the Havana FIR (MUFH) subject to FAA prohibition for U.S. civil operators (NOTAM A0059/26) and EASA conflict zone warning (CZIB-2026-10) following the Dec 28 Havana strikes."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-85.50, 24.00],
+            [-83.00, 24.00],
+            [-80.50, 24.00],
+            [-77.50, 23.00],
+            [-75.00, 22.00],
+            [-73.60, 20.60],
+            [-73.90, 19.60],
+            [-75.50, 19.00],
+            [-79.00, 19.00],
+            [-82.00, 19.30],
+            [-84.50, 20.20],
+            [-85.50, 21.80],
+            [-85.50, 24.00]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "casablanca-strike-footprint",
+      "properties": {
+        "layer_type": "strike_zone",
+        "name": "Casablanca–Regla Port of Havana Strike Area (Approx. Footprint)",
+        "notam": "Geolocated Sector (CNN / AP / Cuban Gov.)",
+        "status": "IMPACTED — 2026-12-28",
+        "effective_window": "Strike began ~07:00 UTC (02:00 EST)",
+        "altitude": "Surface / Maritime Industrial Sector",
+        "summary": "Approximate bounding sector of the Casablanca ward and northern Havana Harbor naval shipyard / military facility area targeted on Dec 28, 2026. Individual warehouse building IDs have not been officially released."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-82.3495, 23.1525],
+            [-82.3335, 23.1525],
+            [-82.3320, 23.1445],
+            [-82.3465, 23.1440],
+            [-82.3495, 23.1525]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "florida-havana-staging-corridor",
+      "properties": {
+        "layer_type": "posture_arc",
+        "name": "MacDill AFB → Havana Strike Corridor (Reference Bearing ~530 km)",
+        "status": "STAGING REFERENCE",
+        "summary": "Reference vector between MacDill AFB (where OSINT flight trackers logged a major USAF KC-135/KC-46 tanker surge on Dec 25–26) and Havana Harbor. Actual strike aircraft departure bases and flight paths have not been officially disclosed."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-82.5212, 27.8493],
+          [-82.4800, 26.2000],
+          [-82.4200, 24.6000],
+          [-82.3418, 23.1489]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "uss-hershel-observed-track",
+      "properties": {
+        "layer_type": "naval_track",
+        "name": "USS Hershel 'Woody' Williams (ESB-4) Observed Track (Dec 24–25)",
+        "status": "SANAD / REUTERS TRACKED",
+        "summary": "Approximate maritime transit from Sentinel-2 / Volendam sighting off Playa Covarrubias (Dec 24, 14:46 UTC) rounding eastern Cuba to last AIS signal ~90 km from Guantánamo Bay (Dec 25, 10:11 UTC)."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-76.5300, 21.4250],
+          [-75.5000, 21.2500],
+          [-74.3500, 20.6500],
+          [-73.9500, 20.1500],
+          [-74.3500, 19.8500]
+        ]
+      }
+    }
+  ]
+}
