@@ -33,7 +33,7 @@
     crossorigin="anonymous"
   ></script>
 
-  <link rel="stylesheet" href="./styles.css?v=3" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
 <body>
   <!-- Full-viewport MapLibre Canvas -->
@@ -270,6 +270,31 @@
     <div class="inspector-body" id="inspector-body"></div>
   </section>
 
+  <!-- Floating One-Tap Map Layer Toggles (Desktop & Mobile) -->
+  <div class="quick-layer-bar" id="quick-layer-bar" role="group" aria-label="Quick map layers">
+    <button
+      type="button"
+      class="quick-pill quick-pill--firms active"
+      id="btn-quick-firms"
+      aria-pressed="true"
+      title="Toggle NASA FIRMS 48h satellite thermal hotspots"
+    >
+      <span class="qp-dot qp-dot--firms" aria-hidden="true"></span>
+      <span>FIRMS</span>
+      <span class="qp-count" id="quick-firms-count">—</span>
+    </button>
+    <button
+      type="button"
+      class="quick-pill quick-pill--fir active"
+      id="btn-quick-fir"
+      aria-pressed="true"
+      title="Toggle Havana FIR (MUFH) airspace advisory zone"
+    >
+      <span class="qp-dot qp-dot--fir" aria-hidden="true"></span>
+      <span>MUFH</span>
+    </button>
+  </div>
+
   <!-- Bottom HUD: Legend & Cursor Telemetry -->
   <footer class="map-hud" aria-label="Map legend and coordinates">
     <div class="legend-bar" id="legend-bar">
@@ -284,6 +309,6 @@
     <div class="coord-readout" id="coord-readout">23.1489°N, 82.3418°W</div>
   </footer>
 
-  <script src="./app.js?v=3"></script>
+  <script src="./app.js?v=4"></script>
 </body>
 </html>

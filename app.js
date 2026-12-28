@@ -222,6 +222,7 @@
     state.mobileSheet = mode;
     const sb = $('#sidebar');
     if (sb) sb.setAttribute('data-sheet', mode);
+    document.body.classList.toggle('sheet-expanded', mode !== 'peek');
     const cta = $('#mobile-sheet-cta');
     if (cta) {
       cta.textContent =
@@ -229,22 +230,17 @@
     }
   }
 
+  // On mobile, NEVER apply persistent camera padding (persistent padding shifts
+  // MapLibre's zoom/pinch anchor away from your fingers). Instead, use
+  // frameCenterForMobile() to offset the target latitude cleanly above sheets.
   function getMapPadding(expectInspectorOpen = null) {
+    if (isMobileViewport()) {
+      return { top: 0, bottom: 0, left: 0, right: 0 };
+    }
     const inspOpen =
       expectInspectorOpen !== null
         ? expectInspectorOpen
         : !$('#inspector')?.classList.contains('hidden');
-
-    if (isMobileViewport()) {
-      let bottomPad = 78;
-      if (inspOpen) {
-        bottomPad = Math.round(window.innerHeight * 0.58);
-      } else if (state.mobileSheet === 'half') {
-        bottomPad = Math.round(window.innerHeight * 0.54);
-      }
-      return { top: 108, bottom: bottomPad, left: 16, right: 16 };
-    }
-
     const sbOpen = !$('#sidebar')?.classList.contains('collapsed');
     return {
       top: 76,
@@ -252,6 +248,29 @@
       left: sbOpen ? 378 : 20,
       right: inspOpen ? 416 : 64,
     };
+  }
+
+  function frameCenterForMobile(coords, targetZoom, shiftUpForBottomSheet = false) {
+    if (!isMobileViewport() || !shiftUpForBottomSheet || !coords) return coords;
+    const [lon, lat] = coords;
+    // Shift map center slightly south so the target sits cleanly in the upper
+    // visible half above the 58dvh detail sheet while keeping padding at 0.
+    const pxShift = Math.round(window.innerHeight * 0.24);
+    const degPerPx = (360 / (512 * Math.pow(2, targetZoom))) * Math.cos((lat * Math.PI) / 180);
+    return [lon, lat - pxShift * degPerPx];
+  }
+
+  function configureTouchInteractions() {
+    // Enable pinch-to-zoom around the exact two-finger midpoint (never 'center')
+    map.touchZoomRotate.enable();
+    if (state.tilt3D) {
+      map.touchZoomRotate.enableRotation();
+      if (map.touchPitch) map.touchPitch.enable();
+    } else {
+      // In 2D mode, disable competing two-finger twist & pitch so pinch-zoom is crisp
+      map.touchZoomRotate.disableRotation();
+      if (map.touchPitch) map.touchPitch.disable();
+    }
   }
 
   function escHtml(str) {
@@ -302,11 +321,12 @@
     pitch: 0,
     bearing: 0,
     maxPitch: 65,
-    attributionControl: true,
+    attributionControl: false,
   });
 
   map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'top-right');
   map.addControl(new maplibregl.ScaleControl({ maxWidth: 110, unit: 'metric' }), 'bottom-right');
+  map.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
 
   map.on('mousemove', (e) => {
     const el = $('#coord-readout');
@@ -379,6 +399,10 @@
 
     const firms = m.sources?.nasa_firms;
     const firmsBadge = $('#firms-badge');
+    const quickFirmsCount = $('#quick-firms-count');
+    if (quickFirmsCount && firms) {
+      quickFirmsCount.textContent = firms.status === 'ok' ? String(firms.count ?? 0) : '0';
+    }
     if (firmsBadge && firms) {
       firmsBadge.textContent =
         firms.status === 'ok'
@@ -599,13 +623,16 @@
     showInspector(p, coords);
 
     if (fly && coords) {
-      const targetZoom = p.category === 'strike' && p.is_curated ? 13.6 : p.category === 'airspace' ? 6.2 : 9.4;
+      const targetZoom = Math.max(
+        map.getZoom(),
+        p.category === 'strike' && p.is_curated ? 13.6 : p.category === 'airspace' ? 6.2 : 9.4
+      );
       map.flyTo({
-        center: coords,
-        zoom: Math.max(map.getZoom(), targetZoom),
-        pitch: state.tilt3D ? 48 : p.category === 'strike' && p.is_curated ? 35 : 0,
+        center: frameCenterForMobile(coords, targetZoom, true),
+        zoom: targetZoom,
+        pitch: state.tilt3D ? 56 : 0,
         padding: getMapPadding(true),
-        duration: 1200,
+        duration: 1100,
       });
     }
   }
@@ -709,7 +736,14 @@
       const zoomBtn = $('#insp-zoom-btn');
       if (zoomBtn) {
         zoomBtn.addEventListener('click', () => {
-          map.flyTo({ center: coords, zoom: 14.5, pitch: 45, padding: getMapPadding(true), duration: 1000 });
+          const z = 14.5;
+          map.flyTo({
+            center: frameCenterForMobile(coords, z, true),
+            zoom: z,
+            pitch: state.tilt3D ? 56 : 0,
+            padding: getMapPadding(true),
+            duration: 950,
+          });
         });
       }
       const copyBtn = $('#insp-copy-btn');
@@ -864,6 +898,35 @@
     if (!map.getSource('thermal')) {
       map.addSource('thermal', { type: 'geojson', data: state.thermalData });
       map.addLayer({
+        id: 'thermal-heat',
+        type: 'heatmap',
+        source: 'thermal',
+        maxzoom: 11,
+        paint: {
+          'heatmap-weight': [
+            'interpolate',
+            ['linear'],
+            ['coalesce', ['to-number', ['get', 'frp']], 1],
+            0, 0.35,
+            15, 0.8,
+            50, 1.0,
+          ],
+          'heatmap-intensity': ['interpolate', ['linear'], ['zoom'], 4, 0.85, 9, 1.5],
+          'heatmap-color': [
+            'interpolate',
+            ['linear'],
+            ['heatmap-density'],
+            0, 'rgba(255, 61, 0, 0)',
+            0.2, 'rgba(255, 87, 34, 0.35)',
+            0.5, 'rgba(255, 138, 0, 0.65)',
+            0.8, 'rgba(255, 196, 0, 0.82)',
+            1, 'rgba(255, 245, 157, 0.92)',
+          ],
+          'heatmap-radius': ['interpolate', ['linear'], ['zoom'], 4, 14, 9, 24],
+          'heatmap-opacity': ['interpolate', ['linear'], ['zoom'], 8.5, 0.78, 11, 0],
+        },
+      });
+      map.addLayer({
         id: 'thermal-glow',
         type: 'circle',
         source: 'thermal',
@@ -872,13 +935,13 @@
             'interpolate',
             ['linear'],
             ['coalesce', ['to-number', ['get', 'frp']], 1],
-            0, 7,
-            10, 11,
-            40, 16,
+            0, 8,
+            10, 12,
+            40, 17,
           ],
           'circle-color': '#ff3d00',
-          'circle-opacity': 0.22,
-          'circle-blur': 0.55,
+          'circle-opacity': 0.28,
+          'circle-blur': 0.5,
         },
       });
       map.addLayer({
@@ -890,14 +953,14 @@
             'interpolate',
             ['linear'],
             ['coalesce', ['to-number', ['get', 'frp']], 1],
-            0, 3.6,
-            10, 5.2,
-            40, 7.2,
+            0, 4.4,
+            10, 6.0,
+            40, 8.2,
           ],
           'circle-color': '#ff6d00',
-          'circle-opacity': 0.9,
-          'circle-stroke-width': 1.2,
-          'circle-stroke-color': '#ffe082',
+          'circle-opacity': 0.94,
+          'circle-stroke-width': 1.4,
+          'circle-stroke-color': '#fff3c4',
         },
       });
     } else {
@@ -1035,9 +1098,10 @@
         coords
       );
       if (coords) {
+        const z = Math.max(map.getZoom(), 11.2);
         map.flyTo({
-          center: coords,
-          zoom: Math.max(map.getZoom(), 11.2),
+          center: frameCenterForMobile(coords, z, true),
+          zoom: z,
           padding: getMapPadding(true),
           duration: 900,
         });
@@ -1057,6 +1121,23 @@
     });
   }
 
+  function syncQuickLayerButtons() {
+    const firmsBtn = $('#btn-quick-firms');
+    if (firmsBtn) {
+      firmsBtn.classList.toggle('active', state.layerVisibility.thermal);
+      firmsBtn.setAttribute('aria-pressed', String(state.layerVisibility.thermal));
+    }
+    const firBtn = $('#btn-quick-fir');
+    if (firBtn) {
+      firBtn.classList.toggle('active', state.layerVisibility.fir);
+      firBtn.setAttribute('aria-pressed', String(state.layerVisibility.fir));
+    }
+    const thermalCb = document.querySelector('[data-layer="thermal"]');
+    if (thermalCb) thermalCb.checked = state.layerVisibility.thermal;
+    const firCb = document.querySelector('[data-layer="fir"]');
+    if (firCb) firCb.checked = state.layerVisibility.fir;
+  }
+
   function applyLayerVisibility() {
     const setVis = (ids, visible) => {
       ids.forEach((id) => {
@@ -1073,8 +1154,9 @@
     setVis(['strike-zone-fill', 'strike-zone-outline'], state.layerVisibility.strike_zone);
     setVis(['strike-zone-3d'], state.layerVisibility.strike_zone && state.tilt3D);
     setVis(['posture-arcs', 'naval-tracks'], state.layerVisibility.vectors);
-    setVis(['thermal-glow', 'thermal-points'], state.layerVisibility.thermal);
+    setVis(['thermal-heat', 'thermal-glow', 'thermal-points'], state.layerVisibility.thermal);
     setVis(['terrain-hillshade', '3d-buildings'], show3D);
+    syncQuickLayerButtons();
 
     try {
       map.setTerrain(show3D ? { source: 'terrain-dem', exaggeration: 1.8 } : null);
@@ -1110,6 +1192,7 @@
     state.tilt3D = enabled;
     $('#btn-tilt')?.setAttribute('aria-pressed', String(enabled));
     applyLayerVisibility();
+    configureTouchInteractions();
     try {
       if (typeof map.setSky === 'function') {
         map.setSky(
@@ -1176,11 +1259,35 @@
 
   // UI Event Bindings
   function bindUI() {
-    // Toggle sidebar
+    // Toggle sidebar (desktop)
     $('#btn-toggle-sidebar').addEventListener('click', () => {
       const sb = $('#sidebar');
       const collapsed = sb.classList.toggle('collapsed');
+      document.body.classList.toggle('sidebar-collapsed', collapsed);
       $('#btn-toggle-sidebar').setAttribute('aria-expanded', String(!collapsed));
+    });
+
+    // One-Tap Floating Quick Layer Pills (FIRMS + MUFH)
+    $('#btn-quick-firms')?.addEventListener('click', () => {
+      const next = !state.layerVisibility.thermal;
+      state.layerVisibility.thermal = next;
+      applyLayerVisibility();
+      // If turning FIRMS ON while zoomed tightly into a single city, zoom out
+      // smoothly to Cuba so all 48h thermal detections across the island are visible.
+      if (next && map.getZoom() > 9.2) {
+        map.flyTo({
+          center: [-79.2, 21.6],
+          zoom: isMobileViewport() ? 5.1 : 6.3,
+          pitch: state.tilt3D ? 48 : 0,
+          padding: getMapPadding(false),
+          duration: 1000,
+        });
+      }
+    });
+
+    $('#btn-quick-fir')?.addEventListener('click', () => {
+      state.layerVisibility.fir = !state.layerVisibility.fir;
+      applyLayerVisibility();
     });
 
     // Camera Presets
@@ -1207,10 +1314,10 @@
         map.flyTo({
           center: p.center,
           zoom: p.zoom + mobileZoomDelta,
-          pitch: state.tilt3D ? Math.max(p.pitch, 48) : p.pitch,
-          bearing: p.bearing,
+          pitch: state.tilt3D ? Math.max(p.pitch, 54) : 0,
+          bearing: state.tilt3D ? p.bearing : 0,
           padding: getMapPadding(false),
-          duration: 1200,
+          duration: 1100,
         });
       });
     });
@@ -1426,10 +1533,14 @@
   setMobileSheet('peek');
   map.on('load', () => {
     state.styleReady = true;
+    configureTouchInteractions();
     const mobile = isMobileViewport();
+    if (mobile) {
+      document.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show');
+    }
     map.jumpTo({
-      center: mobile ? [-79.5, 22.8] : PRESETS.theater.center,
-      zoom: mobile ? 4.6 : PRESETS.theater.zoom,
+      center: mobile ? [-79.4, 21.9] : PRESETS.theater.center,
+      zoom: mobile ? 4.7 : PRESETS.theater.zoom,
       padding: getMapPadding(false),
     });
     loadAllData(false);

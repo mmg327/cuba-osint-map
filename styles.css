@@ -69,6 +69,11 @@ body {
   height: 100vh;
   height: 100dvh;
   background: var(--bg-canvas);
+  touch-action: none;
+}
+
+.maplibregl-canvas {
+  touch-action: none;
 }
 
 /* Override MapLibre control aesthetics to match dark tactical shell */
@@ -1103,6 +1108,82 @@ code {
   font-size: 12.5px;
 }
 
+/* Floating One-Tap Quick Layer Bar (FIRMS + MUFH) */
+.quick-layer-bar {
+  position: fixed;
+  left: calc(var(--sidebar-w) + 20px);
+  bottom: 48px;
+  z-index: 22;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  transition: left 220ms cubic-bezier(0.2, 0.8, 0.2, 1), opacity 180ms ease;
+}
+
+body.sidebar-collapsed .quick-layer-bar {
+  left: 12px;
+}
+
+.quick-pill {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: var(--surface-1);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-panel);
+  transition: all 140ms ease;
+}
+
+.quick-pill:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.quick-pill--firms.active {
+  background: rgba(255, 87, 34, 0.22);
+  border-color: rgba(255, 109, 0, 0.65);
+  color: #ffd8c2;
+}
+
+.quick-pill--fir.active {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: rgba(245, 158, 11, 0.55);
+  color: #fde68a;
+}
+
+.qp-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.qp-dot--firms {
+  background: #ff6d00;
+  box-shadow: 0 0 8px rgba(255, 109, 0, 0.85);
+}
+
+.qp-dot--fir {
+  background: #f59e0b;
+}
+
+.qp-count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.32);
+  color: inherit;
+}
+
 /* Desktop visibility defaults for mobile-only chrome */
 .title-short,
 .lbl-short,
@@ -1230,15 +1311,38 @@ code {
     text-align: center;
   }
 
-  /* MapLibre controls tucked cleanly between preset strip and peek sheet */
+  /* Larger, thumb-friendly MapLibre controls on mobile */
   .maplibregl-ctrl-top-right {
-    top: calc(max(8px, env(safe-area-inset-top)) + var(--topbar-h) + 48px) !important;
+    top: calc(max(8px, env(safe-area-inset-top)) + var(--topbar-h) + 50px) !important;
     right: 8px !important;
+  }
+
+  .maplibregl-ctrl-group button {
+    width: 38px !important;
+    height: 38px !important;
   }
 
   .maplibregl-ctrl-bottom-right {
     bottom: calc(74px + env(safe-area-inset-bottom)) !important;
     right: 8px !important;
+  }
+
+  /* One-tap FIRMS & MUFH toggles parked right above the mobile peek bar */
+  .quick-layer-bar {
+    left: 8px !important;
+    bottom: calc(74px + env(safe-area-inset-bottom));
+    gap: 6px;
+  }
+
+  .quick-pill {
+    padding: 7px 11px;
+    font-size: 12px;
+  }
+
+  body.inspector-open .quick-layer-bar,
+  body.sheet-expanded .quick-layer-bar {
+    opacity: 0;
+    pointer-events: none;
   }
 
   /* 3-State Native-Style Mobile Bottom Sheet */
