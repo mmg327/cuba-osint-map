@@ -1,6 +1,6 @@
 {
   "project": "Cuba OSINT Situation Map",
-  "last_refresh_utc": "2026-12-28T16:23:18Z",
+  "last_refresh_utc": "2026-12-28T16:26:31Z",
   "curated_updated_utc": "2026-12-28T15:55:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
@@ -26,9 +26,9 @@
   },
   "sources": {
     "gdelt_doc": {
-      "status": "ok",
-      "count": 3,
-      "error": null
+      "status": "error",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "gdelt_geo": {
       "status": "error",
@@ -37,7 +37,7 @@
     },
     "google_news_rss": {
       "status": "ok",
-      "count": 42,
+      "count": 43,
       "error": null
     },
     "nasa_firms": {

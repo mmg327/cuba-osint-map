@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T16:23:18Z",
+  "generated_utc": "2026-12-28T16:26:31Z",
   "count": 49,
   "items": [
     {
@@ -145,21 +145,6 @@
       "category": "strike",
       "location_name": null,
       "coordinates": null
-    },
-    {
-      "id": "rss-9dd501b8889f",
-      "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNeFFWSXBSVlU5VkVZRjc5dzBNd0pETTFIZ0lRblJYWDRTTm8zTHNoNVVDVGRER096YVZDcHJkLUZkNXVHdDh1SWhDT0EwVG55MG5Kc21zbExKV2VlT3FSS2NDR2JwV3VjWG9XNUtDV1h0Skk5bkRvOEdNV0h4bW5nRGVlLVU2aTFrVk9hUEkwbFpsT1dabW9lYzFFd1lzbktBelR1a0piOVJxaHQ2U3dxbjc0ekNGd1BGaDJGczVoSkFJTXJ3eE1LYzAzTVdJUktla3p3cGxPWEZhS1FFcHg2bEwweWJDNlR6TkUxY1lrTGJJNm42NVV4OUtGb1poSTItWU9DcXdIWEw4UGVabDJ3eXppaUNmek9qQ0lEclRUZGI5RURLN1B5MV9Tcjg0eWoxTzJvZDVxNA?oc=5",
-      "source": "KRXI2",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T15:13:21Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
     },
     {
       "id": "rss-7c1fda70d9fb",
@@ -309,6 +294,21 @@
       "source": "USNI News",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-28T14:19:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
+      "id": "rss-9dd501b8889f",
+      "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaE1kQWVGNW1lQXd6YUNQM254aWU0Z25KS0NibXo3NXpLR1pjTC1rcTdtdEY5WjV3bnNuS0VxT0YxOHIxQ3hpRUpWYy1tTXlhZENoTGpSQVM5azY5UkMwQ2dfV19NamE0T291YzQwNXNmR3pJTGVEWWtpaU5EVFk1ZGlOSFFCUWdyTUpiNXkxNFZpcWxxdHJPQnpyV0daVkQwdVZ4QTZMNHlDTzZEa2hjN1JCTUJKbzJCcU4xSVc1MkZiLTlfUWZkMkxtQ1lqZXMwbThhRHNzaGZOSnBJcXFMX0NyUHRSelJxR3JhaFEwckF0eVFQSTFrUnBMaW9MRUtScVkta3A4QVdkZlFlWmhUTkFNdFZ2dw?oc=5",
+      "source": "WPDE",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-28T14:13:04Z",
       "language": "English",
       "category": "strike",
       "location_name": "Havana (Citywide / Unspecified)",
