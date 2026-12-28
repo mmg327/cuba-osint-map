@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-28T16:15:50Z",
-  "count": 48,
+  "generated_utc": "2026-12-28T16:23:18Z",
+  "count": 49,
   "items": [
     {
       "id": "rss-a268d28a9edc",
@@ -33,6 +33,42 @@
       ]
     },
     {
+      "id": "gdelt-6e9acb671901",
+      "title": "US strike on Cuba a  clear breach of international law , Catherine Connolly says",
+      "url": "https://www.impartialreporter.com/news/national/26849817.us-strike-cuba-clear-breach-international-law-catherine-connolly-says/",
+      "source": "impartialreporter.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-28T16:00:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "gdelt-7a578229961e",
+      "title": "UK  concerned  after Donald Trump launches strike against Cuba",
+      "url": "https://www.peeblesshirenews.com/news/national/26849718.uk-concerned-donald-trump-launches-strike-cuba/",
+      "source": "peeblesshirenews.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-28T16:00:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "gdelt-abe6376d9fe5",
+      "title": "US strikes Cuba military shipyard as Trump cites alleged drone program",
+      "url": "https://www.dakotanewsnow.com/2026/12/28/heres-what-know-about-us-military-strikes-cuba/",
+      "source": "dakotanewsnow.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-28T16:00:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
       "id": "rss-cebfbf4e8c11",
       "title": "US strike on Cuba generates important airspace restrictions in the region",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pYlZjenNkQzJLS1BXYlpqLUlYc1VLb1QxQmhObEhLWWhRaVNiNGV1OVgyRXhoTzlxa2ZlM1Zvck5fMFRsbGhKV08teEEzZEl4LVBrbGdaRTJaV1BOcUhscFZ1bWUxbzdOX0NQcUJwdl9uQXFPQ2pZ?oc=5",
@@ -45,34 +81,10 @@
       "coordinates": null
     },
     {
-      "id": "gdelt-77024f8c9428",
-      "title": "US strike on Cuba a  clear breach of international law , Catherine Connolly says",
-      "url": "https://www.basingstokegazette.co.uk/news/national/26849817.us-strike-cuba-clear-breach-international-law-catherine-connolly-says/",
-      "source": "basingstokegazette.co.uk",
-      "feed": "GDELT Doc API",
-      "timestamp_utc": "2026-12-28T15:30:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
       "id": "gdelt-e6621a1cf4d5",
       "title": "US military launches strikes against Cuba",
       "url": "https://www.voanews.com/a/us-military-launches-strikes-against-cuba/8240837.html",
       "source": "voanews.com",
-      "feed": "GDELT Doc API",
-      "timestamp_utc": "2026-12-28T15:30:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "gdelt-4ac8a1197232",
-      "title": "UK  concerned  after Donald Trump launches strike against Cuba",
-      "url": "https://www.surreycomet.co.uk/news/national/26849718.uk-concerned-donald-trump-launches-strike-cuba/",
-      "source": "surreycomet.co.uk",
       "feed": "GDELT Doc API",
       "timestamp_utc": "2026-12-28T15:30:00Z",
       "language": "English",
@@ -443,7 +455,7 @@
     {
       "id": "rss-fbb29abb9b61",
       "title": "Skies over Cuba empty after US strikes, airspace bans",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNlR4aDhUd1V3RUk3Y3puQ0ZPU2EtTU5NcVZhTll4V1Q3ZjlZcm1lUnpGTUdWblFOVkM0djZ3d29NMlhMTVZKVWtHTFdTTVlhQ1RFQXJBdWxYelcxdF90TkxSaFlzcVVoWEZUSGNTWWV2aTRjOHJqTGxmNmdtSDBjdHNfd3NKYTJyaXFjOHhqdENGd3RuU3NLTGlzYzF6em1qUnRySF9Kd0s?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcHF0TVQ2NlJjTE82YVZHaE0tMFB3N0hkanBnemU3NUNIcjFMeUc1ZkRTTGZpQzVuYWJkMTktaWtzZlA5VnEwYVgyMFdSN0pkTnZseE1SMzJOT0J3VTRlQkduOWFBYWZ1aGl4MnRFRHFWQjdIcDV0MzB4bG84R29xTl94alBDV2l4VFdrVHZ2N1A?oc=5",
       "source": "The Straits Times",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-28T12:11:00Z",
