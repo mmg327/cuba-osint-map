@@ -181,7 +181,6 @@
     tilt3D: false,
     eventsData: null,
     airspaceData: null,
-    thermalData: null,
     feedData: null,
     metaData: null,
     customGeoJSON: null,
@@ -190,8 +189,6 @@
       category: 'all',
       search: '',
       showAuto: true,
-      firmsFilter: 'all',
-      firmsSort: 'newest',
     },
     layerVisibility: {
       curated: true,
@@ -199,7 +196,6 @@
       fir: true,
       strike_zone: true,
       vectors: true,
-      thermal: true,
       buildings3d: true,
     },
     pulseMarkers: [],
@@ -346,19 +342,15 @@
 
     const bust = `?t=${Date.now()}`;
     try {
-      const [eventsRes, airspaceRes, thermalRes, feedRes, metaRes] = await Promise.all([
+      const [eventsRes, airspaceRes, feedRes, metaRes] = await Promise.all([
         fetch(`./data/events.geojson${bust}`),
         fetch(`./data/airspace.geojson${bust}`),
-        fetch(`./data/thermal.geojson${bust}`).catch(() => null),
         fetch(`./data/feed.json${bust}`),
         fetch(`./data/meta.json${bust}`),
       ]);
 
       state.eventsData = await eventsRes.json();
       state.airspaceData = await airspaceRes.json();
-      state.thermalData = thermalRes && thermalRes.ok
-        ? await thermalRes.json()
-        : { type: 'FeatureCollection', features: [] };
       state.feedData = await feedRes.json();
       state.metaData = await metaRes.json();
 
@@ -370,7 +362,6 @@
 
       updateTelemetry();
       renderIncidentList();
-      renderFirmsList();
       renderTimelineList();
       renderLiveWire();
       syncMapSourcesAndLayers(true);
@@ -400,21 +391,6 @@
       mobileSummary.innerHTML = `<strong>${cur}</strong> Verified · <strong>${auto}</strong> Auto · <strong>${wire}</strong> Wire`;
     }
 
-    const firms = m.sources?.nasa_firms;
-    const firmsBadge = $('#firms-badge');
-    const quickFirmsCount = $('#quick-firms-count');
-    if (quickFirmsCount && firms) {
-      quickFirmsCount.textContent = firms.status === 'ok' ? String(firms.count ?? 0) : '0';
-    }
-    if (firmsBadge && firms) {
-      firmsBadge.textContent =
-        firms.status === 'ok'
-          ? `(${firms.count} hotspots)`
-          : firms.status === 'unconfigured'
-            ? '(requires MAP_KEY)'
-            : '(unavailable)';
-    }
-
     // Health badges on Live Wire tab
     const healthWrap = $('#health-badges');
     if (healthWrap && m.sources) {
@@ -422,7 +398,6 @@
         google_news_rss: 'News/OSINT RSS',
         gdelt_doc: 'GDELT Doc',
         gdelt_geo: 'GDELT Geo',
-        nasa_firms: 'NASA FIRMS',
       };
       healthWrap.innerHTML = Object.entries(m.sources)
         .map(([k, v]) => {
@@ -499,142 +474,6 @@
         const id = btn.getAttribute('data-event-id');
         const feat = (state.eventsData?.features || []).find((x) => x.properties.id === id);
         if (feat) selectFeature(feat, { fly: true });
-      });
-    });
-  }
-
-  function getFilteredThermalFeatures() {
-    const all = state.thermalData?.features || [];
-    const mode = state.filters.firmsFilter;
-    const filtered = all.filter((f) => {
-      const p = f.properties || {};
-      if (mode === 'recent24' && !p.is_recent_24h) return false;
-      if (mode === 'night' && p.daynight !== 'Night') return false;
-      if (mode === 'highfrp' && Number(p.frp || 0) < 5) return false;
-      return true;
-    });
-
-    const sortBy = state.filters.firmsSort;
-    return filtered.slice().sort((a, b) => {
-      const pa = a.properties || {};
-      const pb = b.properties || {};
-      if (sortBy === 'nearest') {
-        return Number(pa.distance_havana_km ?? 9999) - Number(pb.distance_havana_km ?? 9999);
-      }
-      if (sortBy === 'frp') {
-        return Number(pb.frp ?? 0) - Number(pa.frp ?? 0);
-      }
-      return (pb.timestamp_utc || '').localeCompare(pa.timestamp_utc || '');
-    });
-  }
-
-  function thermalCentroidsGeoJSON(pixelFeatures) {
-    return {
-      type: 'FeatureCollection',
-      features: pixelFeatures
-        .filter((f) => f.properties?.centroid_lon != null && f.properties?.centroid_lat != null)
-        .map((f) => ({
-          type: 'Feature',
-          id: f.id,
-          properties: f.properties,
-          geometry: {
-            type: 'Point',
-            coordinates: [Number(f.properties.centroid_lon), Number(f.properties.centroid_lat)],
-          },
-        })),
-    };
-  }
-
-  function inspectThermalPixel(feat, { fly = true } = {}) {
-    const tp = feat.properties || {};
-    const coords =
-      tp.centroid_lon != null && tp.centroid_lat != null
-        ? [Number(tp.centroid_lon), Number(tp.centroid_lat)]
-        : feat.geometry?.type === 'Point'
-          ? feat.geometry.coordinates
-          : null;
-
-    if (!state.layerVisibility.thermal) {
-      state.layerVisibility.thermal = true;
-      applyLayerVisibility();
-    }
-
-    const sizeStr = tp.scan_m && tp.track_m ? `${tp.scan_m} m × ${tp.track_m} m` : '375 m nominal';
-    const distStr = tp.distance_havana_km != null ? `${tp.distance_havana_km} km from Havana Harbor` : 'Cuba';
-
-    showInspector(
-      {
-        title: `FIRMS Pixel Footprint (${tp.sensor || tp.satellite || 'VIIRS'})`,
-        category: 'thermal',
-        status: `${tp.is_recent_24h ? '<24h' : '24–48h'} · ${tp.daynight || 'Pass'}`,
-        timestamp_utc: tp.timestamp_utc,
-        location_name: `${distStr} · Confidence: ${tp.confidence || 'nominal'}`,
-        altitude: `Pixel: ${sizeStr} · FRP: ${tp.frp ?? '—'} MW · ${tp.brightness_k || '—'} K`,
-        summary: `Actual ground-projected satellite pixel footprint (${sizeStr}, rotated to orbital track) detected by ${tp.sensor || 'NASA FIRMS'} during a ${tp.daynight || ''} overpass with Fire Radiative Power of ${tp.frp ?? '—'} MW.`,
-        counter_claim: 'NASA FIRMS detects thermal anomalies including agricultural burning, industrial sites, and wildfires as well as fires from strikes. Switch to Satellite basemap to inspect the exact ground terrain inside this pixel rectangle.',
-        sources: [
-          {
-            name: 'NASA FIRMS Active Fire Data (Central America & Caribbean)',
-            url: 'https://firms.modaps.eosdis.nasa.gov/active_fire/',
-          },
-          {
-            name: 'Raw Cuba thermal.geojson Pixel Polygons',
-            url: './data/thermal.geojson',
-          },
-        ],
-      },
-      coords
-    );
-
-    if (fly && coords) {
-      const targetZoom = 14.3;
-      map.flyTo({
-        center: frameCenterForMobile(coords, targetZoom, true),
-        zoom: targetZoom,
-        pitch: state.tilt3D ? 56 : 0,
-        padding: getMapPadding(true),
-        duration: 1050,
-      });
-    }
-  }
-
-  function renderFirmsList() {
-    const container = $('#firms-list');
-    if (!container) return;
-    const items = getFilteredThermalFeatures();
-    if (!items.length) {
-      container.innerHTML = `<div class="empty-state">No NASA FIRMS satellite pixels match this filter.</div>`;
-      return;
-    }
-
-    container.innerHTML = items
-      .map((f) => {
-        const p = f.properties || {};
-        const recencyBadge = p.is_recent_24h ? 'badge--strike' : 'badge--thermal';
-        const recencyText = p.is_recent_24h ? '<24h' : '24–48h';
-        const pixelDim = p.scan_m && p.track_m ? `${p.scan_m}×${p.track_m}m` : '375m';
-        return `
-          <button type="button" class="event-card" data-firms-id="${escHtml(p.id)}">
-            <div class="card-meta">
-              <div class="card-badges">
-                <span class="badge ${recencyBadge}">${recencyText}</span>
-                <span class="badge badge--thermal">${escHtml(p.sensor || 'VIIRS')}</span>
-                <span class="badge badge--official_claim">${escHtml(p.daynight || 'Pass')}</span>
-              </div>
-              <span class="card-time">${escHtml(formatUtcShort(p.timestamp_utc))}</span>
-            </div>
-            <h3 class="card-title">Pixel ${escHtml(pixelDim)} · FRP ${escHtml(p.frp ?? '—')} MW</h3>
-            <div class="card-loc">${escHtml(p.distance_havana_km != null ? `${p.distance_havana_km} km from Havana` : 'Cuba')} · ${escHtml(p.brightness_k || '—')} K · Tap to inspect pixel</div>
-          </button>
-        `;
-      })
-      .join('');
-
-    container.querySelectorAll('.event-card').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const id = btn.getAttribute('data-firms-id');
-        const feat = (state.thermalData?.features || []).find((x) => x.properties?.id === id);
-        if (feat) inspectThermalPixel(feat, { fly: true });
       });
     });
   }
@@ -1033,122 +872,7 @@
       map.getSource('airspace').setData(state.airspaceData);
     }
 
-    // 2. NASA FIRMS True-Scale Satellite Pixel Footprints (Polygon) + Low-Zoom Centroids
-    const thermalPixelsFC = {
-      type: 'FeatureCollection',
-      features: getFilteredThermalFeatures(),
-    };
-    const thermalCentroidsFC = thermalCentroidsGeoJSON(thermalPixelsFC.features);
-
-    if (!map.getSource('thermal')) {
-      map.addSource('thermal', { type: 'geojson', data: thermalPixelsFC });
-      map.addSource('thermal-centroids', { type: 'geojson', data: thermalCentroidsFC });
-
-      // True-scale VIIRS / MODIS pixel footprint fill (color-coded by recency)
-      map.addLayer({
-        id: 'thermal-pixel-fill',
-        type: 'fill',
-        source: 'thermal',
-        paint: {
-          'fill-color': [
-            'case',
-            ['==', ['get', 'is_recent_24h'], true],
-            '#ff2d20',
-            '#ff8c00',
-          ],
-          'fill-opacity': [
-            'interpolate',
-            ['linear'],
-            ['zoom'],
-            8, 0.30,
-            12, 0.44,
-            15, 0.36,
-          ],
-        },
-      });
-
-      // Razor-sharp satellite pixel footprint border
-      map.addLayer({
-        id: 'thermal-pixel-outline',
-        type: 'line',
-        source: 'thermal',
-        paint: {
-          'line-color': [
-            'case',
-            ['==', ['get', 'is_recent_24h'], true],
-            '#ffea70',
-            '#ffb347',
-          ],
-          'line-width': [
-            'interpolate',
-            ['linear'],
-            ['zoom'],
-            8, 1.0,
-            12, 1.8,
-            15, 2.5,
-          ],
-          'line-opacity': 0.95,
-        },
-      });
-
-      // 3D FRP-scaled thermal pixel column when 3D View is active
-      map.addLayer({
-        id: 'thermal-pixel-3d',
-        type: 'fill-extrusion',
-        source: 'thermal',
-        layout: { visibility: 'none' },
-        paint: {
-          'fill-extrusion-color': [
-            'case',
-            ['==', ['get', 'is_recent_24h'], true],
-            '#ff2d20',
-            '#ff7b00',
-          ],
-          'fill-extrusion-height': [
-            '+',
-            35,
-            ['*', ['min', ['coalesce', ['to-number', ['get', 'frp']], 2], 40], 10],
-          ],
-          'fill-extrusion-base': 0,
-          'fill-extrusion-opacity': 0.65,
-        },
-      });
-
-      // Low-zoom regional indicator dots (fade out cleanly as actual pixel polygons become visible)
-      map.addLayer({
-        id: 'thermal-centroid-dots',
-        type: 'circle',
-        source: 'thermal-centroids',
-        maxzoom: 11.4,
-        paint: {
-          'circle-radius': [
-            'interpolate',
-            ['linear'],
-            ['coalesce', ['to-number', ['get', 'frp']], 1],
-            0, 4.2,
-            10, 5.8,
-            35, 7.6,
-          ],
-          'circle-color': [
-            'case',
-            ['==', ['get', 'is_recent_24h'], true],
-            '#ff2d20',
-            '#ff8c00',
-          ],
-          'circle-opacity': ['interpolate', ['linear'], ['zoom'], 9.6, 0.9, 11.3, 0],
-          'circle-stroke-width': 1.2,
-          'circle-stroke-color': '#fff3c4',
-          'circle-stroke-opacity': ['interpolate', ['linear'], ['zoom'], 9.6, 0.9, 11.3, 0],
-        },
-      });
-    } else {
-      map.getSource('thermal').setData(thermalPixelsFC);
-      if (map.getSource('thermal-centroids')) {
-        map.getSource('thermal-centroids').setData(thermalCentroidsFC);
-      }
-    }
-
-    // 3. OSINT Events Source
+    // 2. OSINT Events Source
     if (!map.getSource('events')) {
       map.addSource('events', { type: 'geojson', data: filteredGeoJSON });
 
@@ -1213,7 +937,7 @@
       map.getSource('events').setData(filteredGeoJSON);
     }
 
-    // 4. Optional Local Custom GeoJSON Overlay
+    // 3. Optional Local Custom GeoJSON Overlay
     if (state.customGeoJSON) {
       addOrUpdateCustomOverlay(state.customGeoJSON);
     }
@@ -1244,37 +968,11 @@
       });
     });
 
-    // Clickable NASA FIRMS True-Scale Pixel Polygons & Low-Zoom Centroid Dots
-    ['thermal-pixel-fill', 'thermal-centroid-dots'].forEach((layerId) => {
-      map.on('mouseenter', layerId, () => {
-        map.getCanvas().style.cursor = 'pointer';
-      });
-      map.on('mouseleave', layerId, () => {
-        map.getCanvas().style.cursor = '';
-      });
-      map.on('click', layerId, (e) => {
-        const eventHits = map.queryRenderedFeatures(e.point, {
-          layers: ['events-curated-core', 'events-auto-ring'].filter((id) => map.getLayer(id)),
-        });
-        if (eventHits.length || !e.features || !e.features.length) return;
-        const clicked = e.features[0];
-        const id = clicked.properties?.id;
-        const fullFeat =
-          (state.thermalData?.features || []).find((f) => f.properties?.id === id) || clicked;
-        inspectThermalPixel(fullFeat, { fly: true });
-      });
-    });
-
     const clickablePolyLayers = ['strike-zone-fill', 'fir-fill'];
     clickablePolyLayers.forEach((layerId) => {
       map.on('click', layerId, (e) => {
         const pointHits = map.queryRenderedFeatures(e.point, {
-          layers: [
-            'events-curated-core',
-            'events-auto-ring',
-            'thermal-pixel-fill',
-            'thermal-centroid-dots',
-          ].filter((id) => map.getLayer(id)),
+          layers: ['events-curated-core', 'events-auto-ring'].filter((id) => map.getLayer(id)),
         });
         if (pointHits.length) return;
         if (!e.features || !e.features.length) return;
@@ -1284,18 +982,11 @@
   }
 
   function syncQuickLayerButtons() {
-    const firmsBtn = $('#btn-quick-firms');
-    if (firmsBtn) {
-      firmsBtn.classList.toggle('active', state.layerVisibility.thermal);
-      firmsBtn.setAttribute('aria-pressed', String(state.layerVisibility.thermal));
-    }
     const firBtn = $('#btn-quick-fir');
     if (firBtn) {
       firBtn.classList.toggle('active', state.layerVisibility.fir);
       firBtn.setAttribute('aria-pressed', String(state.layerVisibility.fir));
     }
-    const thermalCb = document.querySelector('[data-layer="thermal"]');
-    if (thermalCb) thermalCb.checked = state.layerVisibility.thermal;
     const firCb = document.querySelector('[data-layer="fir"]');
     if (firCb) firCb.checked = state.layerVisibility.fir;
   }
@@ -1316,8 +1007,6 @@
     setVis(['strike-zone-fill', 'strike-zone-outline'], state.layerVisibility.strike_zone);
     setVis(['strike-zone-3d'], state.layerVisibility.strike_zone && state.tilt3D);
     setVis(['posture-arcs', 'naval-tracks'], state.layerVisibility.vectors);
-    setVis(['thermal-pixel-fill', 'thermal-pixel-outline', 'thermal-centroid-dots'], state.layerVisibility.thermal);
-    setVis(['thermal-pixel-3d'], state.layerVisibility.thermal && state.tilt3D);
     setVis(['terrain-hillshade', '3d-buildings'], show3D);
     syncQuickLayerButtons();
 
@@ -1430,24 +1119,7 @@
       $('#btn-toggle-sidebar').setAttribute('aria-expanded', String(!collapsed));
     });
 
-    // One-Tap Floating Quick Layer Pills (FIRMS + MUFH)
-    $('#btn-quick-firms')?.addEventListener('click', () => {
-      const next = !state.layerVisibility.thermal;
-      state.layerVisibility.thermal = next;
-      applyLayerVisibility();
-      // If turning FIRMS ON while zoomed tightly into a single city, zoom out
-      // smoothly to Cuba so all 48h thermal detections across the island are visible.
-      if (next && map.getZoom() > 9.2) {
-        map.flyTo({
-          center: [-79.2, 21.6],
-          zoom: isMobileViewport() ? 5.1 : 6.3,
-          pitch: state.tilt3D ? 48 : 0,
-          padding: getMapPadding(false),
-          duration: 1000,
-        });
-      }
-    });
-
+    // One-Tap Floating Quick Layer Pill (MUFH)
     $('#btn-quick-fir')?.addEventListener('click', () => {
       state.layerVisibility.fir = !state.layerVisibility.fir;
       applyLayerVisibility();
@@ -1626,24 +1298,6 @@
       state.filters.showAuto = e.target.checked;
       renderIncidentList();
       syncMapSourcesAndLayers(true);
-    });
-
-    // FIRMS Pixel Tab Filters & Sort
-    $$('#firms-filter-chips .chip').forEach((chip) => {
-      chip.addEventListener('click', () => {
-        state.filters.firmsFilter = chip.getAttribute('data-firms-filter');
-        $$('#firms-filter-chips .chip').forEach((c) => c.classList.toggle('active', c === chip));
-        renderFirmsList();
-        syncMapSourcesAndLayers(true);
-      });
-    });
-
-    $$('#firms-sort-chips .chip').forEach((chip) => {
-      chip.addEventListener('click', () => {
-        state.filters.firmsSort = chip.getAttribute('data-firms-sort');
-        $$('#firms-sort-chips .chip').forEach((c) => c.classList.toggle('active', c === chip));
-        renderFirmsList();
-      });
     });
 
     // Timeline controls

@@ -33,7 +33,7 @@
     crossorigin="anonymous"
   ></script>
 
-  <link rel="stylesheet" href="./styles.css?v=5" />
+  <link rel="stylesheet" href="./styles.css?v=6" />
 </head>
 <body>
   <!-- Full-viewport MapLibre Canvas -->
@@ -123,16 +123,13 @@
     <!-- Panel Tabs -->
     <div class="panel-tabs" role="tablist" aria-label="Intelligence views">
       <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="incidents" id="tab-incidents">
-        Events
-      </button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="firms" id="tab-firms">
-        FIRMS
+        Incidents
       </button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="timeline" id="tab-timeline">
-        Tour
+        Timeline
       </button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="wire" id="tab-wire">
-        Wire
+        Live Wire
       </button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="layers" id="tab-layers">
         Layers
@@ -173,28 +170,7 @@
       <div class="list-scroll" id="incident-list" aria-live="polite"></div>
     </div>
 
-    <!-- TAB 2: NASA FIRMS SATELLITE PIXELS -->
-    <div class="tab-pane" id="pane-firms" role="tabpanel" aria-labelledby="tab-firms">
-      <div class="filter-bar">
-        <div class="chip-row" id="firms-filter-chips" role="group" aria-label="FIRMS pixel filter">
-          <button type="button" class="chip active" data-firms-filter="all">All 48h</button>
-          <button type="button" class="chip" data-firms-filter="recent24">&lt;24h</button>
-          <button type="button" class="chip" data-firms-filter="night">Night</button>
-          <button type="button" class="chip" data-firms-filter="highfrp">FRP ≥ 5 MW</button>
-        </div>
-        <div class="firms-sort-row">
-          <span class="firms-sort-label">Sort:</span>
-          <div class="chip-row" id="firms-sort-chips" role="group" aria-label="FIRMS sort order">
-            <button type="button" class="chip active" data-firms-sort="newest">Newest</button>
-            <button type="button" class="chip" data-firms-sort="nearest">Nearest Havana</button>
-            <button type="button" class="chip" data-firms-sort="frp">Highest FRP</button>
-          </div>
-        </div>
-      </div>
-      <div class="list-scroll" id="firms-list" aria-live="polite"></div>
-    </div>
-
-    <!-- TAB 3: TIMELINE BRIEFING -->
+    <!-- TAB 2: TIMELINE BRIEFING -->
     <div class="tab-pane" id="pane-timeline" role="tabpanel" aria-labelledby="tab-timeline">
       <div class="timeline-controls">
         <div class="timeline-head">
@@ -229,7 +205,6 @@
           <label class="layer-row"><input type="checkbox" data-layer="fir" checked /> <span>Havana FIR (MUFH) Airspace Advisory Zone</span></label>
           <label class="layer-row"><input type="checkbox" data-layer="strike_zone" checked /> <span>Casablanca–Regla Strike Area Footprint</span></label>
           <label class="layer-row"><input type="checkbox" data-layer="vectors" checked /> <span>Pre-Strike Staging Vectors &amp; Naval Track</span></label>
-          <label class="layer-row"><input type="checkbox" data-layer="thermal" checked /> <span>NASA FIRMS 48h Thermal Hotspots <em id="firms-badge" class="muted-tag"></em></span></label>
           <label class="layer-row"><input type="checkbox" data-layer="buildings3d" checked /> <span>3D Buildings &amp; Terrain Relief (in 3D View)</span></label>
         </section>
 
@@ -257,8 +232,6 @@
             <dd>Formal aviation NOTAM / CZIB, embassy shelter-in-place notice, or diplomatic directive.</dd>
             <dt><span class="badge badge--automated_osint">AUTO OSINT</span></dt>
             <dd>Automatically ingested from GDELT 2.0 or news RSS and matched to a gazetteer. Treat as unverified until manually reviewed.</dd>
-            <dt><span class="badge badge--thermal">NASA FIRMS</span></dt>
-            <dd>Keyless 48h VIIRS/MODIS satellite thermal detections over Cuba. Includes routine agricultural/industrial burning as well as fires or strikes.</dd>
           </dl>
         </section>
 
@@ -271,7 +244,6 @@
             <a href="https://github.com/mmg327/cuba-osint-map" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Repository ↗</a>
             <a href="https://github.com/mmg327/cuba-osint-map/actions" target="_blank" rel="noopener noreferrer" class="text-link">Refresh Workflow Logs ↗</a>
             <a href="./data/events.geojson" target="_blank" rel="noopener noreferrer" class="text-link">Raw events.geojson ↗</a>
-            <a href="./data/thermal.geojson" target="_blank" rel="noopener noreferrer" class="text-link">Raw thermal.geojson ↗</a>
           </div>
         </section>
       </div>
@@ -298,24 +270,13 @@
   <div class="quick-layer-bar" id="quick-layer-bar" role="group" aria-label="Quick map layers">
     <button
       type="button"
-      class="quick-pill quick-pill--firms active"
-      id="btn-quick-firms"
-      aria-pressed="true"
-      title="Toggle NASA FIRMS 48h satellite thermal hotspots"
-    >
-      <span class="qp-dot qp-dot--firms" aria-hidden="true"></span>
-      <span>FIRMS</span>
-      <span class="qp-count" id="quick-firms-count">—</span>
-    </button>
-    <button
-      type="button"
       class="quick-pill quick-pill--fir active"
       id="btn-quick-fir"
       aria-pressed="true"
       title="Toggle Havana FIR (MUFH) airspace advisory zone"
     >
       <span class="qp-dot qp-dot--fir" aria-hidden="true"></span>
-      <span>MUFH</span>
+      <span>MUFH Airspace</span>
     </button>
   </div>
 
@@ -328,11 +289,10 @@
       <span class="legend-item"><i class="dot dot--posture"></i>Force Posture</span>
       <span class="legend-item"><i class="dot dot--diplomatic"></i>Diplomatic</span>
       <span class="legend-item"><i class="dot dot--auto"></i>Auto OSINT</span>
-      <span class="legend-item"><i class="dot dot--thermal"></i>FIRMS Thermal</span>
     </div>
     <div class="coord-readout" id="coord-readout">23.1489°N, 82.3418°W</div>
   </footer>
 
-  <script src="./app.js?v=5"></script>
+  <script src="./app.js?v=6"></script>
 </body>
 </html>

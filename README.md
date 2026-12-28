@@ -11,8 +11,7 @@ Interactive **MapLibre GL JS** open-source intelligence (OSINT) map tracking the
 - **MapLibre GL JS v5 + Real 3D Data (Zero API Keys):**
   - Instant basemap switching across **Dark Tactical**, **Esri Satellite + Labels**, and **Light Cartographic**.
   - **3D View** toggle (desktop & mobile) activating real **3D Terrain DEM** (AWS/Mapzen Terrarium elevation tiles + hillshade), **3D Extruded Buildings** (OpenFreeMap OpenMapTiles vector tiles with `render_height`), and a 3D tactical strike volume over Casablanca.
-- **Keyless NASA FIRMS 48h Thermal Hotspots:** Automatically ingests public NASA FIRMS 48h active-fire CSVs (**VIIRS NOAA-20**, **VIIRS NOAA-21**, **VIIRS Suomi-NPP**, and **MODIS C6.1**) filtered to Cuba—no `MAP_KEY` required. Every thermal dot is clickable with sensor, FRP (MW), brightness temperature, and overpass details.
-- **Verification Tiers & Balanced Attribution:** Clearly separates `GEOLOCATED`, `OSINT TRACKED`, `OFFICIAL CLAIM`, `ADVISORY`, `AUTO OSINT`, and `NASA FIRMS` layers with clickable primary sources.
+- **Verification Tiers & Balanced Attribution:** Clearly separates `GEOLOCATED`, `OSINT TRACKED`, `OFFICIAL CLAIM`, `ADVISORY`, and `AUTO OSINT` layers with clickable primary sources.
 - **Automated 30-Minute Refresh Pipeline:** `.github/workflows/refresh-and-deploy.yml` runs `scripts/refresh_osint.py` every 30 minutes (plus manual `workflow_dispatch`), updates `data/*.geojson` & `data/*.json`, commits to `main`, and redeploys GitHub Pages.
 - **Mobile-First Bottom Sheet & Local GeoJSON Overlay:** Starts in a compact peek bar on phones with swipe/tap snap states (`Peek` / `Half` / `Full`), non-colliding bottom detail sheet, and local `.geojson` drop-in support in the **Layers** tab.
 
@@ -29,7 +28,6 @@ Interactive **MapLibre GL JS** open-source intelligence (OSINT) map tracking the
 │   ├── airspace.geojson                 # Havana FIR (MUFH), Casablanca strike footprint, vectors
 │   ├── events.geojson                   # Auto-generated merged curated + automated OSINT points
 │   ├── feed.json                        # Auto-generated chronological OSINT/news wire
-│   ├── thermal.geojson                  # Auto-generated keyless NASA FIRMS 48h Cuba hotspots
 │   └── meta.json                        # Refresh timestamp, counts, source health
 ├── scripts/
 │   └── refresh_osint.py                 # Zero-dependency Python 3 ingestion script

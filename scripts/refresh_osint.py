@@ -9,25 +9,20 @@ Sources:
   1. Hand-curated verified baseline: data/curated-events.json
   2. GDELT 2.0 Doc API (breaking news & OSINT wire)
   3. GDELT 2.0 Geo API (automatically geolocated Cuba conflict mentions)
-  4. Google News RSS (Cuba strike / military / NOTAM / airspace updates)
-  5. Optional NASA FIRMS VIIRS thermal anomalies (if NASA_FIRMS_MAP_KEY is set)
+  4. Google News / Guardian / Al Jazeera RSS (Cuba strike / military / NOTAM updates)
 
 Outputs:
   - data/events.geojson   (merged curated + automated geolocated incidents)
   - data/feed.json        (chronological live OSINT & news wire)
-  - data/thermal.geojson  (NASA FIRMS anomalies, empty if key unset)
   - data/meta.json        (refresh timestamp, counts, source health)
 """
 
 from __future__ import annotations
 
-import csv
 import email.utils
 import hashlib
-import io
 import json
 import math
-import os
 import re
 import sys
 import urllib.error
@@ -43,7 +38,6 @@ DATA_DIR = REPO_ROOT / "data"
 CURATED_PATH = DATA_DIR / "curated-events.json"
 EVENTS_GEOJSON_PATH = DATA_DIR / "events.geojson"
 FEED_JSON_PATH = DATA_DIR / "feed.json"
-THERMAL_GEOJSON_PATH = DATA_DIR / "thermal.geojson"
 META_JSON_PATH = DATA_DIR / "meta.json"
 
 USER_AGENT = "CubaOSINTMapBot/1.0 (+https://github.com/mmg327/cuba-osint-map)"
@@ -358,172 +352,6 @@ def fetch_google_news_rss() -> tuple[list[dict[str, Any]], dict[str, Any]]:
     return [], {"status": "ok", "count": 0, "error": None}
 
 
-def pixel_footprint_polygon(
-    lon: float,
-    lat: float,
-    scan_km: float,
-    track_km: float,
-    daynight: str = "D",
-) -> list[list[list[float]]]:
-    """
-    Build a true-scale ground-footprint Polygon for a VIIRS/MODIS active-fire pixel
-    from its FIRMS centroid (lon, lat) and along-scan / along-track dimensions (km).
-
-    Sun-synchronous polar orbiters (NOAA-20/21, S-NPP, Terra/Aqua) cross ~21°N at
-    ~10° off true north (~-10° ascending daytime, ~+10° descending nighttime).
-    """
-    half_scan = max(scan_km, 0.25) / 2.0
-    half_track = max(track_km, 0.25) / 2.0
-    # Slight orbital inclination rotation (~10 degrees)
-    theta = math.radians(10.0 if daynight == "N" else -10.0)
-    cos_t = math.cos(theta)
-    sin_t = math.sin(theta)
-
-    km_per_deg_lat = 110.74
-    km_per_deg_lon = 111.32 * max(math.cos(math.radians(lat)), 0.1)
-
-    local_corners = [
-        (-half_scan, -half_track),
-        (half_scan, -half_track),
-        (half_scan, half_track),
-        (-half_scan, half_track),
-        (-half_scan, -half_track),
-    ]
-    ring: list[list[float]] = []
-    for dx, dy in local_corners:
-        rx = dx * cos_t - dy * sin_t
-        ry = dx * sin_t + dy * cos_t
-        ring.append([round(lon + rx / km_per_deg_lon, 6), round(lat + ry / km_per_deg_lat, 6)])
-    return [ring]
-
-
-def haversine_km(lon1: float, lat1: float, lon2: float, lat2: float) -> float:
-    r = 6371.0
-    p1, p2 = math.radians(lat1), math.radians(lat2)
-    dp = math.radians(lat2 - lat1)
-    dl = math.radians(lon2 - lon1)
-    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
-    return round(2 * r * math.asin(math.sqrt(a)), 1)
-
-
-def fetch_nasa_firms() -> tuple[dict[str, Any], dict[str, Any]]:
-    """Keyless public NASA FIRMS 48h active-fire CSV feeds emitted as true-scale pixel polygons."""
-    firms_feeds = [
-        (
-            "VIIRS-NOAA20",
-            0.375,
-            "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Central_America_48h.csv",
-        ),
-        (
-            "VIIRS-NOAA21",
-            0.375,
-            "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Central_America_48h.csv",
-        ),
-        (
-            "VIIRS-SNPP",
-            0.375,
-            "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Central_America_48h.csv",
-        ),
-        (
-            "MODIS-C6.1",
-            1.0,
-            "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_Central_America_48h.csv",
-        ),
-    ]
-
-    features: list[dict[str, Any]] = []
-    seen: set[str] = set()
-    errors: list[str] = []
-    min_lon, min_lat, max_lon, max_lat = -85.05, 19.45, -73.95, 23.45
-    havana_lon, havana_lat = -82.3418, 23.1489
-    now = utc_now()
-
-    for sensor, default_km, url in firms_feeds:
-        try:
-            csv_text = http_get_text(url)
-            reader = csv.DictReader(io.StringIO(csv_text))
-            for row in reader:
-                try:
-                    lat = float(row["latitude"])
-                    lon = float(row["longitude"])
-                except (KeyError, ValueError):
-                    continue
-                if not (min_lon <= lon <= max_lon and min_lat <= lat <= max_lat):
-                    continue
-                acq_date = (row.get("acq_date") or "").strip()
-                acq_time = (row.get("acq_time") or "").strip().zfill(4)
-                ts = (
-                    f"{acq_date}T{acq_time[:2]}:{acq_time[2:]}:00Z"
-                    if acq_date and len(acq_time) == 4
-                    else iso_utc(now)
-                )
-                dedup_key = f"{sensor}:{round(lat, 4)}:{round(lon, 4)}:{acq_date}:{acq_time}"
-                if dedup_key in seen:
-                    continue
-                seen.add(dedup_key)
-
-                bright = row.get("bright_ti4") or row.get("brightness") or ""
-                try:
-                    frp_val = round(float(row.get("frp") or 0), 2)
-                except ValueError:
-                    frp_val = 0.0
-                try:
-                    scan_km = float(row.get("scan") or default_km)
-                except ValueError:
-                    scan_km = default_km
-                try:
-                    track_km = float(row.get("track") or default_km)
-                except ValueError:
-                    track_km = default_km
-
-                dn_code = (row.get("daynight") or "D").strip().upper()
-                try:
-                    dt_obs = datetime.strptime(ts, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-                    age_hours = round(max(0.0, (now - dt_obs).total_seconds() / 3600.0), 1)
-                except Exception:
-                    age_hours = 24.0
-
-                fid = stable_id("firms", dedup_key)
-                features.append(
-                    {
-                        "type": "Feature",
-                        "id": fid,
-                        "properties": {
-                            "id": fid,
-                            "layer_type": "thermal_pixel",
-                            "sensor": sensor,
-                            "satellite": row.get("satellite") or sensor,
-                            "brightness_k": bright,
-                            "frp": frp_val,
-                            "scan_m": int(round(scan_km * 1000)),
-                            "track_m": int(round(track_km * 1000)),
-                            "confidence": row.get("confidence", ""),
-                            "timestamp_utc": ts,
-                            "age_hours": age_hours,
-                            "is_recent_24h": age_hours <= 24.0,
-                            "daynight": "Night" if dn_code == "N" else "Day",
-                            "centroid_lon": round(lon, 5),
-                            "centroid_lat": round(lat, 5),
-                            "distance_havana_km": haversine_km(lon, lat, havana_lon, havana_lat),
-                        },
-                        "geometry": {
-                            "type": "Polygon",
-                            "coordinates": pixel_footprint_polygon(lon, lat, scan_km, track_km, dn_code),
-                        },
-                    }
-                )
-        except Exception as exc:
-            errors.append(f"{sensor}: {str(exc)[:80]}")
-
-    features.sort(key=lambda f: f["properties"].get("timestamp_utc", ""), reverse=True)
-    status = "ok" if (features or not errors) else "error"
-    return {"type": "FeatureCollection", "features": features}, {
-        "status": status,
-        "count": len(features),
-        "error": errors[0] if errors and not features else None,
-    }
-
-
 def load_previous_feed() -> list[dict[str, Any]]:
     if not FEED_JSON_PATH.exists():
         return []
@@ -576,13 +404,11 @@ def main() -> int:
     gdelt_items, gdelt_health = fetch_gdelt_doc()
     gdelt_geo_pts, gdelt_geo_health = fetch_gdelt_geo()
     rss_items, rss_health = fetch_google_news_rss()
-    thermal_fc, firms_health = fetch_nasa_firms()
 
     # Merge & deduplicate live wire items (keep recent items up to 72h if feeds fail)
     cutoff = now - timedelta(hours=72)
     merged_wire: dict[str, dict[str, Any]] = {}
 
-    # Seed from previous wire first so transient network failures don't blank the panel
     for old in load_previous_feed():
         ts_str = old.get("timestamp_utc", "")
         try:
@@ -614,7 +440,6 @@ def main() -> int:
     seen_auto_keys: set[str] = set()
     auto_count = 0
 
-    # 1) Add GDELT Geo points (clearly marked as automated_osint)
     for pt in gdelt_geo_pts[:18]:
         dedup = re.sub(r"[^a-z0-9]+", "", pt["title"].lower())[:60]
         if dedup in seen_auto_keys:
@@ -646,7 +471,6 @@ def main() -> int:
         )
         auto_count += 1
 
-    # 2) Add gazetteer-matched items from wire (up to 15 newest distinct reports)
     for item in wire_list:
         if auto_count >= 25:
             break
@@ -682,7 +506,6 @@ def main() -> int:
         )
         auto_count += 1
 
-    # Sort all features newest first
     features.sort(key=lambda f: f["properties"].get("timestamp_utc", ""), reverse=True)
 
     events_fc = {
@@ -715,7 +538,6 @@ def main() -> int:
             "curated_features": len(curated_events),
             "automated_features": auto_count,
             "live_wire_items": len(wire_list),
-            "thermal_anomalies": len(thermal_fc.get("features", [])),
             "by_category": category_counts,
             "by_verification": verification_counts,
         },
@@ -723,19 +545,17 @@ def main() -> int:
             "gdelt_doc": gdelt_health,
             "gdelt_geo": gdelt_geo_health,
             "google_news_rss": rss_health,
-            "nasa_firms": firms_health,
         },
     }
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     EVENTS_GEOJSON_PATH.write_text(json.dumps(events_fc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     FEED_JSON_PATH.write_text(json.dumps(feed_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    THERMAL_GEOJSON_PATH.write_text(json.dumps(thermal_fc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     META_JSON_PATH.write_text(json.dumps(meta_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     print(
         f"Refresh complete @ {now_iso} | curated={len(curated_events)} "
-        f"auto_pins={auto_count} wire={len(wire_list)} thermal={len(thermal_fc['features'])}"
+        f"auto_pins={auto_count} wire={len(wire_list)}"
     )
     print("Source health:", json.dumps(meta_doc["sources"]))
     return 0
