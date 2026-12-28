@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-28T16:03:27Z",
-  "count": 47,
+  "generated_utc": "2026-12-28T16:13:50Z",
+  "count": 48,
   "items": [
     {
       "id": "rss-a268d28a9edc",
@@ -8,13 +8,28 @@
       "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
       "source": "The Guardian",
       "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-28T15:56:57Z",
+      "timestamp_utc": "2026-12-28T16:12:29Z",
       "language": "English",
       "category": "strike",
       "location_name": "Havana (Citywide / Unspecified)",
       "coordinates": [
         -82.3666,
         23.1136
+      ]
+    },
+    {
+      "id": "rss-d878b2a784ce",
+      "title": "NBC 6. . Why did the U.S. strike Cuba? President Donald Trump says the military operation targeted drone and missile programs at a military facility and naval shipyard in Havana. Trump called the strikes successful and warned Cuba against retaliation. Meanwhile, Cuban leader Miguel Díaz-Canel condemned the operation as a “treacherous attack.”\n\n#Cuba #Attack #eeuu #Trumo",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMzVkRTNXNGZtUVI2bXRZVVJVSDVGZ3c5WklJTzRINF9tV3VNU25wOURDNUdQRkJUNVJOZWtfYWhjaEhIOElzSldBbFc0VERhellBa1BYanpxaWgyS0tYelh2WUpadllvYXVJbWowdkMtdmdJRG96Q3E3RGd3bDRIbXZpODFjRTEtdnp6ZngtTi0yQ3E2NHZPam9BTEVuZmlGWTNMWklOVzlzcktwU1pvRGFvQldnNG1abnJZaUVFYkVQRkk5dkpCMklIaUhNNXNPTTN4a1BhV29CemFHcncwcw?oc=5",
+      "source": "Facebook",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-28T16:08:27Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Casablanca / Port of Havana",
+      "coordinates": [
+        -82.3418,
+        23.1489
       ]
     },
     {
@@ -276,6 +291,21 @@
       ]
     },
     {
+      "id": "rss-9dd501b8889f",
+      "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaE1kQWVGNW1lQXd6YUNQM254aWU0Z25KS0NibXo3NXpLR1pjTC1rcTdtdEY5WjV3bnNuS0VxT0YxOHIxQ3hpRUpWYy1tTXlhZENoTGpSQVM5azY5UkMwQ2dfV19NamE0T291YzQwNXNmR3pJTGVEWWtpaU5EVFk1ZGlOSFFCUWdyTUpiNXkxNFZpcWxxdHJPQnpyV0daVkQwdVZ4QTZMNHlDTzZEa2hjN1JCTUJKbzJCcU4xSVc1MkZiLTlfUWZkMkxtQ1lqZXMwbThhRHNzaGZOSnBJcXFMX0NyUHRSelJxR3JhaFEwckF0eVFQSTFrUnBMaW9MRUtScVkta3A4QVdkZlFlWmhUTkFNdFZ2dw?oc=5",
+      "source": "WPDE",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-28T14:13:04Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
       "id": "rss-51a6b717f807",
       "title": "Airlines scrap Cuba flights after US attack",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01TVZQNmNyNE5ZWWtUeGhObHlqYmR2cERFclNTVVJxS2dQOVJUM3dkM0p0Nnl4Q1dPUXpKdC1xV05GQ2tyVmlPd1NVNkthVGROOE9kZUo3b2dLX2dPNHFLN1QxY01HeVhoTlZ4Vkl0dkdCbUF4U2VER0JxTQ?oc=5",
@@ -286,21 +316,6 @@
       "category": "airspace",
       "location_name": null,
       "coordinates": null
-    },
-    {
-      "id": "rss-9dd501b8889f",
-      "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPTUJlWEVpN2dYSEV5S1RqcmJnR2FWQnhZRlV0X1AxSjNTTXVibzlhMzJfRFE2Z053NEtCYlJlVThMamNoY2ZRaUdObEVyQUtwQUthajdfTHAyMTdHNlIxcXY4WThERS1WSWs4YV9lazZVNW9hMGFPenp5MkRsbFZkM1liNVRHNVF0UTd1RnU1MlI3Tk5CelNPWXB2U1RwRnlQRXZFcmYwck5ERGxhS1hOcGRac0cwTUlkNC11MnpESDlpUEtQVVd5b0kzeE40ODN3eDZyUEFNc0U1MmVKWlBEZjd2eW5QWjJFN0JFbHJRWmpWa0xRLV9Cc0tGbFZmVHZVNTlodjdnZXcwVTFwYmMtbUNNQXFSOExISnc1YUt5NzN2V0Q4QndEQUFtMUNwZmVOMXVpcDZnRUx3cG8?oc=5",
-      "source": "WSTM",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T14:08:57Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
     },
     {
       "id": "rss-4508f49e3b06",
@@ -563,7 +578,7 @@
     {
       "id": "rss-abd35a764e7b",
       "title": "Caribbean Community offers to mediate to avert US-Cuba military conflict",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmg2V0Y4VXN1eXNnMmJyRkdaNEpkOGFQV2kxS0JCdFNTUFVnRVYwWXpqS3l4SmNjcWk4bmFQU1IybjcxQ2t5RlVMYU4wR0IxbVdTblZOaFZvSUFlVHRDM3hSM1VHTnhXQUlTejg5enBCWDdzSWhpQXJicElMMHFrRU1ydWt5VGY2NWkyU2N2V1JZN0NKLU5GdG5xSGI3OUJNaTRQVUhXb3BCZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcml5d1hlUEI0dHVYbm5FU3Nxd2RSZ2JXUGdsamM5QkFFaWRpLWh5Zmpobkh3R3RzMDBqb3BBMnMtSjBMOWRkLWhZQW1zMXloRTNPeHJrVi1GdEd1NGsyVk9zU2dmUWN4blhXcll4ZnFCekpYUXNIby1ISVU0aE40S29XUFZqMEhkVnVFTnF1dVJJbEZQVVptcmpfNkRROFBhREdYNFBjQ1d6Qzc5S1RvU20xMkE2UkhoOUtORDFTY05Rei0ydnc?oc=5",
       "source": "联合早报",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-27T23:57:50Z",

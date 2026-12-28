@@ -1,23 +1,23 @@
 {
   "project": "Cuba OSINT Situation Map",
-  "last_refresh_utc": "2026-12-28T16:03:27Z",
+  "last_refresh_utc": "2026-12-28T16:13:50Z",
   "curated_updated_utc": "2026-12-28T15:55:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
-    "total_map_features": 19,
+    "total_map_features": 20,
     "curated_features": 9,
-    "automated_features": 10,
-    "live_wire_items": 47,
+    "automated_features": 11,
+    "live_wire_items": 48,
     "thermal_anomalies": 0,
     "by_category": {
-      "strike": 9,
+      "strike": 10,
       "airspace": 4,
       "diplomatic": 1,
       "posture": 3,
       "naval": 2
     },
     "by_verification": {
-      "automated_osint": 10,
+      "automated_osint": 11,
       "advisory": 2,
       "osint_tracked": 4,
       "geolocated": 2,
@@ -26,18 +26,18 @@
   },
   "sources": {
     "gdelt_doc": {
-      "status": "ok",
-      "count": 8,
-      "error": null
+      "status": "error",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "gdelt_geo": {
       "status": "error",
       "count": 0,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     "google_news_rss": {
       "status": "ok",
-      "count": 44,
+      "count": 42,
       "error": null
     },
     "nasa_firms": {

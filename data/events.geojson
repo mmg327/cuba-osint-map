@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-28T16:03:27Z",
+  "generated_utc": "2026-12-28T16:13:50Z",
   "features": [
     {
       "type": "Feature",
@@ -11,7 +11,7 @@
         "category": "strike",
         "verification": "automated_osint",
         "is_curated": false,
-        "timestamp_utc": "2026-12-28T15:56:57Z",
+        "timestamp_utc": "2026-12-28T16:12:29Z",
         "local_time_note": "Auto-ingested via The Guardian RSS",
         "location_name": "Havana (Citywide / Unspecified)",
         "precision": "gazetteer_match",
@@ -33,6 +33,40 @@
         "coordinates": [
           -82.35799,
           23.12532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-d878b2a784ce",
+      "properties": {
+        "id": "rss-d878b2a784ce",
+        "title": "NBC 6. . Why did the U.S. strike Cuba? President Donald Trump says the military operation targeted drone and missile programs at a military facility and naval shipyard in Havana. Trump called the strikes successful and warned Cuba against retaliation. Meanwhile, Cuban leader Miguel Díaz-Canel condemned the operation as a “treacherous attack.”\n\n#Cuba #Attack #eeuu #Trumo",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T16:08:27Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Casablanca / Port of Havana",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Facebook matched to Casablanca / Port of Havana. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMzVkRTNXNGZtUVI2bXRZVVJVSDVGZ3c5WklJTzRINF9tV3VNU25wOURDNUdQRkJUNVJOZWtfYWhjaEhIOElzSldBbFc0VERhellBa1BYanpxaWgyS0tYelh2WUpadllvYXVJbWowdkMtdmdJRG96Q3E3RGd3bDRIbXZpODFjRTEtdnp6ZngtTi0yQ3E2NHZPam9BTEVuZmlGWTNMWklOVzlzcktwU1pvRGFvQldnNG1abnJZaUVFYkVQRkk5dkpCMklIaUhNNXNPTTN4a1BhV29CemFHcncwcw?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.33141,
+          23.1489
         ]
       }
     },
@@ -249,20 +283,20 @@
         "category": "strike",
         "verification": "automated_osint",
         "is_curated": false,
-        "timestamp_utc": "2026-12-28T14:08:57Z",
+        "timestamp_utc": "2026-12-28T14:13:04Z",
         "local_time_note": "Auto-ingested via Google News RSS",
         "location_name": "Havana (Citywide / Unspecified)",
         "precision": "gazetteer_match",
         "actors": [
           "Automated OSINT Ingestion (Unverified)"
         ],
-        "summary": "Automated news/OSINT dispatch from WSTM matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "summary": "Automated news/OSINT dispatch from WPDE matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
         "counter_claim": "Automated feed item — independent geolocation pending.",
         "casualties": null,
         "sources": [
           {
-            "name": "WSTM",
-            "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPTUJlWEVpN2dYSEV5S1RqcmJnR2FWQnhZRlV0X1AxSjNTTXVibzlhMzJfRFE2Z053NEtCYlJlVThMamNoY2ZRaUdObEVyQUtwQUthajdfTHAyMTdHNlIxcXY4WThERS1WSWs4YV9lazZVNW9hMGFPenp5MkRsbFZkM1liNVRHNVF0UTd1RnU1MlI3Tk5CelNPWXB2U1RwRnlQRXZFcmYwck5ERGxhS1hOcGRac0cwTUlkNC11MnpESDlpUEtQVVd5b0kzeE40ODN3eDZyUEFNc0U1MmVKWlBEZjd2eW5QWjJFN0JFbHJRWmpWa0xRLV9Cc0tGbFZmVHZVNTlodjdnZXcwVTFwYmMtbUNNQXFSOExISnc1YUt5NzN2V0Q4QndEQUFtMUNwZmVOMXVpcDZnRUx3cG8?oc=5"
+            "name": "WPDE",
+            "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaE1kQWVGNW1lQXd6YUNQM254aWU0Z25KS0NibXo3NXpLR1pjTC1rcTdtdEY5WjV3bnNuS0VxT0YxOHIxQ3hpRUpWYy1tTXlhZENoTGpSQVM5azY5UkMwQ2dfV19NamE0T291YzQwNXNmR3pJTGVEWWtpaU5EVFk1ZGlOSFFCUWdyTUpiNXkxNFZpcWxxdHJPQnpyV0daVkQwdVZ4QTZMNHlDTzZEa2hjN1JCTUJKbzJCcU4xSVc1MkZiLTlfUWZkMkxtQ1lqZXMwbThhRHNzaGZOSnBJcXFMX0NyUHRSelJxR3JhaFEwckF0eVFQSTFrUnBMaW9MRUtScVkta3A4QVdkZlFlWmhUTkFNdFZ2dw?oc=5"
           }
         ]
       },
