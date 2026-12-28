@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-28T16:44:15Z",
-  "count": 48,
+  "generated_utc": "2026-12-28T16:53:07Z",
+  "count": 54,
   "items": [
     {
       "id": "rss-a268d28a9edc",
@@ -16,6 +16,42 @@
         -82.3666,
         23.1136
       ]
+    },
+    {
+      "id": "rss-5092a2407ca2",
+      "title": "Stocks Retreat on China Chip Curbs and Cuba Airstrike",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQjBrb2lfQjdpOTZPaUtHNGhGR1pWenRRUTVWOHFZZTdpTkhxWHNRcFpDNmlSaXYydGRoVXJTWVBiYWx4bzJfQmxrN3JFUzAwMlVFR0t3eDNDNEtaNG9NekU2bUdka2hvZ1J4UGJhYlNBY3lJVWlVVE1JNWNXZ2NJS3NPU1Rva2dqdHc?oc=5",
+      "source": "Nasdaq",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-28T16:40:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-0d92f1f2b166",
+      "title": "US Congress reacts to Trump’s military attack on Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2026-12-28T16:39:37Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-3a9ba601f3c3",
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2026-12-28T16:35:06Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
     },
     {
       "id": "rss-63ebe719394e",
@@ -123,6 +159,18 @@
       "source": "foreignpolicy.com",
       "feed": "GDELT Doc API",
       "timestamp_utc": "2026-12-28T16:15:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-79d8e8a29068",
+      "title": "US strikes Cuba: World leaders, including China, react to military action",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQlpuMjh6V0FsLWhFaVZEbDlpRGFOM3Vxb281LVdJQXdmaWVNNUQ4MURrUmhZRDhTeWthcFZrQXVqbFI3UE45N0N6NmtQWVNGb05VMnlDaXNsamZqNERRUlNoMkg5bENseDVhbl8zUXM2YWNKWmpkbmxtcHIyQTZDVVFCNzNXWGRENDB2RVRqSDVtMDNxakhQSmtHb3RPYnF0QWRGUGpVb0gxcWdNVkRXWlg5TEdOVUV6T0dzTS1uSmpPRUdoa2thM0FIU2NBNG_SAeMBQVVfeXFMTTZLRFFWOUJDWEdxeHh3aE1TRVVHREx5OVRORXQ5SWREQjllUzlnUHkzVF9XMXRSRDQ2WGV2TEF3RDRwS2FJdHU5LXp3N0dqN1dhMDEtTU9OcTY1YXhvSGpfdlBQdGx2aWU2OEZibUsxenJXWEZzU3FuLWZmUjZPcFZpNnlicEY4TmlqWE5Da0RaN2xlalRVNU52d1hrcHNpNHN5UDBqSXR1VTNLeHBWN3pITjJJRjgtSnVjMFpLTUliWUx3MUNyeVVXLUdnYlRacWNqVnpHajNPdTZyQW1VVnlsOE0?oc=5",
+      "source": "Boston 25 News",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-28T16:14:05Z",
       "language": "English",
       "category": "strike",
       "location_name": null,
@@ -336,6 +384,18 @@
       "coordinates": null
     },
     {
+      "id": "rss-345750680073",
+      "title": "US strikes Cuba: Exiles in Miami celebrate attack - WSB-TV",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeFVvWWd2LXFtZFliempNOVJyYUl2RGNhYkVQMGxJbmE2eFRkNE5ESHF4ZXMxNmhwLXN1b1JYMXFxR1FLSmJWRHdSRXREc2Y5cWpPR1ZqbVNWRElXV2pOcVZnQmh3ZUxyRkhaX0VjWmxaY19rRzNkRkNSWnhpVzlFRVVyRW9qOWpacDlydUpVY3hESFFNajMxc3hLdnlUdmk1NUhVR080ZWRvSTZiSXfSAcIBQVVfeXFMT20xSEo2UklSSXczXzhZOU9LQmhpVDhCbC1ycVNlNkdIWEx6QU9zS3lKWTdfTlBEVjhIQzFOM0pIVld1NVAxZFNXbG5CSEJVQmJPMzZMQnF4dFA0RkpocGFyWjdxWGs0R0RTd1VpaVlybVN3MkxJOVg1eDhZSUo3RjQ4LXEtMkNsLWZCVXhnb3otTVBxNWtNX1hOXzlmdThCdU5WOWhhYXg0RGc3UVY0LWl3X2FsT3Y2Z1NKV2s5TnpJb0E?oc=5",
+      "source": "WSB-TV",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-28T14:04:46Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
       "id": "rss-20ecbce2fe0b",
       "title": "US F-35 Jets Strike Military Targets in Cuba",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJb2FSNEdaOVUzTmRCVEVUVHdKWnZhckxxRk5SWENKY3VZdXpIaG5neHc0LVVma09CWHh3N1o1ZWlNR19GZ3J3T1VfaUtBb0hJb29nRDZNUUo?oc=5",
@@ -397,6 +457,18 @@
         -82.3666,
         23.1136
       ]
+    },
+    {
+      "id": "rss-c46111d6468e",
+      "title": "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully",
+      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2026-12-28T13:03:58Z",
+      "language": "English",
+      "category": "diplomatic",
+      "location_name": null,
+      "coordinates": null
     },
     {
       "id": "rss-dbd932363f73",
@@ -521,8 +593,8 @@
     {
       "id": "rss-3ec5df601530",
       "title": "US strike on Cuba. See latest photos",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWnNpMVhVMUljZzdzUGl0d0VMUVdvanFDbDliUENfNi1JT094V0hkZFJRSnktQjFOT3Njd2p1NTZsaVpETUxJWlRjUVdiZjNBbzEzSktWVVNhMnkyME1ndzZSc2ZiMXFMS1RZVkpfYlhBazI2Z0phbDdtZ2xjZm1vX09HN0pObDVFa3k2R0d2clpINUFZNV9FV3QyN2gzbWZ0WnFKZTFiNFQ0aFk?oc=5",
-      "source": "azcentral.com and The Arizona Republic",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUEo2eENzQTBEaUVsQlZIc1NoMHNoNWdEWUtjQ2NKd09OWGptaG91MDdRelRaWnRXSEpwQjlFNm1TZGRaNnpva1RGSktTYnd1NHBQY1lHS0o5dmJVLXVtajU5OWNaMjZuUm5MVlJHU05Id1JjaGVUT0tHeDJEWnMyVEt6MF9CSGVRZ183SkY2dW5CQnBWVThpVjNHc1YtclJFZzBucV9B?oc=5",
+      "source": "Detroit Free Press",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-28T09:48:00Z",
       "language": "English",
