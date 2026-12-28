@@ -33,7 +33,7 @@
     crossorigin="anonymous"
   ></script>
 
-  <link rel="stylesheet" href="./styles.css?v=4" />
+  <link rel="stylesheet" href="./styles.css?v=5" />
 </head>
 <body>
   <!-- Full-viewport MapLibre Canvas -->
@@ -123,13 +123,16 @@
     <!-- Panel Tabs -->
     <div class="panel-tabs" role="tablist" aria-label="Intelligence views">
       <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="incidents" id="tab-incidents">
-        Incidents
+        Events
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="firms" id="tab-firms">
+        FIRMS
       </button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="timeline" id="tab-timeline">
-        Timeline
+        Tour
       </button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="wire" id="tab-wire">
-        Live Wire
+        Wire
       </button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="layers" id="tab-layers">
         Layers
@@ -170,7 +173,28 @@
       <div class="list-scroll" id="incident-list" aria-live="polite"></div>
     </div>
 
-    <!-- TAB 2: TIMELINE BRIEFING -->
+    <!-- TAB 2: NASA FIRMS SATELLITE PIXELS -->
+    <div class="tab-pane" id="pane-firms" role="tabpanel" aria-labelledby="tab-firms">
+      <div class="filter-bar">
+        <div class="chip-row" id="firms-filter-chips" role="group" aria-label="FIRMS pixel filter">
+          <button type="button" class="chip active" data-firms-filter="all">All 48h</button>
+          <button type="button" class="chip" data-firms-filter="recent24">&lt;24h</button>
+          <button type="button" class="chip" data-firms-filter="night">Night</button>
+          <button type="button" class="chip" data-firms-filter="highfrp">FRP ≥ 5 MW</button>
+        </div>
+        <div class="firms-sort-row">
+          <span class="firms-sort-label">Sort:</span>
+          <div class="chip-row" id="firms-sort-chips" role="group" aria-label="FIRMS sort order">
+            <button type="button" class="chip active" data-firms-sort="newest">Newest</button>
+            <button type="button" class="chip" data-firms-sort="nearest">Nearest Havana</button>
+            <button type="button" class="chip" data-firms-sort="frp">Highest FRP</button>
+          </div>
+        </div>
+      </div>
+      <div class="list-scroll" id="firms-list" aria-live="polite"></div>
+    </div>
+
+    <!-- TAB 3: TIMELINE BRIEFING -->
     <div class="tab-pane" id="pane-timeline" role="tabpanel" aria-labelledby="tab-timeline">
       <div class="timeline-controls">
         <div class="timeline-head">
@@ -309,6 +333,6 @@
     <div class="coord-readout" id="coord-readout">23.1489°N, 82.3418°W</div>
   </footer>
 
-  <script src="./app.js?v=4"></script>
+  <script src="./app.js?v=5"></script>
 </body>
 </html>

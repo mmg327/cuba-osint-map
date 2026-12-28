@@ -360,9 +360,21 @@ body {
 /* Panel Tabs */
 .panel-tabs {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   border-bottom: 1px solid var(--border-subtle);
   background: rgba(10, 14, 19, 0.65);
+}
+
+.firms-sort-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.firms-sort-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  flex-shrink: 0;
 }
 
 .tab-btn {
