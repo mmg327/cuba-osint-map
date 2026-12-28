@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
   "generated_utc": "2026-12-28T16:26:31Z",
+=======
+  "generated_utc": "2026-12-28T16:31:02Z",
+>>>>>>> Stashed changes
   "count": 49,
   "items": [
     {
@@ -8,7 +12,7 @@
       "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
       "source": "The Guardian",
       "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-28T16:12:29Z",
+      "timestamp_utc": "2026-12-28T16:31:23Z",
       "language": "English",
       "category": "strike",
       "location_name": "Havana (Citywide / Unspecified)",
@@ -530,7 +534,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORUY3U0EwcjB6ZkdHU2JUYy1MbVVNbS1DWkhDbkxnaHhXSGxpNGotZlE0VWtsSTR1bG9adXpwZmk0QTREeTlPVFE0RE91SHFUaEpwbXl1SXlIZklodk9jbXcxTGpCUmptNW15cEpDbkluaHJEbzF1dmlNV3hMYjhBNWU2NjBWcHRDSkEw?oc=5",
       "source": "Haberler.com",
       "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T10:27:36Z",
+      "timestamp_utc": "2026-12-28T10:35:26Z",
       "language": "English",
       "category": "airspace",
       "location_name": null,

@@ -37,8 +37,6 @@ jobs:
           python-version: '3.12'
 
       - name: Run OSINT refresh pipeline
-        env:
-          NASA_FIRMS_MAP_KEY: ${{ secrets.NASA_FIRMS_MAP_KEY }}
         run: python3 scripts/refresh_osint.py
 
       - name: Commit updated OSINT data

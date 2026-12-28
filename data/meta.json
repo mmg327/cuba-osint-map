@@ -1,6 +1,10 @@
 {
   "project": "Cuba OSINT Situation Map",
+<<<<<<< Updated upstream
   "last_refresh_utc": "2026-12-28T16:26:31Z",
+=======
+  "last_refresh_utc": "2026-12-28T16:31:02Z",
+>>>>>>> Stashed changes
   "curated_updated_utc": "2026-12-28T15:55:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
@@ -8,7 +12,7 @@
     "curated_features": 9,
     "automated_features": 11,
     "live_wire_items": 49,
-    "thermal_anomalies": 0,
+    "thermal_anomalies": 91,
     "by_category": {
       "strike": 10,
       "airspace": 4,
@@ -41,9 +45,9 @@
       "error": null
     },
     "nasa_firms": {
-      "status": "unconfigured",
-      "count": 0,
-      "error": "Set repository secret NASA_FIRMS_MAP_KEY to enable satellite thermal hotspots."
+      "status": "ok",
+      "count": 91,
+      "error": null
     }
   }
 }

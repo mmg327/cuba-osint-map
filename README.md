@@ -8,16 +8,13 @@ Interactive **MapLibre GL JS** open-source intelligence (OSINT) map tracking the
 
 ## Key Features
 
-- **MapLibre GL JS v5** with zero-API-key basemap switching (**Dark Tactical**, **Esri Satellite Imagery**, and **Light Cartographic**) plus **3D perspective tilt** and quick camera presets (`Theater`, `Havana Harbor`, `MUFH Airspace`, `Guantánamo`).
-- **Verification Tiers & Balanced Attribution:** Every marker distinguishes between:
-  - `GEOLOCATED` — Confirmed via satellite imagery, verified video, or major newsroom geolocation.
-  - `OSINT TRACKED` — Observed in ADS-B aviation or AIS maritime feeds.
-  - `OFFICIAL CLAIM` — Statements by U.S. or Cuban officials without independent visual verification.
-  - `ADVISORY` — Formal aviation NOTAMs/CZIBs or embassy security directives.
-  - `AUTO OSINT` — Automatically ingested reports from GDELT 2.0 and RSS news feeds (clearly flagged as unverified until reviewed).
-- **Automated 30-Minute Refresh Pipeline:** `.github/workflows/refresh-and-deploy.yml` runs `scripts/refresh_osint.py` every 30 minutes (and on manual `workflow_dispatch`), updates `data/events.geojson`, `data/feed.json`, `data/thermal.geojson`, and `data/meta.json`, commits back to `main`, and redeploys GitHub Pages.
-- **Chronological Timeline Tour & Live Wire:** Step through the Dec 24–28 escalation sequence with synchronized camera flight, or monitor incoming ungeolocated wire reports.
-- **Local GeoJSON Overlay:** Drop any local `.geojson` file into the **Layers** tab to inspect custom overlays privately in your browser.
+- **MapLibre GL JS v5 + Real 3D Data (Zero API Keys):**
+  - Instant basemap switching across **Dark Tactical**, **Esri Satellite + Labels**, and **Light Cartographic**.
+  - **3D View** toggle (desktop & mobile) activating real **3D Terrain DEM** (AWS/Mapzen Terrarium elevation tiles + hillshade), **3D Extruded Buildings** (OpenFreeMap OpenMapTiles vector tiles with `render_height`), and a 3D tactical strike volume over Casablanca.
+- **Keyless NASA FIRMS 48h Thermal Hotspots:** Automatically ingests public NASA FIRMS 48h active-fire CSVs (**VIIRS NOAA-20**, **VIIRS NOAA-21**, **VIIRS Suomi-NPP**, and **MODIS C6.1**) filtered to Cuba—no `MAP_KEY` required. Every thermal dot is clickable with sensor, FRP (MW), brightness temperature, and overpass details.
+- **Verification Tiers & Balanced Attribution:** Clearly separates `GEOLOCATED`, `OSINT TRACKED`, `OFFICIAL CLAIM`, `ADVISORY`, `AUTO OSINT`, and `NASA FIRMS` layers with clickable primary sources.
+- **Automated 30-Minute Refresh Pipeline:** `.github/workflows/refresh-and-deploy.yml` runs `scripts/refresh_osint.py` every 30 minutes (plus manual `workflow_dispatch`), updates `data/*.geojson` & `data/*.json`, commits to `main`, and redeploys GitHub Pages.
+- **Mobile-First Bottom Sheet & Local GeoJSON Overlay:** Starts in a compact peek bar on phones with swipe/tap snap states (`Peek` / `Half` / `Full`), non-colliding bottom detail sheet, and local `.geojson` drop-in support in the **Layers** tab.
 
 ---
 
@@ -25,14 +22,14 @@ Interactive **MapLibre GL JS** open-source intelligence (OSINT) map tracking the
 
 ```text
 ├── index.html                           # Full-viewport MapLibre UI shell
-├── styles.css                           # Vanilla CSS cartographic dark theme
-├── app.js                               # MapLibre GL JS controller & interactive drawers
+├── styles.css                           # Vanilla CSS desktop + mobile bottom-sheet styles
+├── app.js                               # MapLibre GL JS v5 2D/3D controller & drawers
 ├── data/
 │   ├── curated-events.json              # Hand-verified baseline OSINT incidents (never overwritten)
 │   ├── airspace.geojson                 # Havana FIR (MUFH), Casablanca strike footprint, vectors
 │   ├── events.geojson                   # Auto-generated merged curated + automated OSINT points
 │   ├── feed.json                        # Auto-generated chronological OSINT/news wire
-│   ├── thermal.geojson                  # Optional NASA FIRMS VIIRS thermal anomalies
+│   ├── thermal.geojson                  # Auto-generated keyless NASA FIRMS 48h Cuba hotspots
 │   └── meta.json                        # Refresh timestamp, counts, source health
 ├── scripts/
 │   └── refresh_osint.py                 # Zero-dependency Python 3 ingestion script
@@ -42,15 +39,11 @@ Interactive **MapLibre GL JS** open-source intelligence (OSINT) map tracking the
 
 ---
 
-## Optional Enhancements
+## Customization
 
-1. **Enable NASA FIRMS Satellite Thermal Hotspots:**
-   - Obtain a free `MAP_KEY` from [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/api/area/).
-   - Add it as a repository secret named `NASA_FIRMS_MAP_KEY` under **Settings → Secrets and variables → Actions**.
-   - On the next 30-minute refresh, VIIRS thermal anomalies over Cuba (`-85.0,19.5,-74.0,23.5`) will populate `data/thermal.geojson` automatically.
-2. **Add Manually Verified Subsequent Strikes:**
+1. **Add Manually Verified Subsequent Strikes:**
    - Append a new entry to `data/curated-events.json` and push to `main`—the workflow automatically rebuilds `data/events.geojson` and redeploys Pages.
-3. **Change Refresh Cadence:**
+2. **Change Refresh Cadence:**
    - Edit the `cron` expression in `.github/workflows/refresh-and-deploy.yml` (default: `*/30 * * * *`).
 
 ---

@@ -1,4 +1,2007 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "firms-70c4666ce9db",
+      "properties": {
+        "id": "firms-70c4666ce9db",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "302.67",
+        "frp": 2.85,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-28T07:39:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.028,
+          23.18272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-f4ded2fe5d15",
+      "properties": {
+        "id": "firms-f4ded2fe5d15",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "318.27",
+        "frp": 2.25,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-28T06:58:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.27327,
+          23.08596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-90c886505c3d",
+      "properties": {
+        "id": "firms-90c886505c3d",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "301.86",
+        "frp": 0.54,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-28T06:58:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.37294,
+          20.98242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-ff30bd8c6a15",
+      "properties": {
+        "id": "firms-ff30bd8c6a15",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "333.81",
+        "frp": 7.12,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T19:12:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.78898,
+          20.31468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-f7b4efeb5d30",
+      "properties": {
+        "id": "firms-f7b4efeb5d30",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "341.65",
+        "frp": 10.55,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T19:12:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.90594,
+          20.50202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-0945b2e9d19e",
+      "properties": {
+        "id": "firms-0945b2e9d19e",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "344.84",
+        "frp": 4.01,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T19:12:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.01162,
+          22.19083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-47705164d8d7",
+      "properties": {
+        "id": "firms-47705164d8d7",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "343.2",
+        "frp": 3.83,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T19:12:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.01265,
+          22.19134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-69a70ea929a5",
+      "properties": {
+        "id": "firms-69a70ea929a5",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "355.6",
+        "frp": 6.91,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T19:12:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.95637,
+          22.44642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-92972c85dcda",
+      "properties": {
+        "id": "firms-92972c85dcda",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "337.67",
+        "frp": 5.09,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T19:12:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.43619,
+          22.74118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-48c5b09d6fe3",
+      "properties": {
+        "id": "firms-48c5b09d6fe3",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "330.99",
+        "frp": 9.32,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:30:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.43238,
+          22.74315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-503090fa98e1",
+      "properties": {
+        "id": "firms-503090fa98e1",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "330.02",
+        "frp": 8.72,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:30:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.43694,
+          22.74234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-68b899635db1",
+      "properties": {
+        "id": "firms-68b899635db1",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "331.87",
+        "frp": 2.05,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.16008,
+          20.14417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-c5f5896550f3",
+      "properties": {
+        "id": "firms-c5f5896550f3",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "337.7",
+        "frp": 3.64,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.18391,
+          20.2214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-7faebc465863",
+      "properties": {
+        "id": "firms-7faebc465863",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "334.81",
+        "frp": 4.06,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.56777,
+          19.98302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-066d909fa214",
+      "properties": {
+        "id": "firms-066d909fa214",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "335.37",
+        "frp": 5.52,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.78598,
+          20.3125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-96bc9e58161f",
+      "properties": {
+        "id": "firms-96bc9e58161f",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "331.96",
+        "frp": 2.28,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.86336,
+          20.30432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-bb68d8d6f8e5",
+      "properties": {
+        "id": "firms-bb68d8d6f8e5",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "333.91",
+        "frp": 4.08,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.28546,
+          20.48151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-50b99362675b",
+      "properties": {
+        "id": "firms-50b99362675b",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "328.74",
+        "frp": 2.99,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.90726,
+          20.45378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-6ac4b01ee6a2",
+      "properties": {
+        "id": "firms-6ac4b01ee6a2",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "331.09",
+        "frp": 2.56,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.91093,
+          20.45323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-c327df94a65f",
+      "properties": {
+        "id": "firms-c327df94a65f",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "343.58",
+        "frp": 4.24,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.87488,
+          20.46202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-8c40001e4987",
+      "properties": {
+        "id": "firms-8c40001e4987",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "335.53",
+        "frp": 4.4,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9503,
+          20.46421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-8fa25e36aa43",
+      "properties": {
+        "id": "firms-8fa25e36aa43",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "329.28",
+        "frp": 1.96,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.89143,
+          20.49334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-e6575531def9",
+      "properties": {
+        "id": "firms-e6575531def9",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "328.68",
+        "frp": 3.28,
+        "confidence": "low",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.80093,
+          20.51367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-39e5b6bf2274",
+      "properties": {
+        "id": "firms-39e5b6bf2274",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "349.14",
+        "frp": 7.68,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.80827,
+          20.51257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-0499e35f3bd7",
+      "properties": {
+        "id": "firms-0499e35f3bd7",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "335.85",
+        "frp": 2.82,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.90353,
+          20.49828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-3b56efb5c0e3",
+      "properties": {
+        "id": "firms-3b56efb5c0e3",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "332.25",
+        "frp": 2.58,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.95275,
+          20.69469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-8fb4485f7102",
+      "properties": {
+        "id": "firms-8fb4485f7102",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "333.52",
+        "frp": 3.02,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.38047,
+          20.84402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-7577b15a822d",
+      "properties": {
+        "id": "firms-7577b15a822d",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "344.37",
+        "frp": 5.1,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T18:28:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.38721,
+          20.96851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-0797aa14daa8",
+      "properties": {
+        "id": "firms-0797aa14daa8",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "306.98",
+        "frp": 1.31,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T07:16:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.03097,
+          20.52961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-8055a56b1551",
+      "properties": {
+        "id": "firms-8055a56b1551",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "318.24",
+        "frp": 2.36,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T06:20:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.60289,
+          21.05303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-80ca2496dce4",
+      "properties": {
+        "id": "firms-80ca2496dce4",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "324.5",
+        "frp": 3.26,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T06:20:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.02968,
+          20.52854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-249efb885c28",
+      "properties": {
+        "id": "firms-249efb885c28",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "297.91",
+        "frp": 0.61,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-27T06:20:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.79347,
+          20.30995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-bbdbfc9d1ecf",
+      "properties": {
+        "id": "firms-bbdbfc9d1ecf",
+        "layer_type": "thermal_anomaly",
+        "sensor": "MODIS-C6.1",
+        "satellite": "A",
+        "brightness_k": "314.32",
+        "frp": 20.12,
+        "confidence": "72",
+        "timestamp_utc": "2026-12-26T21:10:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03234,
+          20.8109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-9a3a88d1e5da",
+      "properties": {
+        "id": "firms-9a3a88d1e5da",
+        "layer_type": "thermal_anomaly",
+        "sensor": "MODIS-C6.1",
+        "satellite": "A",
+        "brightness_k": "319",
+        "frp": 22.34,
+        "confidence": "78",
+        "timestamp_utc": "2026-12-26T21:10:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.881,
+          20.99074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-56a1ab5d0cc1",
+      "properties": {
+        "id": "firms-56a1ab5d0cc1",
+        "layer_type": "thermal_anomaly",
+        "sensor": "MODIS-C6.1",
+        "satellite": "A",
+        "brightness_k": "309.24",
+        "frp": 8.83,
+        "confidence": "46",
+        "timestamp_utc": "2026-12-26T21:10:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.88246,
+          21.00098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-f70756dfb0e9",
+      "properties": {
+        "id": "firms-f70756dfb0e9",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "334.04",
+        "frp": 3.36,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.59937,
+          19.95535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-94ed6ab3f49c",
+      "properties": {
+        "id": "firms-94ed6ab3f49c",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "331",
+        "frp": 2.97,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1786,
+          20.22363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-5be931de6631",
+      "properties": {
+        "id": "firms-5be931de6631",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "333.04",
+        "frp": 6.05,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61851,
+          20.22058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-594099f3d9f8",
+      "properties": {
+        "id": "firms-594099f3d9f8",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "349.32",
+        "frp": 6.05,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6229,
+          20.22005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-1c00c6689ebf",
+      "properties": {
+        "id": "firms-1c00c6689ebf",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "328.55",
+        "frp": 6.05,
+        "confidence": "low",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62354,
+          20.22433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-8e194259ff91",
+      "properties": {
+        "id": "firms-8e194259ff91",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "328.94",
+        "frp": 2.46,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.45776,
+          20.24871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-e4c5365795d9",
+      "properties": {
+        "id": "firms-e4c5365795d9",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "335.44",
+        "frp": 4.23,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.67634,
+          20.22229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-a8c79b08697c",
+      "properties": {
+        "id": "firms-a8c79b08697c",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "336.57",
+        "frp": 7.01,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61761,
+          20.22327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-c6802e980e17",
+      "properties": {
+        "id": "firms-c6802e980e17",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "345.56",
+        "frp": 7.01,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62199,
+          20.22278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-6db2eaf6f178",
+      "properties": {
+        "id": "firms-6db2eaf6f178",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "337.07",
+        "frp": 10.6,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62637,
+          20.22228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-01623a91c512",
+      "properties": {
+        "id": "firms-01623a91c512",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "336.76",
+        "frp": 3.95,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.71806,
+          20.22487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-db5db631f66c",
+      "properties": {
+        "id": "firms-db5db631f66c",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "331.01",
+        "frp": 2.38,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.73703,
+          20.27039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-bc140c9a5b47",
+      "properties": {
+        "id": "firms-bc140c9a5b47",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "341.09",
+        "frp": 18.5,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0239,
+          20.27037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-472929b93a7e",
+      "properties": {
+        "id": "firms-472929b93a7e",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "332.65",
+        "frp": 2.85,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.17531,
+          20.46271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-ec6b911ee3fa",
+      "properties": {
+        "id": "firms-ec6b911ee3fa",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "328.69",
+        "frp": 3.34,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.04051,
+          20.50469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-bdd6268a6f5d",
+      "properties": {
+        "id": "firms-bdd6268a6f5d",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "354.31",
+        "frp": 9.39,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0446,
+          20.50419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-5312568c9d43",
+      "properties": {
+        "id": "firms-5312568c9d43",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "354.13",
+        "frp": 17.26,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.04453,
+          20.50486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-66056506da52",
+      "properties": {
+        "id": "firms-66056506da52",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "330.27",
+        "frp": 1.36,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.85251,
+          20.45004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-ccf83d2b8e96",
+      "properties": {
+        "id": "firms-ccf83d2b8e96",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "328.62",
+        "frp": 3.89,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8113,
+          20.52621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-3f779a0ae89e",
+      "properties": {
+        "id": "firms-3f779a0ae89e",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "345.42",
+        "frp": 5.64,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.37502,
+          20.59481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-b950fbe504c1",
+      "properties": {
+        "id": "firms-b950fbe504c1",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "342.37",
+        "frp": 9.17,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.64552,
+          20.84434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-7f6331156f01",
+      "properties": {
+        "id": "firms-7f6331156f01",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "335.76",
+        "frp": 4.46,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.64772,
+          20.84299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-4c84c43a1818",
+      "properties": {
+        "id": "firms-4c84c43a1818",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "333.82",
+        "frp": 4.46,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.64828,
+          20.84681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-383f2ac1efd8",
+      "properties": {
+        "id": "firms-383f2ac1efd8",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "355.76",
+        "frp": 11.5,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.88105,
+          20.99864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-668dd15c4559",
+      "properties": {
+        "id": "firms-668dd15c4559",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "331.77",
+        "frp": 11.5,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.87672,
+          21.00305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-693baeb1ac6b",
+      "properties": {
+        "id": "firms-693baeb1ac6b",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "353.3",
+        "frp": 11.5,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.88161,
+          21.00242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-53cb19ae07f6",
+      "properties": {
+        "id": "firms-53cb19ae07f6",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "329.59",
+        "frp": 4.02,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.88648,
+          21.00179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-0ef6a04a3fc7",
+      "properties": {
+        "id": "firms-0ef6a04a3fc7",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "327.54",
+        "frp": 5.27,
+        "confidence": "low",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.99308,
+          21.06917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-cbf2da5728ab",
+      "properties": {
+        "id": "firms-cbf2da5728ab",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "342.61",
+        "frp": 7.96,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.19485,
+          21.04696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-6d61de51015b",
+      "properties": {
+        "id": "firms-6d61de51015b",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "331.65",
+        "frp": 3.35,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T18:47:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.45845,
+          22.59784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-927e86199f0f",
+      "properties": {
+        "id": "firms-927e86199f0f",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "330.41",
+        "frp": 6.64,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61958,
+          20.22206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-6b2dee1d3740",
+      "properties": {
+        "id": "firms-6b2dee1d3740",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "339.92",
+        "frp": 7.1,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62034,
+          20.22628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-7dbf486d8535",
+      "properties": {
+        "id": "firms-7dbf486d8535",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "333.92",
+        "frp": 3.96,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62447,
+          20.22549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-b8513bd9b78d",
+      "properties": {
+        "id": "firms-b8513bd9b78d",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "350.39",
+        "frp": 7.35,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.71283,
+          20.2305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-5ad53d808cec",
+      "properties": {
+        "id": "firms-5ad53d808cec",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "328.15",
+        "frp": 7.35,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.71705,
+          20.2297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-269be89a9f77",
+      "properties": {
+        "id": "firms-269be89a9f77",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "331.42",
+        "frp": 3.64,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.74376,
+          20.25099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-dc4e8649871d",
+      "properties": {
+        "id": "firms-dc4e8649871d",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "330.42",
+        "frp": 4.7,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.02085,
+          20.27197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-f36456602c77",
+      "properties": {
+        "id": "firms-f36456602c77",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "333.92",
+        "frp": 4.26,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.02521,
+          20.27113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-dabb50ed765c",
+      "properties": {
+        "id": "firms-dabb50ed765c",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "332.79",
+        "frp": 2.77,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9552,
+          20.52125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-479e16939e97",
+      "properties": {
+        "id": "firms-479e16939e97",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "349.47",
+        "frp": 12.67,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.04307,
+          20.50887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-28f09dc01b75",
+      "properties": {
+        "id": "firms-28f09dc01b75",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "326.78",
+        "frp": 3.42,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.01334,
+          20.70561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-ecc21bcdc5b6",
+      "properties": {
+        "id": "firms-ecc21bcdc5b6",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "328.62",
+        "frp": 6.09,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.57328,
+          20.85991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-230c091da531",
+      "properties": {
+        "id": "firms-230c091da531",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "329.78",
+        "frp": 5.39,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.57856,
+          20.85884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-407ea5a4af57",
+      "properties": {
+        "id": "firms-407ea5a4af57",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "333.45",
+        "frp": 3.87,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.24044,
+          20.9411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-0564d352dd66",
+      "properties": {
+        "id": "firms-0564d352dd66",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "342.05",
+        "frp": 29.35,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.8788,
+          21.00195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-56c8c0c0b21a",
+      "properties": {
+        "id": "firms-56c8c0c0b21a",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "330.24",
+        "frp": 29.35,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T17:49:00Z",
+        "daynight": "Day"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.88447,
+          21.00079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-67b585fdbf58",
+      "properties": {
+        "id": "firms-67b585fdbf58",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "304.36",
+        "frp": 0.86,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T07:37:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.51427,
+          20.78671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-24d7cdb94f34",
+      "properties": {
+        "id": "firms-24d7cdb94f34",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA20",
+        "satellite": "N20",
+        "brightness_k": "302.36",
+        "frp": 0.49,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T07:37:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.78523,
+          20.6579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-887fa587dfaa",
+      "properties": {
+        "id": "firms-887fa587dfaa",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "302.36",
+        "frp": 1.21,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T06:37:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.95576,
+          21.47398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-17539a49ea92",
+      "properties": {
+        "id": "firms-17539a49ea92",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "305.25",
+        "frp": 1.09,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T06:37:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.95142,
+          21.47339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-754670d34ac6",
+      "properties": {
+        "id": "firms-754670d34ac6",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "303.67",
+        "frp": 0.69,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T06:37:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.51298,
+          20.78589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-232d0b00ce6a",
+      "properties": {
+        "id": "firms-232d0b00ce6a",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "306.76",
+        "frp": 0.69,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T06:37:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.50917,
+          20.78533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-c4de7f284072",
+      "properties": {
+        "id": "firms-c4de7f284072",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "304.99",
+        "frp": 0.69,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T06:37:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.51353,
+          20.78253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-7a334de4b7b7",
+      "properties": {
+        "id": "firms-7a334de4b7b7",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "309.76",
+        "frp": 0.94,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T06:37:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.78496,
+          20.65842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-812b20a712fb",
+      "properties": {
+        "id": "firms-812b20a712fb",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "304.03",
+        "frp": 0.94,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T06:37:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.78109,
+          20.65786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firms-8e8201a0d8bf",
+      "properties": {
+        "id": "firms-8e8201a0d8bf",
+        "layer_type": "thermal_anomaly",
+        "sensor": "VIIRS-NOAA21",
+        "satellite": "N21",
+        "brightness_k": "308.58",
+        "frp": 0.95,
+        "confidence": "nominal",
+        "timestamp_utc": "2026-12-26T06:37:00Z",
+        "daynight": "Night"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.03825,
+          20.51086
+        ]
+      }
+    }
+  ]
 }

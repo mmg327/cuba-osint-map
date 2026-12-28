@@ -87,6 +87,20 @@
           maxzoom: 16,
           attribution: 'Reference © Esri',
         },
+        'terrain-dem': {
+          type: 'raster-dem',
+          tiles: [
+            'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png',
+          ],
+          tileSize: 256,
+          maxzoom: 14,
+          encoding: 'terrarium',
+          attribution: 'Elevation © AWS Open Data / Mapzen',
+        },
+        openfreemap: {
+          type: 'vector',
+          url: 'https://tiles.openfreemap.org/planet',
+        },
       },
       layers: [
         { id: 'bg', type: 'background', paint: { 'background-color': BASEMAP_BG.dark } },
@@ -96,6 +110,52 @@
         { id: 'esri-ref-labels', type: 'raster', source: 'satlabels', layout: { visibility: 'none' }, paint: { 'raster-opacity': 0.92 } },
         { id: 'esri-light-base', type: 'raster', source: 'lightbase', layout: { visibility: 'none' } },
         { id: 'esri-light-ref', type: 'raster', source: 'lightref', layout: { visibility: 'none' } },
+        {
+          id: 'terrain-hillshade',
+          type: 'hillshade',
+          source: 'terrain-dem',
+          layout: { visibility: 'none' },
+          paint: {
+            'hillshade-exaggeration': 0.45,
+            'hillshade-shadow-color': '#05080d',
+            'hillshade-highlight-color': '#94a8c2',
+            'hillshade-accent-color': '#1e2c3e',
+          },
+        },
+        {
+          id: '3d-buildings',
+          type: 'fill-extrusion',
+          source: 'openfreemap',
+          'source-layer': 'building',
+          minzoom: 12,
+          layout: { visibility: 'none' },
+          filter: ['!=', ['get', 'hide_3d'], true],
+          paint: {
+            'fill-extrusion-color': [
+              'interpolate',
+              ['linear'],
+              ['coalesce', ['get', 'render_height'], 8],
+              0, '#243040',
+              25, '#33465d',
+              70, '#4d6584',
+            ],
+            'fill-extrusion-height': [
+              'interpolate',
+              ['linear'],
+              ['zoom'],
+              12, 0,
+              12.8, ['coalesce', ['get', 'render_height'], 8],
+            ],
+            'fill-extrusion-base': [
+              'interpolate',
+              ['linear'],
+              ['zoom'],
+              12, 0,
+              12.8, ['coalesce', ['get', 'render_min_height'], 0],
+            ],
+            'fill-extrusion-opacity': 0.82,
+          },
+        },
       ],
     };
   }
@@ -138,6 +198,7 @@
       strike_zone: true,
       vectors: true,
       thermal: true,
+      buildings3d: true,
     },
     pulseMarkers: [],
     timelineOrder: [],
@@ -756,6 +817,19 @@
           'line-opacity': 0.95,
         },
       });
+      map.addLayer({
+        id: 'strike-zone-3d',
+        type: 'fill-extrusion',
+        source: 'airspace',
+        filter: ['==', ['get', 'layer_type'], 'strike_zone'],
+        layout: { visibility: 'none' },
+        paint: {
+          'fill-extrusion-color': '#e5484d',
+          'fill-extrusion-height': 95,
+          'fill-extrusion-base': 0,
+          'fill-extrusion-opacity': 0.22,
+        },
+      });
 
       // Staging Reference Corridor & Naval Track
       map.addLayer({
@@ -786,19 +860,44 @@
       map.getSource('airspace').setData(state.airspaceData);
     }
 
-    // 2. NASA FIRMS Thermal Anomalies Source
+    // 2. NASA FIRMS Thermal Anomalies Source (Keyless 48h VIIRS/MODIS)
     if (!map.getSource('thermal')) {
       map.addSource('thermal', { type: 'geojson', data: state.thermalData });
+      map.addLayer({
+        id: 'thermal-glow',
+        type: 'circle',
+        source: 'thermal',
+        paint: {
+          'circle-radius': [
+            'interpolate',
+            ['linear'],
+            ['coalesce', ['to-number', ['get', 'frp']], 1],
+            0, 7,
+            10, 11,
+            40, 16,
+          ],
+          'circle-color': '#ff3d00',
+          'circle-opacity': 0.22,
+          'circle-blur': 0.55,
+        },
+      });
       map.addLayer({
         id: 'thermal-points',
         type: 'circle',
         source: 'thermal',
         paint: {
-          'circle-radius': 5,
-          'circle-color': '#ff5722',
-          'circle-opacity': 0.75,
-          'circle-stroke-width': 1,
-          'circle-stroke-color': '#ffd180',
+          'circle-radius': [
+            'interpolate',
+            ['linear'],
+            ['coalesce', ['to-number', ['get', 'frp']], 1],
+            0, 3.6,
+            10, 5.2,
+            40, 7.2,
+          ],
+          'circle-color': '#ff6d00',
+          'circle-opacity': 0.9,
+          'circle-stroke-width': 1.2,
+          'circle-stroke-color': '#ffe082',
         },
       });
     } else {
@@ -901,11 +1000,55 @@
       });
     });
 
+    // Clickable NASA FIRMS Thermal Hotspots
+    map.on('mouseenter', 'thermal-points', () => {
+      map.getCanvas().style.cursor = 'pointer';
+    });
+    map.on('mouseleave', 'thermal-points', () => {
+      map.getCanvas().style.cursor = '';
+    });
+    map.on('click', 'thermal-points', (e) => {
+      const eventHits = map.queryRenderedFeatures(e.point, {
+        layers: ['events-curated-core', 'events-auto-ring'].filter((id) => map.getLayer(id)),
+      });
+      if (eventHits.length || !e.features || !e.features.length) return;
+      const feat = e.features[0];
+      const tp = feat.properties || {};
+      const coords = feat.geometry?.coordinates || null;
+      showInspector(
+        {
+          title: `NASA FIRMS Thermal Detection (${tp.sensor || tp.satellite || 'VIIRS'})`,
+          category: 'thermal',
+          status: `${tp.confidence || 'nominal'} · ${tp.daynight || 'Pass'}`,
+          timestamp_utc: tp.timestamp_utc,
+          location_name: 'Cuba Satellite Thermal Footprint (Keyless 48h Feed)',
+          altitude: `FRP: ${tp.frp ?? '—'} MW · Brightness: ${tp.brightness_k || '—'} K`,
+          summary: `Satellite thermal anomaly detected by ${tp.sensor || 'NASA FIRMS'} (satellite ${tp.satellite || 'N/A'}) during a ${tp.daynight || ''} overpass with Fire Radiative Power of ${tp.frp ?? '—'} MW.`,
+          counter_claim: 'Thermal detections include routine agricultural burning, industrial flare stacks, and wildfires as well as fires from strikes. Corroborate with satellite imagery and location context before attributing to military activity.',
+          sources: [
+            {
+              name: 'NASA FIRMS Active Fire Data (Central America & Caribbean)',
+              url: 'https://firms.modaps.eosdis.nasa.gov/active_fire/',
+            },
+          ],
+        },
+        coords
+      );
+      if (coords) {
+        map.flyTo({
+          center: coords,
+          zoom: Math.max(map.getZoom(), 11.2),
+          padding: getMapPadding(true),
+          duration: 900,
+        });
+      }
+    });
+
     const clickablePolyLayers = ['strike-zone-fill', 'fir-fill'];
     clickablePolyLayers.forEach((layerId) => {
       map.on('click', layerId, (e) => {
         const pointHits = map.queryRenderedFeatures(e.point, {
-          layers: ['events-curated-core', 'events-auto-ring'].filter((id) => map.getLayer(id)),
+          layers: ['events-curated-core', 'events-auto-ring', 'thermal-points'].filter((id) => map.getLayer(id)),
         });
         if (pointHits.length) return;
         if (!e.features || !e.features.length) return;
@@ -923,12 +1066,70 @@
       });
     };
 
+    const show3D = state.tilt3D && state.layerVisibility.buildings3d;
     setVis(['events-curated-glow', 'events-curated-core'], state.layerVisibility.curated);
     setVis(['events-auto-ring'], state.layerVisibility.automated && state.filters.showAuto);
     setVis(['fir-fill', 'fir-outline'], state.layerVisibility.fir);
     setVis(['strike-zone-fill', 'strike-zone-outline'], state.layerVisibility.strike_zone);
+    setVis(['strike-zone-3d'], state.layerVisibility.strike_zone && state.tilt3D);
     setVis(['posture-arcs', 'naval-tracks'], state.layerVisibility.vectors);
-    setVis(['thermal-points'], state.layerVisibility.thermal);
+    setVis(['thermal-glow', 'thermal-points'], state.layerVisibility.thermal);
+    setVis(['terrain-hillshade', '3d-buildings'], show3D);
+
+    try {
+      map.setTerrain(show3D ? { source: 'terrain-dem', exaggeration: 1.8 } : null);
+    } catch (err) {
+      console.warn('Terrain toggle warning:', err);
+    }
+  }
+
+  function update3DBuildingPalette(mode) {
+    if (!map.getLayer('3d-buildings')) return;
+    const ramp =
+      mode === 'light'
+        ? [
+            'interpolate',
+            ['linear'],
+            ['coalesce', ['get', 'render_height'], 8],
+            0, '#cbd5e1',
+            25, '#94a3b8',
+            70, '#64748b',
+          ]
+        : [
+            'interpolate',
+            ['linear'],
+            ['coalesce', ['get', 'render_height'], 8],
+            0, '#243040',
+            25, '#33465d',
+            70, '#4d6584',
+          ];
+    map.setPaintProperty('3d-buildings', 'fill-extrusion-color', ramp);
+  }
+
+  function set3DView(enabled) {
+    state.tilt3D = enabled;
+    $('#btn-tilt')?.setAttribute('aria-pressed', String(enabled));
+    applyLayerVisibility();
+    try {
+      if (typeof map.setSky === 'function') {
+        map.setSky(
+          enabled
+            ? {
+                'sky-color': state.basemap === 'light' ? '#a6c8eb' : '#0b1422',
+                'horizon-color': state.basemap === 'light' ? '#dbe7f3' : '#1b293d',
+                'sky-horizon-blend': 0.55,
+              }
+            : undefined
+        );
+      }
+    } catch {
+      // Ignore if sky spec unsupported
+    }
+    map.easeTo({
+      pitch: enabled ? 58 : 0,
+      bearing: enabled ? -20 : 0,
+      duration: 850,
+    });
   }
 
   function addOrUpdateCustomOverlay(geojson) {
@@ -1108,18 +1309,13 @@
         if (map.getLayer('bg')) {
           map.setPaintProperty('bg', 'background-color', BASEMAP_BG[mode]);
         }
+        update3DBuildingPalette(mode);
       });
     });
 
-    // 3D Tilt Toggle
+    // 3D Terrain & Buildings View Toggle
     $('#btn-tilt').addEventListener('click', () => {
-      state.tilt3D = !state.tilt3D;
-      $('#btn-tilt').setAttribute('aria-pressed', String(state.tilt3D));
-      map.easeTo({
-        pitch: state.tilt3D ? 52 : 0,
-        bearing: state.tilt3D ? -15 : 0,
-        duration: 700,
-      });
+      set3DView(!state.tilt3D);
     });
 
     // Manual Refresh Sync

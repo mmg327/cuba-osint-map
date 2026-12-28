@@ -1,6 +1,10 @@
 {
   "type": "FeatureCollection",
+<<<<<<< Updated upstream
   "generated_utc": "2026-12-28T16:26:31Z",
+=======
+  "generated_utc": "2026-12-28T16:31:02Z",
+>>>>>>> Stashed changes
   "features": [
     {
       "type": "Feature",
@@ -11,7 +15,7 @@
         "category": "strike",
         "verification": "automated_osint",
         "is_curated": false,
-        "timestamp_utc": "2026-12-28T16:12:29Z",
+        "timestamp_utc": "2026-12-28T16:31:23Z",
         "local_time_note": "Auto-ingested via The Guardian RSS",
         "location_name": "Havana (Citywide / Unspecified)",
         "precision": "gazetteer_match",

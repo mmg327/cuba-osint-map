@@ -33,7 +33,7 @@
     crossorigin="anonymous"
   ></script>
 
-  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
 </head>
 <body>
   <!-- Full-viewport MapLibre Canvas -->
@@ -75,11 +75,11 @@
         <button type="button" class="seg-btn" data-basemap="light" id="basemap-light">Light</button>
       </div>
 
-      <button type="button" class="action-btn" id="btn-tilt" title="Toggle 3D perspective tilt" aria-pressed="false">
-        3D Tilt
+      <button type="button" class="action-btn" id="btn-tilt" title="Toggle 3D Terrain &amp; Buildings" aria-pressed="false">
+        <span class="lbl-full">3D View</span><span class="lbl-short">3D</span>
       </button>
 
-      <button type="button" class="action-btn" id="btn-refresh" title="Reload latest GeoJSON & live wire" aria-label="Sync latest OSINT data">
+      <button type="button" class="action-btn" id="btn-refresh" title="Reload latest GeoJSON &amp; live wire" aria-label="Sync latest OSINT data">
         <svg class="refresh-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M21 12a9 9 0 1 1-2.64-6.36" />
           <polyline points="21 3 21 9 15 9" />
@@ -205,7 +205,8 @@
           <label class="layer-row"><input type="checkbox" data-layer="fir" checked /> <span>Havana FIR (MUFH) Airspace Advisory Zone</span></label>
           <label class="layer-row"><input type="checkbox" data-layer="strike_zone" checked /> <span>Casablanca–Regla Strike Area Footprint</span></label>
           <label class="layer-row"><input type="checkbox" data-layer="vectors" checked /> <span>Pre-Strike Staging Vectors &amp; Naval Track</span></label>
-          <label class="layer-row"><input type="checkbox" data-layer="thermal" checked /> <span>NASA FIRMS VIIRS Thermal Hotspots <em id="firms-badge" class="muted-tag"></em></span></label>
+          <label class="layer-row"><input type="checkbox" data-layer="thermal" checked /> <span>NASA FIRMS 48h Thermal Hotspots <em id="firms-badge" class="muted-tag"></em></span></label>
+          <label class="layer-row"><input type="checkbox" data-layer="buildings3d" checked /> <span>3D Buildings &amp; Terrain Relief (in 3D View)</span></label>
         </section>
 
         <section class="layer-group">
@@ -232,6 +233,8 @@
             <dd>Formal aviation NOTAM / CZIB, embassy shelter-in-place notice, or diplomatic directive.</dd>
             <dt><span class="badge badge--automated_osint">AUTO OSINT</span></dt>
             <dd>Automatically ingested from GDELT 2.0 or news RSS and matched to a gazetteer. Treat as unverified until manually reviewed.</dd>
+            <dt><span class="badge badge--thermal">NASA FIRMS</span></dt>
+            <dd>Keyless 48h VIIRS/MODIS satellite thermal detections over Cuba. Includes routine agricultural/industrial burning as well as fires or strikes.</dd>
           </dl>
         </section>
 
@@ -244,6 +247,7 @@
             <a href="https://github.com/mmg327/cuba-osint-map" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Repository ↗</a>
             <a href="https://github.com/mmg327/cuba-osint-map/actions" target="_blank" rel="noopener noreferrer" class="text-link">Refresh Workflow Logs ↗</a>
             <a href="./data/events.geojson" target="_blank" rel="noopener noreferrer" class="text-link">Raw events.geojson ↗</a>
+            <a href="./data/thermal.geojson" target="_blank" rel="noopener noreferrer" class="text-link">Raw thermal.geojson ↗</a>
           </div>
         </section>
       </div>
@@ -275,10 +279,11 @@
       <span class="legend-item"><i class="dot dot--posture"></i>Force Posture</span>
       <span class="legend-item"><i class="dot dot--diplomatic"></i>Diplomatic</span>
       <span class="legend-item"><i class="dot dot--auto"></i>Auto OSINT</span>
+      <span class="legend-item"><i class="dot dot--thermal"></i>FIRMS Thermal</span>
     </div>
     <div class="coord-readout" id="coord-readout">23.1489°N, 82.3418°W</div>
   </footer>
 
-  <script src="./app.js?v=2"></script>
+  <script src="./app.js?v=3"></script>
 </body>
 </html>

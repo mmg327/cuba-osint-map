@@ -359,54 +359,90 @@ def fetch_google_news_rss() -> tuple[list[dict[str, Any]], dict[str, Any]]:
 
 
 def fetch_nasa_firms() -> tuple[dict[str, Any], dict[str, Any]]:
-    """Optional VIIRS thermal anomalies over Cuba if NASA_FIRMS_MAP_KEY is provided."""
-    map_key = os.environ.get("NASA_FIRMS_MAP_KEY", "").strip()
-    empty_fc = {"type": "FeatureCollection", "features": []}
-    if not map_key:
-        return empty_fc, {
-            "status": "unconfigured",
-            "count": 0,
-            "error": "Set repository secret NASA_FIRMS_MAP_KEY to enable satellite thermal hotspots.",
-        }
+    """Keyless public NASA FIRMS 48h active-fire CSV feeds filtered to Cuba."""
+    firms_feeds = [
+        (
+            "VIIRS-NOAA20",
+            "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Central_America_48h.csv",
+        ),
+        (
+            "VIIRS-NOAA21",
+            "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Central_America_48h.csv",
+        ),
+        (
+            "VIIRS-SNPP",
+            "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Central_America_48h.csv",
+        ),
+        (
+            "MODIS-C6.1",
+            "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_Central_America_48h.csv",
+        ),
+    ]
 
-    # Area: west,south,east,north covering Cuba (1-day VIIRS SNPP NRT)
-    url = f"https://firms.modaps.eosdis.nasa.gov/api/area/csv/{urllib.parse.quote(map_key)}/VIIRS_SNPP_NRT/-85.0,19.5,-74.0,23.5/1"
-    try:
-        csv_text = http_get_text(url)
-        reader = csv.DictReader(io.StringIO(csv_text))
-        features: list[dict[str, Any]] = []
-        for idx, row in enumerate(reader):
-            try:
-                lat = float(row["latitude"])
-                lon = float(row["longitude"])
-            except (KeyError, ValueError):
-                continue
-            acq_date = row.get("acq_date", "")
-            acq_time = (row.get("acq_time", "") or "").zfill(4)
-            ts = f"{acq_date}T{acq_time[:2]}:{acq_time[2:]}:00Z" if acq_date and len(acq_time) == 4 else iso_utc(utc_now())
-            features.append(
-                {
-                    "type": "Feature",
-                    "id": f"firms-{idx}-{acq_date}-{acq_time}",
-                    "properties": {
-                        "layer_type": "thermal_anomaly",
-                        "satellite": row.get("satellite", "VIIRS-SNPP"),
-                        "brightness": row.get("bright_ti4", ""),
-                        "frp": row.get("frp", ""),
-                        "confidence": row.get("confidence", ""),
-                        "timestamp_utc": ts,
-                        "daynight": row.get("daynight", ""),
-                    },
-                    "geometry": {"type": "Point", "coordinates": [round(lon, 5), round(lat, 5)]},
-                }
-            )
-        return {"type": "FeatureCollection", "features": features}, {
-            "status": "ok",
-            "count": len(features),
-            "error": None,
-        }
-    except Exception as exc:
-        return empty_fc, {"status": "error", "count": 0, "error": str(exc)[:180]}
+    features: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    errors: list[str] = []
+    min_lon, min_lat, max_lon, max_lat = -85.05, 19.45, -73.95, 23.45
+
+    for sensor, url in firms_feeds:
+        try:
+            csv_text = http_get_text(url)
+            reader = csv.DictReader(io.StringIO(csv_text))
+            for row in reader:
+                try:
+                    lat = float(row["latitude"])
+                    lon = float(row["longitude"])
+                except (KeyError, ValueError):
+                    continue
+                if not (min_lon <= lon <= max_lon and min_lat <= lat <= max_lat):
+                    continue
+                acq_date = (row.get("acq_date") or "").strip()
+                acq_time = (row.get("acq_time") or "").strip().zfill(4)
+                ts = (
+                    f"{acq_date}T{acq_time[:2]}:{acq_time[2:]}:00Z"
+                    if acq_date and len(acq_time) == 4
+                    else iso_utc(utc_now())
+                )
+                dedup_key = f"{sensor}:{round(lat, 4)}:{round(lon, 4)}:{acq_date}:{acq_time}"
+                if dedup_key in seen:
+                    continue
+                seen.add(dedup_key)
+
+                bright = row.get("bright_ti4") or row.get("brightness") or ""
+                frp_raw = row.get("frp") or ""
+                try:
+                    frp_val = round(float(frp_raw), 2)
+                except ValueError:
+                    frp_val = 0.0
+
+                features.append(
+                    {
+                        "type": "Feature",
+                        "id": stable_id("firms", dedup_key),
+                        "properties": {
+                            "id": stable_id("firms", dedup_key),
+                            "layer_type": "thermal_anomaly",
+                            "sensor": sensor,
+                            "satellite": row.get("satellite") or sensor,
+                            "brightness_k": bright,
+                            "frp": frp_val,
+                            "confidence": row.get("confidence", ""),
+                            "timestamp_utc": ts,
+                            "daynight": "Night" if row.get("daynight") == "N" else "Day",
+                        },
+                        "geometry": {"type": "Point", "coordinates": [round(lon, 5), round(lat, 5)]},
+                    }
+                )
+        except Exception as exc:
+            errors.append(f"{sensor}: {str(exc)[:80]}")
+
+    features.sort(key=lambda f: f["properties"].get("timestamp_utc", ""), reverse=True)
+    status = "ok" if (features or not errors) else "error"
+    return {"type": "FeatureCollection", "features": features}, {
+        "status": status,
+        "count": len(features),
+        "error": errors[0] if errors and not features else None,
+    }
 
 
 def load_previous_feed() -> list[dict[str, Any]]:

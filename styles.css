@@ -1045,6 +1045,8 @@ code {
 .dot--posture { background: var(--c-posture); }
 .dot--diplomatic { background: var(--c-diplomatic); }
 .dot--auto { background: transparent; border: 2px dashed var(--c-auto); }
+.dot--thermal { background: #ff5722; box-shadow: 0 0 0 2px rgba(255, 87, 34, 0.35); }
+.badge--thermal { background: rgba(255, 87, 34, 0.20); color: #ffab91; }
 
 .coord-readout {
   font-family: var(--font-mono);
@@ -1164,7 +1166,6 @@ code {
 
   #btn-toggle-sidebar,
   .brand-sub,
-  #btn-tilt,
   .title-full,
   .lbl-full,
   #refresh-label {
@@ -1177,12 +1178,12 @@ code {
   }
 
   .brand-titles h1 {
-    font-size: 13.5px;
-    letter-spacing: 0.06em;
+    font-size: 13px;
+    letter-spacing: 0.05em;
   }
 
   .topbar-controls {
-    gap: 6px;
+    gap: 5px;
     flex-shrink: 0;
   }
 
@@ -1191,13 +1192,20 @@ code {
   }
 
   .seg-btn {
-    padding: 5px 8px;
-    font-size: 11.5px;
+    padding: 5px 7px;
+    font-size: 11px;
+  }
+
+  #btn-tilt {
+    height: 30px;
+    padding: 0 8px;
+    font-size: 11px;
+    font-weight: 600;
   }
 
   #btn-refresh {
-    width: 32px;
-    height: 32px;
+    width: 30px;
+    height: 30px;
     padding: 0;
   }
 
