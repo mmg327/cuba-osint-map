@@ -1,6 +1,6 @@
 {
   "project": "Cuba OSINT Situation Map",
-  "last_refresh_utc": "2026-12-28T16:13:50Z",
+  "last_refresh_utc": "2026-12-28T16:15:50Z",
   "curated_updated_utc": "2026-12-28T15:55:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
@@ -37,7 +37,7 @@
     },
     "google_news_rss": {
       "status": "ok",
-      "count": 42,
+      "count": 43,
       "error": null
     },
     "nasa_firms": {
