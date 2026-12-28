@@ -1,27 +1,23 @@
 {
   "project": "Cuba OSINT Situation Map",
-<<<<<<< Updated upstream
-  "last_refresh_utc": "2026-12-28T16:26:31Z",
-=======
-  "last_refresh_utc": "2026-12-28T16:31:02Z",
->>>>>>> Stashed changes
+  "last_refresh_utc": "2026-12-28T16:36:04Z",
   "curated_updated_utc": "2026-12-28T15:55:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
-    "total_map_features": 20,
+    "total_map_features": 17,
     "curated_features": 9,
-    "automated_features": 11,
-    "live_wire_items": 49,
+    "automated_features": 8,
+    "live_wire_items": 45,
     "thermal_anomalies": 91,
     "by_category": {
-      "strike": 10,
-      "airspace": 4,
+      "strike": 8,
+      "airspace": 3,
       "diplomatic": 1,
       "posture": 3,
       "naval": 2
     },
     "by_verification": {
-      "automated_osint": 11,
+      "automated_osint": 8,
       "advisory": 2,
       "osint_tracked": 4,
       "geolocated": 2,
@@ -30,9 +26,9 @@
   },
   "sources": {
     "gdelt_doc": {
-      "status": "error",
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 9,
+      "error": null
     },
     "gdelt_geo": {
       "status": "error",
@@ -41,7 +37,7 @@
     },
     "google_news_rss": {
       "status": "ok",
-      "count": 43,
+      "count": 41,
       "error": null
     },
     "nasa_firms": {

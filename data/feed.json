@@ -1,10 +1,6 @@
 {
-<<<<<<< Updated upstream
-  "generated_utc": "2026-12-28T16:26:31Z",
-=======
-  "generated_utc": "2026-12-28T16:31:02Z",
->>>>>>> Stashed changes
-  "count": 49,
+  "generated_utc": "2026-12-28T16:36:04Z",
+  "count": 45,
   "items": [
     {
       "id": "rss-a268d28a9edc",
@@ -12,7 +8,7 @@
       "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
       "source": "The Guardian",
       "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-28T16:31:23Z",
+      "timestamp_utc": "2026-12-28T16:33:59Z",
       "language": "English",
       "category": "strike",
       "location_name": "Havana (Citywide / Unspecified)",
@@ -20,6 +16,105 @@
         -82.3666,
         23.1136
       ]
+    },
+    {
+      "id": "gdelt-a17fe0b5973f",
+      "title": "Cuba attack : Diaz - Canel says US airstrikes hit naval shipyard",
+      "url": "https://www.kfvs12.com/2026/12/28/cuban-president-says-us-treacherously-attacked-naval-shipyard-denies-having-offensive-weapons/",
+      "source": "kfvs12.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-28T16:15:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Casablanca / Port of Havana",
+      "coordinates": [
+        -82.3418,
+        23.1489
+      ]
+    },
+    {
+      "id": "gdelt-775f9aeb4195",
+      "title": "What you need to know about US military strikes on Cuba",
+      "url": "https://www.keighleynews.co.uk/news/national/26849963.need-know-us-military-strikes-cuba/",
+      "source": "keighleynews.co.uk",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-28T16:15:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "gdelt-24cfa5e7e327",
+      "title": "Reckless , dangerous warmonger : US Representative Yassamin Ansari slams Trump over Cuba strike , urges Congress to act",
+      "url": "http://www.caribbeanherald.com/news/279529574/reckless-dangerous-warmonger-us-representative-yassamin-ansari-slams-trump-over-cuba-strike-urges-congress-to-act",
+      "source": "caribbeanherald.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-28T16:15:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "gdelt-ef2c0219180d",
+      "title": "VOTE : Do you support the military strikes on Cuba ?",
+      "url": "https://wjactv.com/question/vote-do-you-support-the-military-strikes-on-havana-cuba-question-of-the-day-president-trump-naval-shipyard-drone-missile-program-sanctions-escalation",
+      "source": "wjactv.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-28T16:15:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "gdelt-0bb88e53c2c8",
+      "title": "US strike on Cuba a  clear breach of international law , Catherine Connolly says",
+      "url": "https://www.leighjournal.co.uk/news/national/26849817.us-strike-cuba-clear-breach-international-law-catherine-connolly-says/",
+      "source": "leighjournal.co.uk",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-28T16:15:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "gdelt-d9dcc0ceac5d",
+      "title": "Cuba poses no military threat : Foreign affairs expert Robinder Sachdev calls US strike  Rubio project",
+      "url": "http://www.caribbeanherald.com/news/279529970/cuba-poses-no-military-threat-foreign-affairs-expert-robinder-sachdev-calls-us-strike-rubio-project",
+      "source": "caribbeanherald.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-28T16:15:00Z",
+      "language": "English",
+      "category": "diplomatic",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "gdelt-58fb9c780ba9",
+      "title": "Cuban President Calls U . S . Strike  Unjustified Attack",
+      "url": "https://1190kex.iheart.com/content/2026-12-28-cuban-president-calls-us-strike-unjustified-attack/",
+      "source": "1190kex.iheart.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-28T16:15:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "gdelt-158980445378",
+      "title": "U . S . Strike on Cuba : What We Know",
+      "url": "https://foreignpolicy.com/2026/12/28/us-strike-cuba-trump-drones-missiles-what-we-know/",
+      "source": "foreignpolicy.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-28T16:15:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
     },
     {
       "id": "rss-d878b2a784ce",
@@ -37,42 +132,6 @@
       ]
     },
     {
-      "id": "gdelt-6e9acb671901",
-      "title": "US strike on Cuba a  clear breach of international law , Catherine Connolly says",
-      "url": "https://www.impartialreporter.com/news/national/26849817.us-strike-cuba-clear-breach-international-law-catherine-connolly-says/",
-      "source": "impartialreporter.com",
-      "feed": "GDELT Doc API",
-      "timestamp_utc": "2026-12-28T16:00:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "gdelt-7a578229961e",
-      "title": "UK  concerned  after Donald Trump launches strike against Cuba",
-      "url": "https://www.peeblesshirenews.com/news/national/26849718.uk-concerned-donald-trump-launches-strike-cuba/",
-      "source": "peeblesshirenews.com",
-      "feed": "GDELT Doc API",
-      "timestamp_utc": "2026-12-28T16:00:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "gdelt-abe6376d9fe5",
-      "title": "US strikes Cuba military shipyard as Trump cites alleged drone program",
-      "url": "https://www.dakotanewsnow.com/2026/12/28/heres-what-know-about-us-military-strikes-cuba/",
-      "source": "dakotanewsnow.com",
-      "feed": "GDELT Doc API",
-      "timestamp_utc": "2026-12-28T16:00:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
       "id": "rss-cebfbf4e8c11",
       "title": "US strike on Cuba generates important airspace restrictions in the region",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pYlZjenNkQzJLS1BXYlpqLUlYc1VLb1QxQmhObEhLWWhRaVNiNGV1OVgyRXhoTzlxa2ZlM1Zvck5fMFRsbGhKV08teEEzZEl4LVBrbGdaRTJaV1BOcUhscFZ1bWUxbzdOX0NQcUJwdl9uQXFPQ2pZ?oc=5",
@@ -81,60 +140,6 @@
       "timestamp_utc": "2026-12-28T15:34:41Z",
       "language": "English",
       "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "gdelt-e6621a1cf4d5",
-      "title": "US military launches strikes against Cuba",
-      "url": "https://www.voanews.com/a/us-military-launches-strikes-against-cuba/8240837.html",
-      "source": "voanews.com",
-      "feed": "GDELT Doc API",
-      "timestamp_utc": "2026-12-28T15:30:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "gdelt-db021921650f",
-      "title": "From the 1898 occupation to Trump strike on Havana , a history of US - Cuba tensions",
-      "url": "https://www.businesstimes.com.sg/international/1898-occupation-trumps-strike-havana-history-us-cuba-tensions",
-      "source": "businesstimes.com.sg",
-      "feed": "GDELT Doc API",
-      "timestamp_utc": "2026-12-28T15:30:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
-    },
-    {
-      "id": "gdelt-31f02f3900a4",
-      "title": "Trump says US hit Cuba in  precision strike ; Havana says military ready to repel attacks",
-      "url": "https://www.businesstimes.com.sg/international/global/trump-says-us-hit-cuba-precision-strike-havana-says-military-ready-repel-attacks",
-      "source": "businesstimes.com.sg",
-      "feed": "GDELT Doc API",
-      "timestamp_utc": "2026-12-28T15:30:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
-    },
-    {
-      "id": "gdelt-491d16dbd2a9",
-      "title": "US strike on Cuba a  clear breach of international law , Catherine Connolly says | Dumbarton and Vale of Leven Reporter",
-      "url": "https://www.dumbartonreporter.co.uk/news/national/26849817.us-strike-cuba-clear-breach-international-law-catherine-connolly-says/",
-      "source": "dumbartonreporter.co.uk",
-      "feed": "GDELT Doc API",
-      "timestamp_utc": "2026-12-28T15:30:00Z",
-      "language": "English",
-      "category": "strike",
       "location_name": null,
       "coordinates": null
     },
@@ -149,6 +154,21 @@
       "category": "strike",
       "location_name": null,
       "coordinates": null
+    },
+    {
+      "id": "rss-9dd501b8889f",
+      "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNeFFWSXBSVlU5VkVZRjc5dzBNd0pETTFIZ0lRblJYWDRTTm8zTHNoNVVDVGRER096YVZDcHJkLUZkNXVHdDh1SWhDT0EwVG55MG5Kc21zbExKV2VlT3FSS2NDR2JwV3VjWG9XNUtDV1h0Skk5bkRvOEdNV0h4bW5nRGVlLVU2aTFrVk9hUEkwbFpsT1dabW9lYzFFd1lzbktBelR1a0piOVJxaHQ2U3dxbjc0ekNGd1BGaDJGczVoSkFJTXJ3eE1LYzAzTVdJUktla3p3cGxPWEZhS1FFcHg2bEwweWJDNlR6TkUxY1lrTGJJNm42NVV4OUtGb1poSTItWU9DcXdIWEw4UGVabDJ3eXppaUNmek9qQ0lEclRUZGI5RURLN1B5MV9Tcjg0eWoxTzJvZDVxNA?oc=5",
+      "source": "KRXI2",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-28T15:13:21Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
     },
     {
       "id": "rss-7c1fda70d9fb",
@@ -185,21 +205,6 @@
       "category": "airspace",
       "location_name": null,
       "coordinates": null
-    },
-    {
-      "id": "rss-673b04f5d6c8",
-      "title": "FAA Suspends U.S. Flights in Cuban Airspace After Havana Strikes",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRlVzNUE2UC1rTXl5QW12cnZyU2JUdWEwcWlZV01XRFprTV9kRUgtZTJ1endfMG1NQWxiS2FRSXRaS1JCTzJhQWxaNDNlWW05bHR6WEcwQ3luTHB0Vm4wM2d0eWhHSS1DMnBkcXNVeTQ3SWE5QzhSdUFSU1A2TFZrV0lDaktXQ0xlZXZOUWwzOEdsQ091SXdXZEp4dFdWeHU5OHpWc0ZSak9xSHZxOUducFVjbE02a3VG?oc=5",
-      "source": "ClashReport",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T14:55:00Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
     },
     {
       "id": "rss-f444c15e9270",
@@ -241,18 +246,6 @@
       "coordinates": null
     },
     {
-      "id": "rss-aea29a853256",
-      "title": "US strikes Cuba: what we know as Trump warns of ‘much more powerful’ attack",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pU0FNRTZVUi01cjNwVlNDeHlScVNuZGs0OHM3U2hMeFhma1kxd2RvY1Q4aU1IRzdUZWIyaUthazBZV056alF2WkdHZ1N5ZzFOZDZnUjUybk1wbG8yczNpdTI1UFc4RFVTdmRlaWlhei1JTVFaYkpJ?oc=5",
-      "source": "PinkNews",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T14:37:30Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
       "id": "rss-78691fb2bc55",
       "title": "🚨 AFTERMATH IN CUBA: New images show damage at a Havana shipyard in Cuba following U.S. military strikes announced by President Trump.",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaWt6MU9wcnZ6VXp1aTJjREs2WDNiUThyYnkwVXVFU1N3eDJVWWh5SFMyVWx4MS1TeWJFcjkycUFOR2ZSTV94Z0RzNExFM3lJY0pSZVBORU9hM1N0SElUTXlEcHFMVGRTRFlYUHNZT3p0TFkxREhrdHVRZmFhX0lXcmtSTmVFT2dSbWRDekw5c29lTnEyMTZfdnFvcklzUEpoa2M2U0JaVV9iLXFmam1MbjJxSC03NTZJUUtiSDMyN0cxdWtoby03QUk3UUFNS0duQ01ZZFB4N0g?oc=5",
@@ -280,39 +273,12 @@
       "coordinates": null
     },
     {
-      "id": "rss-97e71b348511",
-      "title": "Cuba airspace restrictions disrupt airline operations",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM01MeTZGSThBSWhNOXhpRnBMY0ktU0c5WkZheEE4cXQxQTVjZG95VGpZYUc5SnVDVU45c2ppRm9WNW5NNEdkWXNLTGdGRVBoTW95aGVtZldqS3V0dDNnWFVydXRhOHI0ZXNPckR3MERjdnRLYi0yVGR3WVFmNl9kcHJiNA?oc=5",
-      "source": "Travel Daily News International",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T14:20:53Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
       "id": "rss-36b849aa0f62",
       "title": "U.S. F-35s Strike Cuban Drone Facilities in Havana, Officials Say",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0xGTVE1dmJyVVJORFd6M3hlUUhnSm5ZbDdKYzJBakthYzdrVEFHTzQ1cmpNWGRMNHhEWjlHRVc3cTFUZnZvVm9pYktJQzc4Nlg5NGJtV0hDVTZ2S1MwQkpDYjVQVGk0cllsWXQ0TUh2UF9ZVHc5NHpyX2psRXZKNzRqeTFqZ0RfTTRyT3VQanF0UFVoYS1hUEVXcnY?oc=5",
       "source": "USNI News",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-28T14:19:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
-    },
-    {
-      "id": "rss-9dd501b8889f",
-      "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaE1kQWVGNW1lQXd6YUNQM254aWU0Z25KS0NibXo3NXpLR1pjTC1rcTdtdEY5WjV3bnNuS0VxT0YxOHIxQ3hpRUpWYy1tTXlhZENoTGpSQVM5azY5UkMwQ2dfV19NamE0T291YzQwNXNmR3pJTGVEWWtpaU5EVFk1ZGlOSFFCUWdyTUpiNXkxNFZpcWxxdHJPQnpyV0daVkQwdVZ4QTZMNHlDTzZEa2hjN1JCTUJKbzJCcU4xSVc1MkZiLTlfUWZkMkxtQ1lqZXMwbThhRHNzaGZOSnBJcXFMX0NyUHRSelJxR3JhaFEwckF0eVFQSTFrUnBMaW9MRUtScVkta3A4QVdkZlFlWmhUTkFNdFZ2dw?oc=5",
-      "source": "WPDE",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T14:13:04Z",
       "language": "English",
       "category": "strike",
       "location_name": "Havana (Citywide / Unspecified)",
@@ -469,18 +435,6 @@
       "coordinates": null
     },
     {
-      "id": "rss-d6c82cbde872",
-      "title": "US airlines banned from Cuban airspace after Trump’s strike on country",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXFzUUZLdlJGeWF5dWFjWHA2QTlYUTYtckczaV9jNnNUOUNqSnNSaDVaUnFTSk5XckhYZE5qQnJIaHUwWG9KUFAyVEpBcGxFQzM4MnZxMGR2QUtBTkJqQWh2cWdpTmRGcTdTT09iUXdvMlhKazlaXzRGSzhXUnU4WE5ZVFZWaW10MlRwdU83NENINlF1c1d6ZGwzdw?oc=5",
-      "source": "The Independent",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T12:09:00Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
       "id": "rss-c62c0ebf1458",
       "title": "World reacts to US military attack on Cuba",
       "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
@@ -563,21 +517,6 @@
       "category": "strike",
       "location_name": null,
       "coordinates": null
-    },
-    {
-      "id": "rss-a592be7dc433",
-      "title": "US-Cuba Tensions LIVE: Washington launches 'precision strike' on Havana, says weapons facility destroyed",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE81anY0a2VabGFhckd4V1ZWbExrR0dhaXJMd2xyd2kxQmoxZFQ5bU1qdUFURXlMT3VQeXZVRm9Pd2xGWWNNa3E5VzRtWE10XzNTamNyZGJhNFFVYjA0cV9TWS02bGxBal9zWko1UF9vLVlzR3J3cHMyeEdXem1YVHkyZW5XLTBQLXdUNGgxdUhHNFNqOTdCZTJwbzBHM1lkYmdRelg3U1d6MDJEVm9V0gGvAUFVX3lxTFBETzVqdjRrZVpsYWFyR3hXVlZsTGtHR2Fpckx3bHJ3aTFCajFkVDltTWp1QVRFeUxPdVB5dlVGb093bEZZY01rcTlXNG1YTXRfM1NqY3JkYmE0UVViMDRxX1NZLTZsbEFqX3NaSjVQX28tWXNHcndwczJ4R1d6bVhUeTJlblctMFAtd1Q0aDF1SEc0U2o5N0JlMnBvMEczWWRiZ1F6WDdTV3owMkRWb1U?oc=5",
-      "source": "Firstpost",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T07:33:58Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
     },
     {
       "id": "rss-1c315a350100",

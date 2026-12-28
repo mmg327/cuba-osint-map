@@ -1,10 +1,6 @@
 {
   "type": "FeatureCollection",
-<<<<<<< Updated upstream
-  "generated_utc": "2026-12-28T16:26:31Z",
-=======
-  "generated_utc": "2026-12-28T16:31:02Z",
->>>>>>> Stashed changes
+  "generated_utc": "2026-12-28T16:36:04Z",
   "features": [
     {
       "type": "Feature",
@@ -15,7 +11,7 @@
         "category": "strike",
         "verification": "automated_osint",
         "is_curated": false,
-        "timestamp_utc": "2026-12-28T16:31:23Z",
+        "timestamp_utc": "2026-12-28T16:33:59Z",
         "local_time_note": "Auto-ingested via The Guardian RSS",
         "location_name": "Havana (Citywide / Unspecified)",
         "precision": "gazetteer_match",
@@ -37,6 +33,40 @@
         "coordinates": [
           -82.35799,
           23.12532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gdelt-a17fe0b5973f",
+      "properties": {
+        "id": "gdelt-a17fe0b5973f",
+        "title": "Cuba attack : Diaz - Canel says US airstrikes hit naval shipyard",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T16:15:00Z",
+        "local_time_note": "Auto-ingested via GDELT Doc API",
+        "location_name": "Casablanca / Port of Havana",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from kfvs12.com matched to Casablanca / Port of Havana. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "kfvs12.com",
+            "url": "https://www.kfvs12.com/2026/12/28/cuban-president-says-us-treacherously-attacked-naval-shipyard-denies-having-offensive-weapons/"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.34424,
+          23.13199
         ]
       }
     },
@@ -76,103 +106,35 @@
     },
     {
       "type": "Feature",
-      "id": "gdelt-db021921650f",
+      "id": "rss-9dd501b8889f",
       "properties": {
-        "id": "gdelt-db021921650f",
-        "title": "From the 1898 occupation to Trump strike on Havana , a history of US - Cuba tensions",
+        "id": "rss-9dd501b8889f",
+        "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
         "category": "strike",
         "verification": "automated_osint",
         "is_curated": false,
-        "timestamp_utc": "2026-12-28T15:30:00Z",
-        "local_time_note": "Auto-ingested via GDELT Doc API",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from businesstimes.com.sg matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "businesstimes.com.sg",
-            "url": "https://www.businesstimes.com.sg/international/1898-occupation-trumps-strike-havana-history-us-cuba-tensions"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.38422,
-          23.10311
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdelt-31f02f3900a4",
-      "properties": {
-        "id": "gdelt-31f02f3900a4",
-        "title": "Trump says US hit Cuba in  precision strike ; Havana says military ready to repel attacks",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T15:30:00Z",
-        "local_time_note": "Auto-ingested via GDELT Doc API",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from businesstimes.com.sg matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "businesstimes.com.sg",
-            "url": "https://www.businesstimes.com.sg/international/global/trump-says-us-hit-cuba-precision-strike-havana-says-military-ready-repel-attacks"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.35497,
-          23.1225
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-673b04f5d6c8",
-      "properties": {
-        "id": "rss-673b04f5d6c8",
-        "title": "FAA Suspends U.S. Flights in Cuban Airspace After Havana Strikes",
-        "category": "airspace",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T14:55:00Z",
+        "timestamp_utc": "2026-12-28T15:13:21Z",
         "local_time_note": "Auto-ingested via Google News RSS",
         "location_name": "Havana (Citywide / Unspecified)",
         "precision": "gazetteer_match",
         "actors": [
           "Automated OSINT Ingestion (Unverified)"
         ],
-        "summary": "Automated news/OSINT dispatch from ClashReport matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "summary": "Automated news/OSINT dispatch from KRXI2 matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
         "counter_claim": "Automated feed item — independent geolocation pending.",
         "casualties": null,
         "sources": [
           {
-            "name": "ClashReport",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRlVzNUE2UC1rTXl5QW12cnZyU2JUdWEwcWlZV01XRFprTV9kRUgtZTJ1endfMG1NQWxiS2FRSXRaS1JCTzJhQWxaNDNlWW05bHR6WEcwQ3luTHB0Vm4wM2d0eWhHSS1DMnBkcXNVeTQ3SWE5QzhSdUFSU1A2TFZrV0lDaktXQ0xlZXZOUWwzOEdsQ091SXdXZEp4dFdWeHU5OHpWc0ZSak9xSHZxOUducFVjbE02a3VG?oc=5"
+            "name": "KRXI2",
+            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNeFFWSXBSVlU5VkVZRjc5dzBNd0pETTFIZ0lRblJYWDRTTm8zTHNoNVVDVGRER096YVZDcHJkLUZkNXVHdDh1SWhDT0EwVG55MG5Kc21zbExKV2VlT3FSS2NDR2JwV3VjWG9XNUtDV1h0Skk5bkRvOEdNV0h4bW5nRGVlLVU2aTFrVk9hUEkwbFpsT1dabW9lYzFFd1lzbktBelR1a0piOVJxaHQ2U3dxbjc0ekNGd1BGaDJGczVoSkFJTXJ3eE1LYzAzTVdJUktla3p3cGxPWEZhS1FFcHg2bEwweWJDNlR6TkUxY1lrTGJJNm42NVV4OUtGb1poSTItWU9DcXdIWEw4UGVabDJ3eXppaUNmek9qQ0lEclRUZGI5RURLN1B5MV9Tcjg0eWoxTzJvZDVxNA?oc=5"
           }
         ]
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.35697,
-          23.12722
+          -82.36171,
+          23.12502
         ]
       }
     },
@@ -280,40 +242,6 @@
     },
     {
       "type": "Feature",
-      "id": "rss-9dd501b8889f",
-      "properties": {
-        "id": "rss-9dd501b8889f",
-        "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T14:13:04Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from WPDE matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "WPDE",
-            "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaE1kQWVGNW1lQXd6YUNQM254aWU0Z25KS0NibXo3NXpLR1pjTC1rcTdtdEY5WjV3bnNuS0VxT0YxOHIxQ3hpRUpWYy1tTXlhZENoTGpSQVM5azY5UkMwQ2dfV19NamE0T291YzQwNXNmR3pJTGVEWWtpaU5EVFk1ZGlOSFFCUWdyTUpiNXkxNFZpcWxxdHJPQnpyV0daVkQwdVZ4QTZMNHlDTzZEa2hjN1JCTUJKbzJCcU4xSVc1MkZiLTlfUWZkMkxtQ1lqZXMwbThhRHNzaGZOSnBJcXFMX0NyUHRSelJxR3JhaFEwckF0eVFQSTFrUnBMaW9MRUtScVkta3A4QVdkZlFlWmhUTkFNdFZ2dw?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.36171,
-          23.12502
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "rss-05000788c28e",
       "properties": {
         "id": "rss-05000788c28e",
@@ -416,40 +344,6 @@
         "coordinates": [
           -81.5775,
           23.0411
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-a592be7dc433",
-      "properties": {
-        "id": "rss-a592be7dc433",
-        "title": "US-Cuba Tensions LIVE: Washington launches 'precision strike' on Havana, says weapons facility destroyed",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T07:33:58Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Firstpost matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Firstpost",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE81anY0a2VabGFhckd4V1ZWbExrR0dhaXJMd2xyd2kxQmoxZFQ5bU1qdUFURXlMT3VQeXZVRm9Pd2xGWWNNa3E5VzRtWE10XzNTamNyZGJhNFFVYjA0cV9TWS02bGxBal9zWko1UF9vLVlzR3J3cHMyeEdXem1YVHkyZW5XLTBQLXdUNGgxdUhHNFNqOTdCZTJwbzBHM1lkYmdRelg3U1d6MDJEVm9V0gGvAUFVX3lxTFBETzVqdjRrZVpsYWFyR3hXVlZsTGtHR2Fpckx3bHJ3aTFCajFkVDltTWp1QVRFeUxPdVB5dlVGb093bEZZY01rcTlXNG1YTXRfM1NqY3JkYmE0UVViMDRxX1NZLTZsbEFqX3NaSjVQX28tWXNHcndwczJ4R1d6bVhUeTJlblctMFAtd1Q0aDF1SEc0U2o5N0JlMnBvMEczWWRiZ1F6WDdTV3owMkRWb1U?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.38589,
-          23.10859
         ]
       }
     },
