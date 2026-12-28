@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-28T16:53:07Z",
+  "generated_utc": "2026-12-28T17:02:28Z",
   "features": [
     {
       "type": "Feature",
@@ -106,6 +106,40 @@
     },
     {
       "type": "Feature",
+      "id": "rss-9dd501b8889f",
+      "properties": {
+        "id": "rss-9dd501b8889f",
+        "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T15:13:21Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from KRXI2 matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "KRXI2",
+            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNeFFWSXBSVlU5VkVZRjc5dzBNd0pETTFIZ0lRblJYWDRTTm8zTHNoNVVDVGRER096YVZDcHJkLUZkNXVHdDh1SWhDT0EwVG55MG5Kc21zbExKV2VlT3FSS2NDR2JwV3VjWG9XNUtDV1h0Skk5bkRvOEdNV0h4bW5nRGVlLVU2aTFrVk9hUEkwbFpsT1dabW9lYzFFd1lzbktBelR1a0piOVJxaHQ2U3dxbjc0ekNGd1BGaDJGczVoSkFJTXJ3eE1LYzAzTVdJUktla3p3cGxPWEZhS1FFcHg2bEwweWJDNlR6TkUxY1lrTGJJNm42NVV4OUtGb1poSTItWU9DcXdIWEw4UGVabDJ3eXppaUNmek9qQ0lEclRUZGI5RURLN1B5MV9Tcjg0eWoxTzJvZDVxNA?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.36171,
+          23.12502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "rss-f444c15e9270",
       "properties": {
         "id": "rss-f444c15e9270",
@@ -203,40 +237,6 @@
         "coordinates": [
           -82.38321,
           23.12386
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-9dd501b8889f",
-      "properties": {
-        "id": "rss-9dd501b8889f",
-        "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T14:13:04Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from WPDE matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "WPDE",
-            "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaE1kQWVGNW1lQXd6YUNQM254aWU0Z25KS0NibXo3NXpLR1pjTC1rcTdtdEY5WjV3bnNuS0VxT0YxOHIxQ3hpRUpWYy1tTXlhZENoTGpSQVM5azY5UkMwQ2dfV19NamE0T291YzQwNXNmR3pJTGVEWWtpaU5EVFk1ZGlOSFFCUWdyTUpiNXkxNFZpcWxxdHJPQnpyV0daVkQwdVZ4QTZMNHlDTzZEa2hjN1JCTUJKbzJCcU4xSVc1MkZiLTlfUWZkMkxtQ1lqZXMwbThhRHNzaGZOSnBJcXFMX0NyUHRSelJxR3JhaFEwckF0eVFQSTFrUnBMaW9MRUtScVkta3A4QVdkZlFlWmhUTkFNdFZ2dw?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.36171,
-          23.12502
         ]
       }
     },

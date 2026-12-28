@@ -1,6 +1,6 @@
 {
   "project": "Cuba OSINT Situation Map",
-  "last_refresh_utc": "2026-12-28T16:53:07Z",
+  "last_refresh_utc": "2026-12-28T17:02:28Z",
   "curated_updated_utc": "2026-12-28T15:55:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
@@ -8,7 +8,6 @@
     "curated_features": 9,
     "automated_features": 9,
     "live_wire_items": 54,
-    "thermal_anomalies": 91,
     "by_category": {
       "strike": 9,
       "airspace": 3,
@@ -38,11 +37,6 @@
     "google_news_rss": {
       "status": "ok",
       "count": 44,
-      "error": null
-    },
-    "nasa_firms": {
-      "status": "ok",
-      "count": 91,
       "error": null
     }
   }

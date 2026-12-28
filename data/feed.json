@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T16:53:07Z",
+  "generated_utc": "2026-12-28T17:02:28Z",
   "count": 54,
   "items": [
     {
@@ -216,6 +216,21 @@
       "coordinates": null
     },
     {
+      "id": "rss-9dd501b8889f",
+      "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNeFFWSXBSVlU5VkVZRjc5dzBNd0pETTFIZ0lRblJYWDRTTm8zTHNoNVVDVGRER096YVZDcHJkLUZkNXVHdDh1SWhDT0EwVG55MG5Kc21zbExKV2VlT3FSS2NDR2JwV3VjWG9XNUtDV1h0Skk5bkRvOEdNV0h4bW5nRGVlLVU2aTFrVk9hUEkwbFpsT1dabW9lYzFFd1lzbktBelR1a0piOVJxaHQ2U3dxbjc0ekNGd1BGaDJGczVoSkFJTXJ3eE1LYzAzTVdJUktla3p3cGxPWEZhS1FFcHg2bEwweWJDNlR6TkUxY1lrTGJJNm42NVV4OUtGb1poSTItWU9DcXdIWEw4UGVabDJ3eXppaUNmek9qQ0lEclRUZGI5RURLN1B5MV9Tcjg0eWoxTzJvZDVxNA?oc=5",
+      "source": "KRXI2",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-28T15:13:21Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
       "id": "rss-7c1fda70d9fb",
       "title": "Indian students detained during protest against US strike on Cuba",
       "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
@@ -324,21 +339,6 @@
       "source": "USNI News",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-28T14:19:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
-    },
-    {
-      "id": "rss-9dd501b8889f",
-      "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaE1kQWVGNW1lQXd6YUNQM254aWU0Z25KS0NibXo3NXpLR1pjTC1rcTdtdEY5WjV3bnNuS0VxT0YxOHIxQ3hpRUpWYy1tTXlhZENoTGpSQVM5azY5UkMwQ2dfV19NamE0T291YzQwNXNmR3pJTGVEWWtpaU5EVFk1ZGlOSFFCUWdyTUpiNXkxNFZpcWxxdHJPQnpyV0daVkQwdVZ4QTZMNHlDTzZEa2hjN1JCTUJKbzJCcU4xSVc1MkZiLTlfUWZkMkxtQ1lqZXMwbThhRHNzaGZOSnBJcXFMX0NyUHRSelJxR3JhaFEwckF0eVFQSTFrUnBMaW9MRUtScVkta3A4QVdkZlFlWmhUTkFNdFZ2dw?oc=5",
-      "source": "WPDE",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T14:13:04Z",
       "language": "English",
       "category": "strike",
       "location_name": "Havana (Citywide / Unspecified)",
@@ -555,6 +555,18 @@
       "coordinates": null
     },
     {
+      "id": "rss-a25486106d07",
+      "title": "NBC News’ José Díaz-Balart examines past U.S.-Cuba military tensions",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfeUNRel82R0h1Vm95UWJLeHUyQjZ2bUNkRUZGVC1qMmpFUUh4UE1Rcnc4WWtRMVlhRFN4WFdVN1k3QnRhbmlsNmNNSUFZZlhNbDIyaUJidzlLNXRaVTV30gFcQVVfeXFMTVVFdnBBYUowUFFNS2lqRExqNWFqUjFrRURqczk3aUVONUxGUGI0WTJkSFNNdEo2dXI2UVpPM3RpaTdKNGtMRHJweUtYSHpJZE5TM2xQMlFQOU0ybjE?oc=5",
+      "source": "Modern Ghana",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-28T10:50:00Z",
+      "language": "English",
+      "category": "posture",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
       "id": "rss-ca8c312b66b6",
       "title": "US launches ‘precision strike’ against Cuba, Trump says",
       "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
@@ -575,18 +587,6 @@
       "timestamp_utc": "2026-12-28T10:35:26Z",
       "language": "English",
       "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-a25486106d07",
-      "title": "NBC News’ José Díaz-Balart examines past U.S.-Cuba military tensions",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tUmlCbU5QbGRNTVhYZVp0bjlFNzJCVWd6S0Y0aTdGZ3pBbnQyVVJ4bDcxNnA0R0hhMkh4bTNVTmlOaHFpTVNONW5tVE1ZYTJObnE2UGJCRy04RmpyYTN4OHVWZWg1UDJWUUticmxFbDAzYmg2?oc=5",
-      "source": "Yahoo",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T10:17:32Z",
-      "language": "English",
-      "category": "posture",
       "location_name": null,
       "coordinates": null
     },
@@ -644,7 +644,7 @@
     {
       "id": "rss-abd35a764e7b",
       "title": "Caribbean Community offers to mediate to avert US-Cuba military conflict",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmg2V0Y4VXN1eXNnMmJyRkdaNEpkOGFQV2kxS0JCdFNTUFVnRVYwWXpqS3l4SmNjcWk4bmFQU1IybjcxQ2t5RlVMYU4wR0IxbVdTblZOaFZvSUFlVHRDM3hSM1VHTnhXQUlTejg5enBCWDdzSWhpQXJicElMMHFrRU1ydWt5VGY2NWkyU2N2V1JZN0NKLU5GdG5xSGI3OUJNaTRQVUhXb3BCZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcml5d1hlUEI0dHVYbm5FU3Nxd2RSZ2JXUGdsamM5QkFFaWRpLWh5Zmpobkh3R3RzMDBqb3BBMnMtSjBMOWRkLWhZQW1zMXloRTNPeHJrVi1GdEd1NGsyVk9zU2dmUWN4blhXcll4ZnFCekpYUXNIby1ISVU0aE40S29XUFZqMEhkVnVFTnF1dVJJbEZQVVptcmpfNkRROFBhREdYNFBjQ1d6Qzc5S1RvU20xMkE2UkhoOUtORDFTY05Rei0ydnc?oc=5",
       "source": "联合早报",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-27T23:57:50Z",
