@@ -1,7 +1,75 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-28T17:02:28Z",
+  "generated_utc": "2026-12-29T00:44:03Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-88753a7fca63",
+      "properties": {
+        "id": "rss-88753a7fca63",
+        "title": "Cuba vows no surrender after U.S. bombs Havana shipyard",
+        "category": "posture",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T23:18:58Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Canadian Affairs matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Canadian Affairs",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTDhrcFF6ajBsakFoM2ljMm5va2J2Yk52SjE1QS13WTJjWmg2Ykx3aHRGUERFME1zVGRtWlJYT2VrNHJCeTk4ZF9tbDdZRnZKZndjbUJKdXVlSzNJLTNPSkJ4Q2NrZW9fUHB0czBEUzROak84bl9hb0lyaFRTV0Y3RUtnZklHQ3JYVGpldUlnd0ZMWi05ajY4MmtNeTE4T21M?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.37665,
+          23.10094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-4057a26bbf30",
+      "properties": {
+        "id": "rss-4057a26bbf30",
+        "title": "Flashbacks to 1962: Havana raid stirs memories of Cuban missile crisis",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T20:03:34Z",
+        "local_time_note": "Auto-ingested via The Guardian RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Guardian matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35225,
+          23.12279
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-a268d28a9edc",
@@ -140,6 +208,40 @@
     },
     {
       "type": "Feature",
+      "id": "rss-673b04f5d6c8",
+      "properties": {
+        "id": "rss-673b04f5d6c8",
+        "title": "FAA Suspends U.S. Flights in Cuban Airspace After Havana Strikes",
+        "category": "airspace",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T14:57:17Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from ClashReport matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "ClashReport",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRlVzNUE2UC1rTXl5QW12cnZyU2JUdWEwcWlZV01XRFprTV9kRUgtZTJ1endfMG1NQWxiS2FRSXRaS1JCTzJhQWxaNDNlWW05bHR6WEcwQ3luTHB0Vm4wM2d0eWhHSS1DMnBkcXNVeTQ3SWE5QzhSdUFSU1A2TFZrV0lDaktXQ0xlZXZOUWwzOEdsQ091SXdXZEp4dFdWeHU5OHpWc0ZSak9xSHZxOUducFVjbE02a3VG?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35697,
+          23.12722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "rss-f444c15e9270",
       "properties": {
         "id": "rss-f444c15e9270",
@@ -242,40 +344,6 @@
     },
     {
       "type": "Feature",
-      "id": "rss-05000788c28e",
-      "properties": {
-        "id": "rss-05000788c28e",
-        "title": "Is it safe to travel to Cuba? Airspace restricted after Trump launches US strikes on Havana",
-        "category": "airspace",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T13:07:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Independent matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Independent",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0VjdllMWHFYWXhscTdUVmxWSE13aE5lN0dUMjRtS19Fb0twTldkLTJJZ1BQQUFRaUNFaEQwd1NTRUpkOTU1bThfSG1DaV9vUHhRSzBvMTFDMW1MRTRGcFNtYmR6aVJXY1htbDNSMjhFNGlVbGhhWGNZdExYMDJkbFc0bVNfRElpQWZ6dG1PMFFUU1RZRWdKeE95ZU0xMFBiXy16c3o4TGpBWmlwOXc?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.35761,
-          23.1286
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "curated-us-embassy-shelter-diplomatic-rupture",
       "properties": {
         "id": "curated-us-embassy-shelter-diplomatic-rupture",
@@ -344,40 +412,6 @@
         "coordinates": [
           -81.5775,
           23.0411
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-a592be7dc433",
-      "properties": {
-        "id": "rss-a592be7dc433",
-        "title": "US-Cuba Tensions LIVE: Washington launches 'precision strike' on Havana, says weapons facility destroyed",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T07:33:58Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Firstpost matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Firstpost",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE81anY0a2VabGFhckd4V1ZWbExrR0dhaXJMd2xyd2kxQmoxZFQ5bU1qdUFURXlMT3VQeXZVRm9Pd2xGWWNNa3E5VzRtWE10XzNTamNyZGJhNFFVYjA0cV9TWS02bGxBal9zWko1UF9vLVlzR3J3cHMyeEdXem1YVHkyZW5XLTBQLXdUNGgxdUhHNFNqOTdCZTJwbzBHM1lkYmdRelg3U1d6MDJEVm9V0gGvAUFVX3lxTFBETzVqdjRrZVpsYWFyR3hXVlZsTGtHR2Fpckx3bHJ3aTFCajFkVDltTWp1QVRFeUxPdVB5dlVGb093bEZZY01rcTlXNG1YTXRfM1NqY3JkYmE0UVViMDRxX1NZLTZsbEFqX3NaSjVQX28tWXNHcndwczJ4R1d6bVhUeTJlblctMFAtd1Q0aDF1SEc0U2o5N0JlMnBvMEczWWRiZ1F6WDdTV3owMkRWb1U?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.38589,
-          23.10859
         ]
       }
     },
