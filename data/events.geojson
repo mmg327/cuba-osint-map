@@ -1,7 +1,41 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-29T00:44:03Z",
+  "generated_utc": "2026-12-29T07:57:34Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-b8868939f6e6",
+      "properties": {
+        "id": "rss-b8868939f6e6",
+        "title": "Thousands march in Havana to condemn US military strikes",
+        "category": "diplomatic",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-29T05:22:18Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.37378,
+          23.10345
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-88753a7fca63",
@@ -33,6 +67,40 @@
         "coordinates": [
           -82.37665,
           23.10094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-9be589cda9e4",
+      "properties": {
+        "id": "rss-9be589cda9e4",
+        "title": "FAA Bans U.S. Operators from Cuban Airspace after Airstrikes on Havana",
+        "category": "airspace",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-28T22:04:34Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Aviation International News matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Aviation International News",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWRXTGc1TXdBWjZHbG5FT3E3YTJ0V3B3N291Q19BRWdtMFJ6VElJNm5QM0RqVmVBd0FfdTcwTnNHSGM0eXBxOHZWdnRES1F3dEQ3cDNjcERUZGI4S0RncG9nd25Zcjdlb19tOG5ZUkJ6QWZNZGEwSjNiTW4yX1p0MXMybTJPbVdTODdHelpHMFJZTGR0YU44OWtWVUxoTkIzLW14am9QNHJKR0toVmNMbXZFSQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35444,
+          23.11676
         ]
       }
     },
@@ -203,142 +271,6 @@
         "coordinates": [
           -82.36171,
           23.12502
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-673b04f5d6c8",
-      "properties": {
-        "id": "rss-673b04f5d6c8",
-        "title": "FAA Suspends U.S. Flights in Cuban Airspace After Havana Strikes",
-        "category": "airspace",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T14:57:17Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from ClashReport matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "ClashReport",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRlVzNUE2UC1rTXl5QW12cnZyU2JUdWEwcWlZV01XRFprTV9kRUgtZTJ1endfMG1NQWxiS2FRSXRaS1JCTzJhQWxaNDNlWW05bHR6WEcwQ3luTHB0Vm4wM2d0eWhHSS1DMnBkcXNVeTQ3SWE5QzhSdUFSU1A2TFZrV0lDaktXQ0xlZXZOUWwzOEdsQ091SXdXZEp4dFdWeHU5OHpWc0ZSak9xSHZxOUducFVjbE02a3VG?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.35697,
-          23.12722
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-f444c15e9270",
-      "properties": {
-        "id": "rss-f444c15e9270",
-        "title": "US strikes Cuba drone facility, Havana denies posing a threat",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T14:54:50Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from DW.com matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "DW.com",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3RtMWt3LXpXMU9ERFJhbm5xSm8ydUtISXlUZGYzeGh6SXJqTTVlemZPdGpvb0x1VjVYSFcxNFlsQVNNbUZDZGl0Vmp2eDY5VXNPNEo5QVBuSlZGYUllR1hXUTNiSWo0Y2ZyUXNuQ3pvS24zMVREWXJoQ1YxM3Q2MWJDZTdoRUE5Y01vY0tZTG40X1AyMERsaWRUWEU?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.3787,
-          23.11215
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-78691fb2bc55",
-      "properties": {
-        "id": "rss-78691fb2bc55",
-        "title": "🚨 AFTERMATH IN CUBA: New images show damage at a Havana shipyard in Cuba following U.S. military strikes announced by President Trump.",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T14:33:41Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Facebook matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaWt6MU9wcnZ6VXp1aTJjREs2WDNiUThyYnkwVXVFU1N3eDJVWWh5SFMyVWx4MS1TeWJFcjkycUFOR2ZSTV94Z0RzNExFM3lJY0pSZVBORU9hM1N0SElUTXlEcHFMVGRTRFlYUHNZT3p0TFkxREhrdHVRZmFhX0lXcmtSTmVFT2dSbWRDekw5c29lTnEyMTZfdnFvcklzUEpoa2M2U0JaVV9iLXFmam1MbjJxSC03NTZJUUtiSDMyN0cxdWtoby03QUk3UUFNS0duQ01ZZFB4N0g?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.36143,
-          23.12448
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-36b849aa0f62",
-      "properties": {
-        "id": "rss-36b849aa0f62",
-        "title": "U.S. F-35s Strike Cuban Drone Facilities in Havana, Officials Say",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T14:19:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from USNI News matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "USNI News",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0xGTVE1dmJyVVJORFd6M3hlUUhnSm5ZbDdKYzJBakthYzdrVEFHTzQ1cmpNWGRMNHhEWjlHRVc3cTFUZnZvVm9pYktJQzc4Nlg5NGJtV0hDVTZ2S1MwQkpDYjVQVGk0cllsWXQ0TUh2UF9ZVHc5NHpyX2psRXZKNzRqeTFqZ0RfTTRyT3VQanF0UFVoYS1hUEVXcnY?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.38321,
-          23.12386
         ]
       }
     },
