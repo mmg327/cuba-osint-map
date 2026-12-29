@@ -1,7 +1,41 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-29T16:43:46Z",
+  "generated_utc": "2026-12-29T22:20:25Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-40cb7f540eee",
+      "properties": {
+        "id": "rss-40cb7f540eee",
+        "title": "Cuba severs diplomatic ties with US after strikes on Havana shipyard",
+        "category": "diplomatic",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-29T15:59:04Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Jerusalem Post matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Jerusalem Post",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDhHTjZwdF9RcU1WbjFETjFJd3hRTUNuVlFqaDJNNUxBbEpJN3pkSVZZdHZRRXBaV0dHaHM4elJYenltUFlIVGk4ZTNPVWFBUnk1SjFNckNDYkRSVHg4?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35597,
+          23.11602
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-b8868939f6e6",
@@ -101,74 +135,6 @@
         "coordinates": [
           -82.37665,
           23.10094
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-9be589cda9e4",
-      "properties": {
-        "id": "rss-9be589cda9e4",
-        "title": "FAA Bans U.S. Operators from Cuban Airspace after Airstrikes on Havana",
-        "category": "airspace",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T22:04:34Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Aviation International News matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Aviation International News",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWRXTGc1TXdBWjZHbG5FT3E3YTJ0V3B3N291Q19BRWdtMFJ6VElJNm5QM0RqVmVBd0FfdTcwTnNHSGM0eXBxOHZWdnRES1F3dEQ3cDNjcERUZGI4S0RncG9nd25Zcjdlb19tOG5ZUkJ6QWZNZGEwSjNiTW4yX1p0MXMybTJPbVdTODdHelpHMFJZTGR0YU44OWtWVUxoTkIzLW14am9QNHJKR0toVmNMbXZFSQ?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.35444,
-          23.11676
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-4057a26bbf30",
-      "properties": {
-        "id": "rss-4057a26bbf30",
-        "title": "Flashbacks to 1962: Havana raid stirs memories of Cuban missile crisis",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T20:03:34Z",
-        "local_time_note": "Auto-ingested via The Guardian RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Guardian matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.35225,
-          23.12279
         ]
       }
     },
