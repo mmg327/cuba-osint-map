@@ -1,0 +1,1725 @@
+{
+  "type": "FeatureCollection",
+  "generated_utc": "2026-12-29T16:43:46Z",
+  "date": "2026-12-28",
+  "monitored_cells": 1875,
+  "source": "gpsjam.org",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444e69ffffffff",
+      "properties": {
+        "id": "gpsjam-8444e69ffffffff",
+        "hex": "8444e69ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 34,
+        "bad_aircraft": 2,
+        "total_aircraft": 36,
+        "pct_bad": 5.56,
+        "severity": "medium",
+        "center_lat": 29.3934,
+        "center_lon": -84.3135,
+        "source_url": "https://gpsjam.org/?lat=29.393&lon=-84.313&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.3261,
+              29.15476
+            ],
+            [
+              -84.09946,
+              29.25997
+            ],
+            [
+              -84.0864,
+              29.49819
+            ],
+            [
+              -84.30084,
+              29.63185
+            ],
+            [
+              -84.5286,
+              29.52674
+            ],
+            [
+              -84.54079,
+              29.28787
+            ],
+            [
+              -84.3261,
+              29.15476
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-844cd43ffffffff",
+      "properties": {
+        "id": "gpsjam-844cd43ffffffff",
+        "hex": "844cd43ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 88,
+        "bad_aircraft": 1,
+        "total_aircraft": 89,
+        "pct_bad": 1.12,
+        "severity": "low",
+        "center_lat": 18.6064,
+        "center_lon": -69.9615,
+        "source_url": "https://gpsjam.org/?lat=18.606&lon=-69.962&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -69.98787,
+              18.80012
+            ],
+            [
+              -70.16843,
+              18.70533
+            ],
+            [
+              -70.14217,
+              18.51117
+            ],
+            [
+              -69.93515,
+              18.41208
+            ],
+            [
+              -69.75486,
+              18.50732
+            ],
+            [
+              -69.78131,
+              18.7012
+            ],
+            [
+              -69.98787,
+              18.80012
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444037ffffffff",
+      "properties": {
+        "id": "gpsjam-8444037ffffffff",
+        "hex": "8444037ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 151,
+        "bad_aircraft": 1,
+        "total_aircraft": 152,
+        "pct_bad": 0.66,
+        "severity": "low",
+        "center_lat": 26.893,
+        "center_lon": -84.66,
+        "source_url": "https://gpsjam.org/?lat=26.893&lon=-84.660&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.67162,
+              26.65312
+            ],
+            [
+              -84.4493,
+              26.76279
+            ],
+            [
+              -84.43721,
+              27.00234
+            ],
+            [
+              -84.64826,
+              27.13288
+            ],
+            [
+              -84.87164,
+              27.02328
+            ],
+            [
+              -84.8829,
+              26.78306
+            ],
+            [
+              -84.67162,
+              26.65312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444521ffffffff",
+      "properties": {
+        "id": "gpsjam-8444521ffffffff",
+        "hex": "8444521ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 318,
+        "bad_aircraft": 2,
+        "total_aircraft": 320,
+        "pct_bad": 0.62,
+        "severity": "low",
+        "center_lat": 30.9894,
+        "center_lon": -86.9657,
+        "source_url": "https://gpsjam.org/?lat=30.989&lon=-86.966&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -86.97307,
+              30.74802
+            ],
+            [
+              -86.73876,
+              30.85696
+            ],
+            [
+              -86.73091,
+              31.098
+            ],
+            [
+              -86.95833,
+              31.23067
+            ],
+            [
+              -87.19376,
+              31.12178
+            ],
+            [
+              -87.20064,
+              30.88016
+            ],
+            [
+              -86.97307,
+              30.74802
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444567ffffffff",
+      "properties": {
+        "id": "gpsjam-8444567ffffffff",
+        "hex": "8444567ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 167,
+        "bad_aircraft": 1,
+        "total_aircraft": 168,
+        "pct_bad": 0.6,
+        "severity": "low",
+        "center_lat": 30.2646,
+        "center_lon": -86.9877,
+        "source_url": "https://gpsjam.org/?lat=30.265&lon=-86.988&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -86.99495,
+              30.02265
+            ],
+            [
+              -86.76211,
+              30.13276
+            ],
+            [
+              -86.75436,
+              30.37434
+            ],
+            [
+              -86.98039,
+              30.5064
+            ],
+            [
+              -87.21433,
+              30.39634
+            ],
+            [
+              -87.22113,
+              30.15417
+            ],
+            [
+              -86.99495,
+              30.02265
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444563ffffffff",
+      "properties": {
+        "id": "gpsjam-8444563ffffffff",
+        "hex": "8444563ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 171,
+        "bad_aircraft": 1,
+        "total_aircraft": 172,
+        "pct_bad": 0.58,
+        "severity": "low",
+        "center_lat": 30.2856,
+        "center_lon": -87.4484,
+        "source_url": "https://gpsjam.org/?lat=30.286&lon=-87.448&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.45468,
+              30.04301
+            ],
+            [
+              -87.22113,
+              30.15417
+            ],
+            [
+              -87.21433,
+              30.39634
+            ],
+            [
+              -87.44204,
+              30.52794
+            ],
+            [
+              -87.67669,
+              30.41682
+            ],
+            [
+              -87.68253,
+              30.17406
+            ],
+            [
+              -87.45468,
+              30.04301
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444125ffffffff",
+      "properties": {
+        "id": "gpsjam-8444125ffffffff",
+        "hex": "8444125ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 370,
+        "bad_aircraft": 2,
+        "total_aircraft": 372,
+        "pct_bad": 0.54,
+        "severity": "low",
+        "center_lat": 25.5961,
+        "center_lon": -80.7364,
+        "source_url": "https://gpsjam.org/?lat=25.596&lon=-80.736&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.75519,
+              25.36283
+            ],
+            [
+              -80.54311,
+              25.46568
+            ],
+            [
+              -80.52391,
+              25.69861
+            ],
+            [
+              -80.71751,
+              25.82942
+            ],
+            [
+              -80.93066,
+              25.72672
+            ],
+            [
+              -80.94914,
+              25.49304
+            ],
+            [
+              -80.75519,
+              25.36283
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444527ffffffff",
+      "properties": {
+        "id": "gpsjam-8444527ffffffff",
+        "hex": "8444527ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 219,
+        "bad_aircraft": 1,
+        "total_aircraft": 220,
+        "pct_bad": 0.45,
+        "severity": "low",
+        "center_lat": 31.3388,
+        "center_lon": -86.723,
+        "source_url": "https://gpsjam.org/?lat=31.339&lon=-86.723&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -86.73091,
+              31.098
+            ],
+            [
+              -86.49623,
+              31.20582
+            ],
+            [
+              -86.48785,
+              31.44625
+            ],
+            [
+              -86.71511,
+              31.57946
+            ],
+            [
+              -86.95091,
+              31.4717
+            ],
+            [
+              -86.95833,
+              31.23067
+            ],
+            [
+              -86.73091,
+              31.098
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-844452dffffffff",
+      "properties": {
+        "id": "gpsjam-844452dffffffff",
+        "hex": "844452dffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 258,
+        "bad_aircraft": 1,
+        "total_aircraft": 259,
+        "pct_bad": 0.39,
+        "severity": "low",
+        "center_lat": 30.6157,
+        "center_lon": -86.7466,
+        "source_url": "https://gpsjam.org/?lat=30.616&lon=-86.747&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -86.75436,
+              30.37434
+            ],
+            [
+              -86.52116,
+              30.48335
+            ],
+            [
+              -86.51289,
+              30.72436
+            ],
+            [
+              -86.73876,
+              30.85696
+            ],
+            [
+              -86.97307,
+              30.74802
+            ],
+            [
+              -86.98039,
+              30.5064
+            ],
+            [
+              -86.75436,
+              30.37434
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-844413bffffffff",
+      "properties": {
+        "id": "gpsjam-844413bffffffff",
+        "hex": "844413bffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 336,
+        "bad_aircraft": 1,
+        "total_aircraft": 337,
+        "pct_bad": 0.3,
+        "severity": "low",
+        "center_lat": 26.4078,
+        "center_lon": -82.3348,
+        "source_url": "https://gpsjam.org/?lat=26.408&lon=-82.335&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -82.35078,
+              26.17159
+            ],
+            [
+              -82.1338,
+              26.27679
+            ],
+            [
+              -82.11736,
+              26.51257
+            ],
+            [
+              -82.31869,
+              26.64388
+            ],
+            [
+              -82.53675,
+              26.5388
+            ],
+            [
+              -82.5524,
+              26.3023
+            ],
+            [
+              -82.35078,
+              26.17159
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444529ffffffff",
+      "properties": {
+        "id": "gpsjam-8444529ffffffff",
+        "hex": "8444529ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 344,
+        "bad_aircraft": 1,
+        "total_aircraft": 345,
+        "pct_bad": 0.29,
+        "severity": "low",
+        "center_lat": 30.6383,
+        "center_lon": -87.2075,
+        "source_url": "https://gpsjam.org/?lat=30.638&lon=-87.208&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.21433,
+              30.39634
+            ],
+            [
+              -86.98039,
+              30.5064
+            ],
+            [
+              -86.97307,
+              30.74802
+            ],
+            [
+              -87.20064,
+              30.88016
+            ],
+            [
+              -87.43568,
+              30.77015
+            ],
+            [
+              -87.44204,
+              30.52794
+            ],
+            [
+              -87.21433,
+              30.39634
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444133ffffffff",
+      "properties": {
+        "id": "gpsjam-8444133ffffffff",
+        "hex": "8444133ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 736,
+        "bad_aircraft": 2,
+        "total_aircraft": 738,
+        "pct_bad": 0.27,
+        "severity": "low",
+        "center_lat": 26.7483,
+        "center_lon": -82.1009,
+        "source_url": "https://gpsjam.org/?lat=26.748&lon=-82.101&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -82.11736,
+              26.51257
+            ],
+            [
+              -81.90021,
+              26.61676
+            ],
+            [
+              -81.88329,
+              26.85212
+            ],
+            [
+              -82.0843,
+              26.98401
+            ],
+            [
+              -82.30254,
+              26.87996
+            ],
+            [
+              -82.31869,
+              26.64388
+            ],
+            [
+              -82.11736,
+              26.51257
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444a87ffffffff",
+      "properties": {
+        "id": "gpsjam-8444a87ffffffff",
+        "hex": "8444a87ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 373,
+        "bad_aircraft": 1,
+        "total_aircraft": 374,
+        "pct_bad": 0.27,
+        "severity": "low",
+        "center_lat": 28.0256,
+        "center_lon": -80.3278,
+        "source_url": "https://gpsjam.org/?lat=28.026&lon=-80.328&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.34774,
+              27.7932
+            ],
+            [
+              -80.13192,
+              27.89144
+            ],
+            [
+              -80.11156,
+              28.12341
+            ],
+            [
+              -80.30774,
+              28.2579
+            ],
+            [
+              -80.52467,
+              28.15985
+            ],
+            [
+              -80.54429,
+              27.92713
+            ],
+            [
+              -80.34774,
+              27.7932
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444f4dffffffff",
+      "properties": {
+        "id": "gpsjam-8444f4dffffffff",
+        "hex": "8444f4dffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 812,
+        "bad_aircraft": 2,
+        "total_aircraft": 814,
+        "pct_bad": 0.25,
+        "severity": "low",
+        "center_lat": 28.8668,
+        "center_lon": -81.9494,
+        "source_url": "https://gpsjam.org/?lat=28.867&lon=-81.949&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.96649,
+              28.63181
+            ],
+            [
+              -81.74551,
+              28.73239
+            ],
+            [
+              -81.72798,
+              28.96698
+            ],
+            [
+              -81.93223,
+              29.1017
+            ],
+            [
+              -82.15433,
+              29.00128
+            ],
+            [
+              -82.17107,
+              28.76597
+            ],
+            [
+              -81.96649,
+              28.63181
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444f31ffffffff",
+      "properties": {
+        "id": "gpsjam-8444f31ffffffff",
+        "hex": "8444f31ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 913,
+        "bad_aircraft": 2,
+        "total_aircraft": 915,
+        "pct_bad": 0.22,
+        "severity": "low",
+        "center_lat": 31.3047,
+        "center_lon": -81.5487,
+        "source_url": "https://gpsjam.org/?lat=31.305&lon=-81.549&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.56697,
+              31.07173
+            ],
+            [
+              -81.34186,
+              31.16728
+            ],
+            [
+              -81.32316,
+              31.39981
+            ],
+            [
+              -81.53038,
+              31.5375
+            ],
+            [
+              -81.75667,
+              31.44215
+            ],
+            [
+              -81.77455,
+              31.20891
+            ],
+            [
+              -81.56697,
+              31.07173
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444123ffffffff",
+      "properties": {
+        "id": "gpsjam-8444123ffffffff",
+        "hex": "8444123ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 466,
+        "bad_aircraft": 1,
+        "total_aircraft": 467,
+        "pct_bad": 0.21,
+        "severity": "low",
+        "center_lat": 25.9882,
+        "center_lon": -81.3222,
+        "source_url": "https://gpsjam.org/?lat=25.988&lon=-81.322&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.34002,
+              25.75385
+            ],
+            [
+              -81.12593,
+              25.85742
+            ],
+            [
+              -81.10772,
+              26.09143
+            ],
+            [
+              -81.30432,
+              26.22261
+            ],
+            [
+              -81.51948,
+              26.11918
+            ],
+            [
+              -81.53696,
+              25.88443
+            ],
+            [
+              -81.34002,
+              25.75385
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444acdffffffff",
+      "properties": {
+        "id": "gpsjam-8444acdffffffff",
+        "hex": "8444acdffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 972,
+        "bad_aircraft": 2,
+        "total_aircraft": 974,
+        "pct_bad": 0.21,
+        "severity": "low",
+        "center_lat": 26.2959,
+        "center_lon": -80.6795,
+        "source_url": "https://gpsjam.org/?lat=26.296&lon=-80.680&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.69856,
+              26.06269
+            ],
+            [
+              -80.48529,
+              26.1644
+            ],
+            [
+              -80.46587,
+              26.39724
+            ],
+            [
+              -80.66045,
+              26.52914
+            ],
+            [
+              -80.8748,
+              26.42759
+            ],
+            [
+              -80.89349,
+              26.194
+            ],
+            [
+              -80.69856,
+              26.06269
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444a13ffffffff",
+      "properties": {
+        "id": "gpsjam-8444a13ffffffff",
+        "hex": "8444a13ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 1143,
+        "bad_aircraft": 2,
+        "total_aircraft": 1145,
+        "pct_bad": 0.17,
+        "severity": "low",
+        "center_lat": 26.2655,
+        "center_lon": -80.2723,
+        "source_url": "https://gpsjam.org/?lat=26.265&lon=-80.272&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.29204,
+              26.03298
+            ],
+            [
+              -80.07973,
+              26.13383
+            ],
+            [
+              -80.05959,
+              26.36593
+            ],
+            [
+              -80.25248,
+              26.49793
+            ],
+            [
+              -80.46587,
+              26.39724
+            ],
+            [
+              -80.48529,
+              26.1644
+            ],
+            [
+              -80.29204,
+              26.03298
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444f6dffffffff",
+      "properties": {
+        "id": "gpsjam-8444f6dffffffff",
+        "hex": "8444f6dffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 591,
+        "bad_aircraft": 1,
+        "total_aircraft": 592,
+        "pct_bad": 0.17,
+        "severity": "low",
+        "center_lat": 29.128,
+        "center_lon": -80.8643,
+        "source_url": "https://gpsjam.org/?lat=29.128&lon=-80.864&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.88346,
+              28.89501
+            ],
+            [
+              -80.66428,
+              28.99268
+            ],
+            [
+              -80.64468,
+              29.22526
+            ],
+            [
+              -80.84504,
+              29.36091
+            ],
+            [
+              -81.06536,
+              29.26344
+            ],
+            [
+              -81.08418,
+              29.03013
+            ],
+            [
+              -80.88346,
+              28.89501
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444f0dffffffff",
+      "properties": {
+        "id": "gpsjam-8444f0dffffffff",
+        "hex": "8444f0dffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 684,
+        "bad_aircraft": 1,
+        "total_aircraft": 685,
+        "pct_bad": 0.15,
+        "severity": "low",
+        "center_lat": 29.904,
+        "center_lon": -81.6571,
+        "source_url": "https://gpsjam.org/?lat=29.904&lon=-81.657&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.67496,
+              29.66997
+            ],
+            [
+              -81.45251,
+              29.76818
+            ],
+            [
+              -81.43425,
+              30.00179
+            ],
+            [
+              -81.63925,
+              30.1379
+            ],
+            [
+              -81.86286,
+              30.03987
+            ],
+            [
+              -81.8803,
+              29.80555
+            ],
+            [
+              -81.67496,
+              29.66997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444a19ffffffff",
+      "properties": {
+        "id": "gpsjam-8444a19ffffffff",
+        "hex": "8444a19ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 708,
+        "bad_aircraft": 1,
+        "total_aircraft": 709,
+        "pct_bad": 0.14,
+        "severity": "low",
+        "center_lat": 25.5679,
+        "center_lon": -80.3313,
+        "source_url": "https://gpsjam.org/?lat=25.568&lon=-80.331&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.35082,
+              25.33536
+            ],
+            [
+              -80.13969,
+              25.43737
+            ],
+            [
+              -80.11978,
+              25.66954
+            ],
+            [
+              -80.31171,
+              25.80046
+            ],
+            [
+              -80.52391,
+              25.69861
+            ],
+            [
+              -80.54311,
+              25.46568
+            ],
+            [
+              -80.35082,
+              25.33536
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-84441e7ffffffff",
+      "properties": {
+        "id": "gpsjam-84441e7ffffffff",
+        "hex": "84441e7ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 787,
+        "bad_aircraft": 1,
+        "total_aircraft": 788,
+        "pct_bad": 0.13,
+        "severity": "low",
+        "center_lat": 27.4843,
+        "center_lon": -82.4735,
+        "source_url": "https://gpsjam.org/?lat=27.484&lon=-82.473&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -82.4894,
+              27.24802
+            ],
+            [
+              -82.27007,
+              27.35195
+            ],
+            [
+              -82.25373,
+              27.58784
+            ],
+            [
+              -82.45752,
+              27.72052
+            ],
+            [
+              -82.67795,
+              27.61672
+            ],
+            [
+              -82.69349,
+              27.38012
+            ],
+            [
+              -82.4894,
+              27.24802
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444a9bffffffff",
+      "properties": {
+        "id": "gpsjam-8444a9bffffffff",
+        "hex": "8444a9bffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 743,
+        "bad_aircraft": 1,
+        "total_aircraft": 744,
+        "pct_bad": 0.13,
+        "severity": "low",
+        "center_lat": 28.4977,
+        "center_lon": -81.763,
+        "source_url": "https://gpsjam.org/?lat=28.498&lon=-81.763&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.78037,
+              28.26287
+            ],
+            [
+              -81.56051,
+              28.36362
+            ],
+            [
+              -81.54269,
+              28.59802
+            ],
+            [
+              -81.74551,
+              28.73239
+            ],
+            [
+              -81.96649,
+              28.63181
+            ],
+            [
+              -81.98353,
+              28.39669
+            ],
+            [
+              -81.78037,
+              28.26287
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444131ffffffff",
+      "properties": {
+        "id": "gpsjam-8444131ffffffff",
+        "hex": "8444131ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 857,
+        "bad_aircraft": 1,
+        "total_aircraft": 858,
+        "pct_bad": 0.12,
+        "severity": "low",
+        "center_lat": 26.3814,
+        "center_lon": -81.9171,
+        "source_url": "https://gpsjam.org/?lat=26.381&lon=-81.917&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.93384,
+              26.14591
+            ],
+            [
+              -81.71777,
+              26.25022
+            ],
+            [
+              -81.70057,
+              26.48528
+            ],
+            [
+              -81.90021,
+              26.61676
+            ],
+            [
+              -82.11736,
+              26.51257
+            ],
+            [
+              -82.1338,
+              26.27679
+            ],
+            [
+              -81.93384,
+              26.14591
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444a89ffffffff",
+      "properties": {
+        "id": "gpsjam-8444a89ffffffff",
+        "hex": "8444a89ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 810,
+        "bad_aircraft": 1,
+        "total_aircraft": 811,
+        "pct_bad": 0.12,
+        "severity": "low",
+        "center_lat": 27.3615,
+        "center_lon": -80.7993,
+        "source_url": "https://gpsjam.org/?lat=27.361&lon=-80.799&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.81828,
+              27.1281
+            ],
+            [
+              -80.60271,
+              27.22844
+            ],
+            [
+              -80.58331,
+              27.46142
+            ],
+            [
+              -80.78024,
+              27.59479
+            ],
+            [
+              -80.99691,
+              27.49461
+            ],
+            [
+              -81.01556,
+              27.26089
+            ],
+            [
+              -80.81828,
+              27.1281
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444137ffffffff",
+      "properties": {
+        "id": "gpsjam-8444137ffffffff",
+        "hex": "8444137ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 899,
+        "bad_aircraft": 1,
+        "total_aircraft": 900,
+        "pct_bad": 0.11,
+        "severity": "low",
+        "center_lat": 26.7203,
+        "center_lon": -81.6833,
+        "source_url": "https://gpsjam.org/?lat=26.720&lon=-81.683&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.70057,
+              26.48528
+            ],
+            [
+              -81.48433,
+              26.58858
+            ],
+            [
+              -81.46665,
+              26.82321
+            ],
+            [
+              -81.66597,
+              26.95527
+            ],
+            [
+              -81.88329,
+              26.85212
+            ],
+            [
+              -81.90021,
+              26.61676
+            ],
+            [
+              -81.70057,
+              26.48528
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444ad3ffffffff",
+      "properties": {
+        "id": "gpsjam-8444ad3ffffffff",
+        "hex": "8444ad3ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 890,
+        "bad_aircraft": 1,
+        "total_aircraft": 891,
+        "pct_bad": 0.11,
+        "severity": "low",
+        "center_lat": 27.7929,
+        "center_lon": -81.8149,
+        "source_url": "https://gpsjam.org/?lat=27.793&lon=-81.815&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.83214,
+              27.55784
+            ],
+            [
+              -81.61355,
+              27.65981
+            ],
+            [
+              -81.59594,
+              27.89451
+            ],
+            [
+              -81.79769,
+              28.02795
+            ],
+            [
+              -82.01738,
+              27.92613
+            ],
+            [
+              -82.03421,
+              27.69072
+            ],
+            [
+              -81.83214,
+              27.55784
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444f41ffffffff",
+      "properties": {
+        "id": "gpsjam-8444f41ffffffff",
+        "hex": "8444f41ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 906,
+        "bad_aircraft": 1,
+        "total_aircraft": 907,
+        "pct_bad": 0.11,
+        "severity": "low",
+        "center_lat": 29.2365,
+        "center_lon": -82.1375,
+        "source_url": "https://gpsjam.org/?lat=29.236&lon=-82.138&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -82.15433,
+              29.00128
+            ],
+            [
+              -81.93223,
+              29.1017
+            ],
+            [
+              -81.91499,
+              29.33646
+            ],
+            [
+              -82.12067,
+              29.4715
+            ],
+            [
+              -82.34391,
+              29.37123
+            ],
+            [
+              -82.36033,
+              29.13577
+            ],
+            [
+              -82.15433,
+              29.00128
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-84441a9ffffffff",
+      "properties": {
+        "id": "gpsjam-84441a9ffffffff",
+        "hex": "84441a9ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 1149,
+        "bad_aircraft": 1,
+        "total_aircraft": 1150,
+        "pct_bad": 0.09,
+        "severity": "low",
+        "center_lat": 27.8532,
+        "center_lon": -82.6623,
+        "source_url": "https://gpsjam.org/?lat=27.853&lon=-82.662&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -82.67795,
+              27.61672
+            ],
+            [
+              -82.45752,
+              27.72052
+            ],
+            [
+              -82.44148,
+              27.95665
+            ],
+            [
+              -82.64668,
+              28.08969
+            ],
+            [
+              -82.86821,
+              27.98602
+            ],
+            [
+              -82.88344,
+              27.74919
+            ],
+            [
+              -82.67795,
+              27.61672
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444a97ffffffff",
+      "properties": {
+        "id": "gpsjam-8444a97ffffffff",
+        "hex": "8444a97ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 1070,
+        "bad_aircraft": 1,
+        "total_aircraft": 1071,
+        "pct_bad": 0.09,
+        "severity": "low",
+        "center_lat": 28.7967,
+        "center_lon": -81.1029,
+        "source_url": "https://gpsjam.org/?lat=28.797&lon=-81.103&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.1216,
+              28.56312
+            ],
+            [
+              -80.90256,
+              28.66188
+            ],
+            [
+              -80.88346,
+              28.89501
+            ],
+            [
+              -81.08418,
+              29.03013
+            ],
+            [
+              -81.30435,
+              28.93155
+            ],
+            [
+              -81.32267,
+              28.69769
+            ],
+            [
+              -81.1216,
+              28.56312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444f05ffffffff",
+      "properties": {
+        "id": "gpsjam-8444f05ffffffff",
+        "hex": "8444f05ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 1157,
+        "bad_aircraft": 1,
+        "total_aircraft": 1158,
+        "pct_bad": 0.09,
+        "severity": "low",
+        "center_lat": 30.2352,
+        "center_lon": -81.4159,
+        "source_url": "https://gpsjam.org/?lat=30.235&lon=-81.416&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.43425,
+              30.00179
+            ],
+            [
+              -81.21164,
+              30.09887
+            ],
+            [
+              -81.19287,
+              30.33188
+            ],
+            [
+              -81.39752,
+              30.46851
+            ],
+            [
+              -81.62129,
+              30.37162
+            ],
+            [
+              -81.63925,
+              30.1379
+            ],
+            [
+              -81.43425,
+              30.00179
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444f69ffffffff",
+      "properties": {
+        "id": "gpsjam-8444f69ffffffff",
+        "hex": "8444f69ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 1102,
+        "bad_aircraft": 1,
+        "total_aircraft": 1103,
+        "pct_bad": 0.09,
+        "severity": "low",
+        "center_lat": 29.1653,
+        "center_lon": -81.286,
+        "source_url": "https://gpsjam.org/?lat=29.165&lon=-81.286&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.30435,
+              28.93155
+            ],
+            [
+              -81.08418,
+              29.03013
+            ],
+            [
+              -81.06536,
+              29.26344
+            ],
+            [
+              -81.26749,
+              29.39891
+            ],
+            [
+              -81.4888,
+              29.30052
+            ],
+            [
+              -81.50683,
+              29.06648
+            ],
+            [
+              -81.30435,
+              28.93155
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gpsjam-8444a11ffffffff",
+      "properties": {
+        "id": "gpsjam-8444a11ffffffff",
+        "hex": "8444a11ffffffff",
+        "date": "2026-12-28",
+        "good_aircraft": 1786,
+        "bad_aircraft": 1,
+        "total_aircraft": 1787,
+        "pct_bad": 0.06,
+        "severity": "low",
+        "center_lat": 25.9017,
+        "center_lon": -80.0998,
+        "source_url": "https://gpsjam.org/?lat=25.902&lon=-80.100&z=6&date=2026-12-28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.11978,
+              25.66954
+            ],
+            [
+              -79.90854,
+              25.77056
+            ],
+            [
+              -79.88817,
+              26.00232
+            ],
+            [
+              -80.07973,
+              26.13383
+            ],
+            [
+              -80.29204,
+              26.03298
+            ],
+            [
+              -80.31171,
+              25.80046
+            ],
+            [
+              -80.11978,
+              25.66954
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

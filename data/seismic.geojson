@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "generated_utc": "2026-12-29T16:43:46Z",
+  "window_days": 14,
+  "source": "earthquake.usgs.gov",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "usgs-us7000u7cg",
+      "properties": {
+        "id": "usgs-us7000u7cg",
+        "title": "M 4.8 - 43 km S of Guisa, Cuba",
+        "mag": 4.8,
+        "place": "43 km S of Guisa, Cuba",
+        "depth_km": 10.0,
+        "event_type": "earthquake",
+        "timestamp_utc": "2026-12-20T00:32:44Z",
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6138,
+          19.8674
+        ]
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T16:25:27Z",
+  "generated_utc": "2026-12-29T16:43:46Z",
   "count": 60,
   "items": [
     {
@@ -33,6 +33,18 @@
       "source": "The Aviation Hub",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-29T15:59:36Z",
+      "language": "English",
+      "category": "airspace",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-2b4cc1aa105d",
+      "title": "Cuba airspace ban extended for airlines after military strikes",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUlhN1R2Q1FyOWYxZmd3N0hMYnUyOWxORW02WlJFTEN1c0FYQ3RVN1JnRy11amZyQ2FsWHRMU0tyaGpwRUV4TFprU21WSjlCRTktOEZYNUpCRmpnNHktTkNITkx1LXpwbmZDNm42REVRNmduTVFsak9xNE9IU1dJZWNaYVNnTG1xTHc4ZUduUjVTeHktUGc4UkFqbXdWcDV4VldrdDk0cWxyWmFMdXZxeA?oc=5",
+      "source": "Sowetan",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-29T15:42:40Z",
       "language": "English",
       "category": "airspace",
       "location_name": null,
@@ -215,6 +227,18 @@
       "timestamp_utc": "2026-12-29T10:41:31Z",
       "language": "English",
       "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-2d60733fe8f8",
+      "title": "WINNERS & LOSERS: Cuba airspace restrictions will raise airline costs",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2Y3NWMwQTBaY0RYZEFSWUV3Wm55cTdjalhzWS1DczhiVS1HMjB4RGVfZUN0TTBXc2tBN3RuX0s3bTBaQ0NjVzdlZk5uWThjcWlEMGF6TExCcXBGTkRodllsVFhKeW1MWFpjUTF5Nm5LcWtlUUstb1ZGczV6SmxLc1VqU1BvTkZkamNnRXp0a2E2MjZPdktxa2RqVEo3X3RWeUZPS2M3QXBTWTZoQ2NfSDRUZzU?oc=5",
+      "source": "London South East",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-29T10:35:00Z",
+      "language": "English",
+      "category": "airspace",
       "location_name": null,
       "coordinates": null
     },
@@ -680,8 +704,8 @@
     {
       "id": "rss-d74b466819a0",
       "title": "FAA Extends Cuba Airspace Restrictions Through Tuesday; US Airlines Suspend Flights",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPekZvYk9yck1pckZjZVZqY0dzMlEyZDdYMEVPc2pKcUZucm81SXYybUVjN1BFS1BqZ0Z1Y3dGVjlobkh4QXlxNWtDSkVaM2FjaVR0VEhCT2xvUURoRkhnWkhJVy1sdTJuMkpWazVhYWplODF0eVV2MC1VLXloSXQybWJDYVEwSkxCNTQ2ODhiaUxUQ2tsTlVBVFVYZkxWY1lKNUxCUHQxY0dBUG43aDBiR2dKcTB1dw?oc=5",
-      "source": "AeroXplorer",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjVuMnNlMXZvSHFHX0lrb0FrUkZEMHJ2ZEVDTG5pZGthTE5ibUc0T0ZGUERQNklxZzhWTVhDNExja3lYXzhjWU5yZjZOc3NfbVlGWjkwbXVBZTI3czdTVE9JRTRJVUloMGVVb2VLaEo0RExHYzZiZjJGalI5ZTFhS0dfaUtaQQ?oc=5",
+      "source": "Yahoo News UK",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-28T20:00:02Z",
       "language": "English",
@@ -710,30 +734,6 @@
       "timestamp_utc": "2026-12-28T19:18:40Z",
       "language": "English",
       "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-f0c2e316077e",
-      "title": "Why are flights to Jamaica and Cancun affected by the Cuba airspace ban? Cuba sits in the way",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSjQyUlNQcTMtZUhSRlpGU2xjVTVWSEFHWTRwV0lPcXB0QUFhMzh0MHFnWHVBUktmT1hBZjk5REhHVy1jOUZkZU1fcU1JUXRLNXVRbUI0UDVBb1lPVTV0LTZJUHV6R09hTjFVMVM5YUstNjlFZTR3bFQyd3lCM1k0U2ZNY3RmVms1NXhielJ5R1BtSWpJbU9xQW5XVkgzWUo2RW84eTQ1R0Q4X1E0bC16Vlp6RWhRV3BJ?oc=5",
-      "source": "Nacionale",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T19:02:01Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-dbecb53446fe",
-      "title": "US carries out ‘unprovoked’ attack on Cuba: what now? – podcast",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/28/us-carries-out-unprovoked-attack-on-cuba-what-now-podcast",
-      "source": "The Guardian",
-      "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-28T18:44:52Z",
-      "language": "English",
-      "category": "strike",
       "location_name": null,
       "coordinates": null
     }
