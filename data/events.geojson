@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-29T07:57:34Z",
+  "generated_utc": "2026-12-29T16:25:27Z",
   "features": [
     {
       "type": "Feature",
@@ -33,6 +33,40 @@
         "coordinates": [
           -82.37378,
           23.10345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-407f8617f826",
+      "properties": {
+        "id": "rss-407f8617f826",
+        "title": "Cuban exile involved in Brothers to the Rescue organization reacts to strikes on Havana shipyard",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-29T03:40:55Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from WSVN matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "WSVN",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTElKOUlQdXRGWmpGQ1I2QlhfNElVeU9ORFdFVFhzMVVjakJLSExIRXVDZGZ1eUxwa3l4d1E0QTVFTG83bEpNM0FMZHI0WjZNWVlHRDhkX2xjRzVTdzRlZnByZW5aR2o2VVpVWGZ2dTNJOGJ6ZGFDV1VvbmxJMWJlS1l4R1JkdGxBeldqT3NrTnYxU2VXT3piZ0hIX0hJX3plbTE2ZTdLS0tIeFg5R2xUdDg4ZkNiRDFjVm1KNXhla1lXMFRrQWR3?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35985,
+          23.10745
         ]
       }
     },
@@ -135,142 +169,6 @@
         "coordinates": [
           -82.35225,
           23.12279
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-a268d28a9edc",
-      "properties": {
-        "id": "rss-a268d28a9edc",
-        "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends attack and warns Havana not to retaliate – live",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T16:44:18Z",
-        "local_time_note": "Auto-ingested via The Guardian RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Guardian matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.35799,
-          23.12532
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdelt-a17fe0b5973f",
-      "properties": {
-        "id": "gdelt-a17fe0b5973f",
-        "title": "Cuba attack : Diaz - Canel says US airstrikes hit naval shipyard",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T16:15:00Z",
-        "local_time_note": "Auto-ingested via GDELT Doc API",
-        "location_name": "Casablanca / Port of Havana",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from kfvs12.com matched to Casablanca / Port of Havana. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "kfvs12.com",
-            "url": "https://www.kfvs12.com/2026/12/28/cuban-president-says-us-treacherously-attacked-naval-shipyard-denies-having-offensive-weapons/"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34424,
-          23.13199
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-d878b2a784ce",
-      "properties": {
-        "id": "rss-d878b2a784ce",
-        "title": "NBC 6. . Why did the U.S. strike Cuba? President Donald Trump says the military operation targeted drone and missile programs at a military facility and naval shipyard in Havana. Trump called the strikes successful and warned Cuba against retaliation. Meanwhile, Cuban leader Miguel Díaz-Canel condemned the operation as a “treacherous attack.”\n\n#Cuba #Attack #eeuu #Trumo",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T16:08:27Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Casablanca / Port of Havana",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Facebook matched to Casablanca / Port of Havana. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMzVkRTNXNGZtUVI2bXRZVVJVSDVGZ3c5WklJTzRINF9tV3VNU25wOURDNUdQRkJUNVJOZWtfYWhjaEhIOElzSldBbFc0VERhellBa1BYanpxaWgyS0tYelh2WUpadllvYXVJbWowdkMtdmdJRG96Q3E3RGd3bDRIbXZpODFjRTEtdnp6ZngtTi0yQ3E2NHZPam9BTEVuZmlGWTNMWklOVzlzcktwU1pvRGFvQldnNG1abnJZaUVFYkVQRkk5dkpCMklIaUhNNXNPTTN4a1BhV29CemFHcncwcw?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.33141,
-          23.1489
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-9dd501b8889f",
-      "properties": {
-        "id": "rss-9dd501b8889f",
-        "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T15:13:21Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from KRXI2 matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "KRXI2",
-            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNeFFWSXBSVlU5VkVZRjc5dzBNd0pETTFIZ0lRblJYWDRTTm8zTHNoNVVDVGRER096YVZDcHJkLUZkNXVHdDh1SWhDT0EwVG55MG5Kc21zbExKV2VlT3FSS2NDR2JwV3VjWG9XNUtDV1h0Skk5bkRvOEdNV0h4bW5nRGVlLVU2aTFrVk9hUEkwbFpsT1dabW9lYzFFd1lzbktBelR1a0piOVJxaHQ2U3dxbjc0ekNGd1BGaDJGczVoSkFJTXJ3eE1LYzAzTVdJUktla3p3cGxPWEZhS1FFcHg2bEwweWJDNlR6TkUxY1lrTGJJNm42NVV4OUtGb1poSTItWU9DcXdIWEw4UGVabDJ3eXppaUNmek9qQ0lEclRUZGI5RURLN1B5MV9Tcjg0eWoxTzJvZDVxNA?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.36171,
-          23.12502
         ]
       }
     },
