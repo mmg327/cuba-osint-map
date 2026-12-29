@@ -1,0 +1,286 @@
+{
+  "type": "FeatureCollection",
+  "description": "Curated strategic military, naval, and critical energy infrastructure reference points for the Cuba–Florida Straits theater.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "infra-san-antonio-ab",
+      "properties": {
+        "id": "infra-san-antonio-ab",
+        "name": "San Antonio de los Baños Air Base",
+        "facility_type": "airbase",
+        "operator": "Cuban Revolutionary Air Force (DAAFAR)",
+        "country": "CU",
+        "location_name": "Artemisa Province, Cuba (~26 km SW of Havana)",
+        "summary": "Primary Cuban air defense and fighter base southwest of Havana, historically hosting MiG-21/MiG-23/MiG-29 squadrons and hardened aircraft shelters."
+      },
+      "geometry": { "type": "Point", "coordinates": [-82.5094, 22.8719] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-playa-baracoa-af",
+      "properties": {
+        "id": "infra-playa-baracoa-af",
+        "name": "Playa Baracoa Airfield",
+        "facility_type": "airbase",
+        "operator": "DAAFAR / Transport Aviation",
+        "country": "CU",
+        "location_name": "Bauta, Artemisa Province, Cuba",
+        "summary": "Coastal military transport and helicopter airfield west of Havana, adjacent to the northern coastline."
+      },
+      "geometry": { "type": "Point", "coordinates": [-82.5795, 23.0328] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-san-julian-ab",
+      "properties": {
+        "id": "infra-san-julian-ab",
+        "name": "San Julián Air Base",
+        "facility_type": "airbase",
+        "operator": "DAAFAR",
+        "country": "CU",
+        "location_name": "Sandino, Pinar del Río, Cuba",
+        "summary": "Westernmost Cuban military airbase overlooking the Yucatán Channel and western Gulf approaches."
+      },
+      "geometry": { "type": "Point", "coordinates": [-84.1520, 22.0952] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-santa-clara-ab",
+      "properties": {
+        "id": "infra-santa-clara-ab",
+        "name": "Santa Clara Air Base (Abel Santamaría)",
+        "facility_type": "airbase",
+        "operator": "DAAFAR / Dual-Use Civil-Military",
+        "country": "CU",
+        "location_name": "Villa Clara Province, Central Cuba",
+        "summary": "Central Cuban dual-use airport and DAAFAR military aviation hub providing central island air-defense coverage."
+      },
+      "geometry": { "type": "Point", "coordinates": [-79.9436, 22.4922] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-camaguey-ab",
+      "properties": {
+        "id": "infra-camaguey-ab",
+        "name": "Camagüey Air Base (Ignacio Agramonte)",
+        "facility_type": "airbase",
+        "operator": "DAAFAR / Dual-Use Civil-Military",
+        "country": "CU",
+        "location_name": "Camagüey Province, Cuba",
+        "summary": "Major eastern-central Cuban military aviation installation and dual-use airfield."
+      },
+      "geometry": { "type": "Point", "coordinates": [-77.8475, 21.4203] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-holguin-ab",
+      "properties": {
+        "id": "infra-holguin-ab",
+        "name": "Holguín Air Base (Frank País)",
+        "facility_type": "airbase",
+        "operator": "DAAFAR / Dual-Use Civil-Military",
+        "country": "CU",
+        "location_name": "Holguín Province, Eastern Cuba",
+        "summary": "Key eastern Cuban airbase supporting eastern defense command and regional helicopter/fighter operations."
+      },
+      "geometry": { "type": "Point", "coordinates": [-76.3151, 20.7856] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-casablanca-naval",
+      "properties": {
+        "id": "infra-casablanca-naval",
+        "name": "Casablanca Naval Shipyard & Havana Bay",
+        "facility_type": "naval",
+        "operator": "Cuban Revolutionary Navy (MGR) / Port of Havana",
+        "country": "CU",
+        "location_name": "Casablanca, East Havana Bay, Cuba",
+        "summary": "Naval repair yard and maritime facility on the eastern shore of Havana Bay; primary geolocated site of the Dec 28, 2026 U.S. strikes."
+      },
+      "geometry": { "type": "Point", "coordinates": [-82.3418, 23.1489] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-mariel-port",
+      "properties": {
+        "id": "infra-mariel-port",
+        "name": "Port of Mariel & Special Development Zone",
+        "facility_type": "naval",
+        "operator": "Cuban Maritime & Naval Logistics",
+        "country": "CU",
+        "location_name": "Mariel Bay, Artemisa Province (~45 km W of Havana)",
+        "summary": "Cuba's deepest container port and key maritime logistics hub, also adjacent to naval installations and power generation."
+      },
+      "geometry": { "type": "Point", "coordinates": [-82.7536, 23.0131] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-cienfuegos-naval",
+      "properties": {
+        "id": "infra-cienfuegos-naval",
+        "name": "Cienfuegos Naval Base & Oil Terminal",
+        "facility_type": "naval",
+        "operator": "Cuban Revolutionary Navy (MGR) / CUPET",
+        "country": "CU",
+        "location_name": "Cienfuegos Bay, Southern Cuba",
+        "summary": "Major sheltered deep-water bay on Cuba's south coast housing naval facilities and the Camilo Cienfuegos petroleum refinery complex."
+      },
+      "geometry": { "type": "Point", "coordinates": [-80.4530, 22.1260] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-santiago-port",
+      "properties": {
+        "id": "infra-santiago-port",
+        "name": "Port of Santiago de Cuba & Eastern Naval Facilities",
+        "facility_type": "naval",
+        "operator": "MGR / Port Authority",
+        "country": "CU",
+        "location_name": "Santiago de Cuba Bay, Eastern Cuba",
+        "summary": "Strategic sheltered bay on Cuba's southeastern coast near the Windward Passage and ~75 km west of Naval Station Guantánamo Bay."
+      },
+      "geometry": { "type": "Point", "coordinates": [-75.8395, 20.0095] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-nico-lopez-refinery",
+      "properties": {
+        "id": "infra-nico-lopez-refinery",
+        "name": "Ñico López Oil Refinery (Regla)",
+        "facility_type": "energy",
+        "operator": "CUPET (Unión Cuba-Petróleo)",
+        "country": "CU",
+        "location_name": "Regla, Havana Bay (~1.6 km S of Casablanca Shipyard)",
+        "summary": "Major petroleum refining and fuel storage complex on the eastern shore of Havana Bay directly south of Casablanca."
+      },
+      "geometry": { "type": "Point", "coordinates": [-82.3335, 23.1332] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-matanzas-supertanker",
+      "properties": {
+        "id": "infra-matanzas-supertanker",
+        "name": "Matanzas Supertanker Fuel Terminal",
+        "facility_type": "energy",
+        "operator": "CUPET",
+        "country": "CU",
+        "location_name": "Matanzas Bay, Cuba",
+        "summary": "Cuba's largest crude oil import and storage facility supplying western thermal power plants."
+      },
+      "geometry": { "type": "Point", "coordinates": [-81.5378, 23.0631] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-guiteras-tpp",
+      "properties": {
+        "id": "infra-guiteras-tpp",
+        "name": "Antonio Guiteras Thermal Power Plant",
+        "facility_type": "energy",
+        "operator": "UNE (Unión Eléctrica de Cuba)",
+        "country": "CU",
+        "location_name": "Matanzas, Cuba",
+        "summary": "Single largest baseload thermal generating unit on Cuba's national electrical grid (SEN); outages frequently trigger island-wide blackouts."
+      },
+      "geometry": { "type": "Point", "coordinates": [-81.5472, 23.0669] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-felton-tpp",
+      "properties": {
+        "id": "infra-felton-tpp",
+        "name": "Lidio Ramón Pérez (Felton) Thermal Power Plant",
+        "facility_type": "energy",
+        "operator": "UNE (Unión Eléctrica de Cuba)",
+        "country": "CU",
+        "location_name": "Mayarí, Holguín Province, Cuba",
+        "summary": "Primary eastern thermal power generation anchor for Cuba's national electrical grid."
+      },
+      "geometry": { "type": "Point", "coordinates": [-75.5985, 20.7422] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-macdill-afb",
+      "properties": {
+        "id": "infra-macdill-afb",
+        "name": "MacDill Air Force Base",
+        "facility_type": "us_base",
+        "operator": "U.S. Air Force (6th ARW / SOCOM / CENTCOM)",
+        "country": "US",
+        "location_name": "Tampa, Florida (~525 km N of Havana)",
+        "summary": "Major USAF KC-135 aerial refueling hub and joint command center; open-source ADS-B noted pre-strike tanker surge activity."
+      },
+      "geometry": { "type": "Point", "coordinates": [-82.5212, 27.8493] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-nas-key-west",
+      "properties": {
+        "id": "infra-nas-key-west",
+        "name": "Naval Air Station Key West (Boca Chica)",
+        "facility_type": "us_base",
+        "operator": "U.S. Navy / JIATF South",
+        "country": "US",
+        "location_name": "Key West, Florida (~165 km NNE of Havana)",
+        "summary": "Closest U.S. military airfield to Cuba across the Florida Straits; hosts fighter detachments and Joint Interagency Task Force South."
+      },
+      "geometry": { "type": "Point", "coordinates": [-81.6889, 24.5758] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-homestead-arb",
+      "properties": {
+        "id": "infra-homestead-arb",
+        "name": "Homestead Air Reserve Base",
+        "facility_type": "us_base",
+        "operator": "U.S. Air Force Reserve (482nd FW) / SOCSOUTH",
+        "country": "US",
+        "location_name": "Homestead, South Florida (~335 km NE of Havana)",
+        "summary": "South Florida F-16 alert airfield and headquarters of Special Operations Command South (SOCSOUTH)."
+      },
+      "geometry": { "type": "Point", "coordinates": [-80.3836, 25.4886] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-ns-mayport",
+      "properties": {
+        "id": "infra-ns-mayport",
+        "name": "Naval Station Mayport",
+        "facility_type": "us_base",
+        "operator": "U.S. Navy (U.S. 4th Fleet / SOUTHCOM Naval HQ)",
+        "country": "US",
+        "location_name": "Jacksonville, Florida",
+        "summary": "Headquarters of U.S. Naval Forces Southern Command / U.S. 4th Fleet and major Atlantic surface fleet homeport; active FAA Security TFR 6/5169."
+      },
+      "geometry": { "type": "Point", "coordinates": [-81.4044, 30.3917] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-nas-cecil",
+      "properties": {
+        "id": "infra-nas-cecil",
+        "name": "Cecil Airport / Former NAS Cecil Field",
+        "facility_type": "us_base",
+        "operator": "Civil / DoD & USCG Staging",
+        "country": "US",
+        "location_name": "Jacksonville, Florida",
+        "summary": "Long-runway Florida airfield observed in open-source ADS-B hosting pre-strike special-mission HC-130J / MC-130J staging."
+      },
+      "geometry": { "type": "Point", "coordinates": [-81.8767, 30.2187] }
+    },
+    {
+      "type": "Feature",
+      "id": "infra-ns-gtmo",
+      "properties": {
+        "id": "infra-ns-gtmo",
+        "name": "Naval Station Guantánamo Bay",
+        "facility_type": "us_base",
+        "operator": "U.S. Navy (SOUTHCOM)",
+        "country": "US",
+        "location_name": "Guantánamo Bay, Southeastern Cuba",
+        "summary": "U.S. naval station and airfield on Cuba's southeastern coast controlling maritime access to the Windward Passage."
+      },
+      "geometry": { "type": "Point", "coordinates": [-75.0970, 19.9065] }
+    }
+  ]
+}

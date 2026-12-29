@@ -3,26 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Cuba OSINT Situation Map — Dec 2026 U.S.–Cuba Escalation Tracker</title>
+  <meta name="theme-color" content="#141619" />
+  <title>Cuba Situation Map — Live Open-Source Tracker</title>
   <meta
     name="description"
-    content="Interactive MapLibre GL JS open-source intelligence (OSINT) map tracking the December 28, 2026 U.S. strikes on Cuba, Havana FIR airspace restrictions, pre-strike force posture, and subsequent developments."
+    content="Interactive MapLibre GL JS open-source intelligence map tracking the Dec 2026 U.S.–Cuba escalation, live military ADS-B aviation, FAA TFRs, Havana FIR airspace, and Cuba connectivity telemetry."
   />
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0f14'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23e5484d' stroke-width='2' stroke-opacity='0.45'/%3E%3Ccircle cx='16' cy='16' r='4.5' fill='%23e5484d'/%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23181b20'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23e5484d' stroke-width='2' stroke-opacity='0.4'/%3E%3Ccircle cx='16' cy='16' r='4.5' fill='%23e5484d'/%3E%3C/svg%3E"
   />
 
-  <!-- Fonts -->
+  <!-- Typography: Inter (UI & Editorial) + JetBrains Mono (Coordinates & Technical IDs only) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet"
   />
 
-  <!-- MapLibre GL JS v5 -->
+  <!-- MapLibre GL JS v5.1.0 -->
   <link
     rel="stylesheet"
     href="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.css"
@@ -33,126 +34,129 @@
     crossorigin="anonymous"
   ></script>
 
-  <link rel="stylesheet" href="./styles.css?v=6" />
+  <link rel="stylesheet" href="./styles.css?v=7" />
 </head>
-<body>
-  <!-- Full-viewport MapLibre Canvas -->
-  <div id="map" role="application" aria-label="Interactive OSINT Situation Map of Cuba"></div>
+<body data-theme="dark">
+  <!-- Edge-to-Edge MapLibre Canvas -->
+  <div id="map" role="application" aria-label="Interactive Open-Source Situation Map of Cuba"></div>
 
-  <!-- Top Navigation & Camera Bar -->
-  <header class="topbar" id="topbar">
-    <div class="topbar-brand">
-      <button
-        id="btn-toggle-sidebar"
-        class="icon-btn"
-        type="button"
-        title="Toggle intelligence panel"
-        aria-label="Toggle intelligence panel"
-        aria-expanded="true"
-      >
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-          <rect x="3" y="4" width="18" height="16" rx="2" />
-          <line x1="9" y1="4" x2="9" y2="20" />
-        </svg>
-      </button>
-      <div class="brand-titles">
-        <h1><span class="title-full">CUBA OSINT MAP</span><span class="title-short">CUBA OSINT</span></h1>
-        <p class="brand-sub">Dec 2026 U.S.–Cuba Escalation · Open-Source Tracker</p>
+  <!-- Floating Top Controls -->
+  <header class="floating-top" id="topbar">
+    <div class="top-row">
+      <div class="brand-pill">
+        <button
+          id="btn-toggle-sidebar"
+          class="circle-btn desktop-only"
+          type="button"
+          title="Toggle side panel"
+          aria-label="Toggle side panel"
+          aria-expanded="true"
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <rect x="3" y="4" width="18" height="16" rx="2.5" />
+            <line x1="9" y1="4" x2="9" y2="20" />
+          </svg>
+        </button>
+        <div class="brand-copy">
+          <h1>Cuba Map</h1>
+          <span class="brand-meta" id="top-updated-meta">Syncing…</span>
+        </div>
+        <button type="button" class="circle-btn" id="btn-refresh" title="Refresh latest data" aria-label="Refresh latest data">
+          <svg class="refresh-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+            <polyline points="21 3 21 9 15 9" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="preset-strip desktop-presets" aria-label="Focus areas">
+        <button type="button" class="preset-btn active" data-preset="theater" id="preset-theater">Theater</button>
+        <button type="button" class="preset-btn" data-preset="havana" id="preset-havana">Havana Harbor</button>
+        <button type="button" class="preset-btn" data-preset="airspace" id="preset-airspace">MUFH Airspace</button>
+        <button type="button" class="preset-btn" data-preset="guantanamo" id="preset-guantanamo">Guantánamo</button>
+      </nav>
+
+      <div class="map-mode-group">
+        <div class="segmented" role="group" aria-label="Map style">
+          <button type="button" class="seg-btn active" data-basemap="dark" id="basemap-dark">Dark</button>
+          <button type="button" class="seg-btn" data-basemap="satellite" id="basemap-satellite"><span class="lbl-full">Satellite</span><span class="lbl-short">Sat</span></button>
+          <button type="button" class="seg-btn" data-basemap="light" id="basemap-light">Light</button>
+        </div>
+        <button type="button" class="mode-pill" id="btn-tilt" title="Toggle 3D Terrain &amp; Buildings" aria-pressed="false">3D</button>
       </div>
     </div>
 
-    <nav class="camera-presets" aria-label="Map focus presets">
-      <button type="button" class="preset-btn active" data-preset="theater" id="preset-theater">Theater</button>
-      <button type="button" class="preset-btn" data-preset="havana" id="preset-havana">Havana Harbor</button>
-      <button type="button" class="preset-btn" data-preset="airspace" id="preset-airspace">MUFH Airspace</button>
-      <button type="button" class="preset-btn" data-preset="guantanamo" id="preset-guantanamo">Guantánamo</button>
+    <!-- Mobile Horizontal Camera Strip -->
+    <nav class="preset-strip mobile-presets" aria-label="Focus areas">
+      <button type="button" class="preset-btn active" data-preset="theater">Theater</button>
+      <button type="button" class="preset-btn" data-preset="havana">Havana</button>
+      <button type="button" class="preset-btn" data-preset="airspace">MUFH</button>
+      <button type="button" class="preset-btn" data-preset="guantanamo">Guantánamo</button>
     </nav>
-
-    <div class="topbar-controls">
-      <div class="segmented" role="group" aria-label="Basemap style">
-        <button type="button" class="seg-btn active" data-basemap="dark" id="basemap-dark">Dark</button>
-        <button type="button" class="seg-btn" data-basemap="satellite" id="basemap-satellite"><span class="lbl-full">Satellite</span><span class="lbl-short">Sat</span></button>
-        <button type="button" class="seg-btn" data-basemap="light" id="basemap-light">Light</button>
-      </div>
-
-      <button type="button" class="action-btn" id="btn-tilt" title="Toggle 3D Terrain &amp; Buildings" aria-pressed="false">
-        <span class="lbl-full">3D View</span><span class="lbl-short">3D</span>
-      </button>
-
-      <button type="button" class="action-btn" id="btn-refresh" title="Reload latest GeoJSON &amp; live wire" aria-label="Sync latest OSINT data">
-        <svg class="refresh-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M21 12a9 9 0 1 1-2.64-6.36" />
-          <polyline points="21 3 21 9 15 9" />
-        </svg>
-        <span id="refresh-label">Sync</span>
-      </button>
-    </div>
   </header>
 
-  <!-- Left Intelligence Sidebar (Desktop) / 3-State Bottom Sheet (Mobile) -->
-  <aside class="sidebar" id="sidebar" data-sheet="peek" aria-label="OSINT Intelligence Panel">
-    <!-- Mobile Sheet Grab Handle & Compact Live Summary -->
-    <div class="sheet-handle-bar" id="sheet-handle-bar" role="button" tabindex="0" aria-label="Expand or collapse intelligence sheet">
+  <!-- Floating Side Card (Desktop) / 3-State Bottom Sheet (Mobile) -->
+  <aside class="sidebar" id="sidebar" data-sheet="peek" aria-label="Situation feed and layers">
+    <!-- Mobile Drag Handle & Peek Summary -->
+    <div class="sheet-handle-bar" id="sheet-handle-bar" role="button" tabindex="0" aria-label="Expand or collapse panel">
       <span class="sheet-pill" aria-hidden="true"></span>
       <div class="sheet-summary-row">
-        <span class="sheet-summary-text" id="mobile-sheet-summary">Loading OSINT feed…</span>
-        <span class="sheet-state-cta" id="mobile-sheet-cta">Browse ▲</span>
+        <span class="sheet-summary-text" id="mobile-sheet-summary">Loading live data…</span>
+        <span class="sheet-state-cta" id="mobile-sheet-cta">Explore</span>
       </div>
     </div>
 
-    <!-- Telemetry Strip (Desktop) -->
-    <section class="telemetry-strip" aria-label="Dataset summary">
-      <div class="stat-cell">
-        <span class="stat-value" id="stat-curated">—</span>
-        <span class="stat-label">Verified / Curated</span>
+    <!-- Desktop Compact Summary Header -->
+    <section class="panel-header" aria-label="Live summary">
+      <div class="summary-row">
+        <div class="summary-stat">
+          <span class="summary-num" id="stat-curated">—</span>
+          <span class="summary-lbl">Verified</span>
+        </div>
+        <div class="summary-divider" aria-hidden="true"></div>
+        <div class="summary-stat">
+          <span class="summary-num" id="stat-aircraft">—</span>
+          <span class="summary-lbl">Mil aircraft</span>
+        </div>
+        <div class="summary-divider" aria-hidden="true"></div>
+        <div class="summary-stat">
+          <span class="summary-num" id="stat-wire">—</span>
+          <span class="summary-lbl">Wire</span>
+        </div>
       </div>
-      <div class="stat-cell">
-        <span class="stat-value" id="stat-auto">—</span>
-        <span class="stat-label">Auto OSINT</span>
-      </div>
-      <div class="stat-cell">
-        <span class="stat-value" id="stat-wire">—</span>
-        <span class="stat-label">Wire Reports</span>
-      </div>
-      <div class="stat-cell stat-cell--wide">
-        <span class="stat-value stat-mono" id="stat-updated">Loading…</span>
-        <span class="stat-label">Last Refresh (UTC · 30m Cron)</span>
+      <div class="summary-footnote">
+        <span>Updated <strong id="stat-updated">—</strong></span>
+        <span>30m auto-refresh</span>
       </div>
     </section>
 
-    <!-- Panel Tabs -->
-    <div class="panel-tabs" role="tablist" aria-label="Intelligence views">
-      <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="incidents" id="tab-incidents">
-        Incidents
-      </button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="timeline" id="tab-timeline">
-        Timeline
-      </button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="wire" id="tab-wire">
-        Live Wire
-      </button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="layers" id="tab-layers">
-        Layers
-      </button>
+    <!-- Segmented Navigation Tabs -->
+    <div class="tabs-shell">
+      <div class="panel-tabs" role="tablist" aria-label="Views">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="incidents" id="tab-incidents">Events</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="timeline" id="tab-timeline">Timeline</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="wire" id="tab-wire">Wire</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="layers" id="tab-layers">Layers</button>
+      </div>
     </div>
 
-    <!-- TAB 1: INCIDENTS -->
+    <!-- TAB 1: EVENTS -->
     <div class="tab-pane active" id="pane-incidents" role="tabpanel" aria-labelledby="tab-incidents">
       <div class="filter-bar">
         <label class="search-wrap" for="search-input">
-          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="11" cy="11" r="8" />
-            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5" />
+            <line x1="20.5" y1="20.5" x2="16.4" y2="16.4" />
           </svg>
           <input
             type="search"
             id="search-input"
-            placeholder="Filter location, actor, NOTAM, source…"
+            placeholder="Search place, NOTAM, source…"
             autocomplete="off"
           />
         </label>
 
-        <div class="chip-row" id="category-chips" role="group" aria-label="Category filter">
+        <div class="chip-row" id="category-chips" role="group" aria-label="Filter by type">
           <button type="button" class="chip active" data-cat="all">All</button>
           <button type="button" class="chip" data-cat="strike">Strikes</button>
           <button type="button" class="chip" data-cat="airspace">Airspace</button>
@@ -161,138 +165,239 @@
           <button type="button" class="chip" data-cat="diplomatic">Diplomatic</button>
         </div>
 
-        <label class="inline-toggle" for="toggle-show-auto">
-          <input type="checkbox" id="toggle-show-auto" checked />
-          <span>Include automated OSINT pins (unverified)</span>
+        <label class="switch-row switch-row--compact" for="toggle-show-auto">
+          <span class="switch-label">Show unverified auto-ingested pins</span>
+          <span class="toggle-switch">
+            <input type="checkbox" id="toggle-show-auto" checked />
+            <span class="toggle-track" aria-hidden="true"></span>
+          </span>
         </label>
       </div>
 
       <div class="list-scroll" id="incident-list" aria-live="polite"></div>
     </div>
 
-    <!-- TAB 2: TIMELINE BRIEFING -->
+    <!-- TAB 2: TIMELINE -->
     <div class="tab-pane" id="pane-timeline" role="tabpanel" aria-labelledby="tab-timeline">
       <div class="timeline-controls">
         <div class="timeline-head">
-          <span class="timeline-heading">Chronological Escalation Tour</span>
+          <span class="timeline-heading">Chronological playback</span>
           <span class="timeline-counter" id="timeline-counter">0 / 0</span>
         </div>
         <div class="timeline-btns">
-          <button type="button" class="action-btn" id="tl-prev">← Prev</button>
-          <button type="button" class="action-btn action-btn--primary" id="tl-play">▶ Play Tour</button>
-          <button type="button" class="action-btn" id="tl-next">Next →</button>
+          <button type="button" class="btn-soft" id="tl-prev">Prev</button>
+          <button type="button" class="btn-primary" id="tl-play">Play tour</button>
+          <button type="button" class="btn-soft" id="tl-next">Next</button>
         </div>
       </div>
       <div class="list-scroll" id="timeline-list"></div>
     </div>
 
-    <!-- TAB 3: LIVE OSINT WIRE -->
+    <!-- TAB 3: LIVE WIRE & CUBA CONNECTIVITY -->
     <div class="tab-pane" id="pane-wire" role="tabpanel" aria-labelledby="tab-wire">
+      <section class="ioda-card" id="ioda-card" aria-label="Cuba internet connectivity telemetry">
+        <div class="ioda-head">
+          <div class="ioda-title-wrap">
+            <span class="ioda-title">Cuba internet &amp; grid (48h)</span>
+            <span class="ioda-badge ioda-badge--unknown" id="ioda-status-badge">Loading</span>
+          </div>
+          <a href="https://ioda.inetintel.cc.gatech.edu/country/CU" target="_blank" rel="noopener noreferrer" class="text-link">IODA ↗</a>
+        </div>
+        <div class="ioda-chart-wrap" id="ioda-sparkline" aria-hidden="true"></div>
+        <div class="ioda-metrics" id="ioda-metrics">
+          <span>BGP: <strong>—</strong></span>
+          <span>Probing: <strong>—</strong></span>
+          <span>Alerts: <strong>—</strong></span>
+        </div>
+      </section>
+
       <div class="wire-meta" id="source-health-bar">
-        <span class="wire-note">Auto-ingested every 30 min via GitHub Actions (GDELT 2.0 &amp; News RSS). Verify claims via source links.</span>
         <div class="health-badges" id="health-badges"></div>
       </div>
       <div class="list-scroll" id="wire-list"></div>
     </div>
 
-    <!-- TAB 4: LAYERS & METHODOLOGY -->
+    <!-- TAB 4: LAYERS & SOURCES -->
     <div class="tab-pane" id="pane-layers" role="tabpanel" aria-labelledby="tab-layers">
       <div class="list-scroll layers-pane">
         <section class="layer-group">
-          <h2>Map Layers</h2>
-          <label class="layer-row"><input type="checkbox" data-layer="curated" checked /> <span>Verified &amp; Curated Incident Markers</span></label>
-          <label class="layer-row"><input type="checkbox" data-layer="automated" checked /> <span>Automated OSINT Pins (Unverified)</span></label>
-          <label class="layer-row"><input type="checkbox" data-layer="fir" checked /> <span>Havana FIR (MUFH) Airspace Advisory Zone</span></label>
-          <label class="layer-row"><input type="checkbox" data-layer="strike_zone" checked /> <span>Casablanca–Regla Strike Area Footprint</span></label>
-          <label class="layer-row"><input type="checkbox" data-layer="vectors" checked /> <span>Pre-Strike Staging Vectors &amp; Naval Track</span></label>
-          <label class="layer-row"><input type="checkbox" data-layer="buildings3d" checked /> <span>3D Buildings &amp; Terrain Relief (in 3D View)</span></label>
+          <h2>Active layers</h2>
+
+          <label class="switch-row">
+            <span class="switch-info">
+              <i class="swatch swatch--strike"></i>
+              <span class="switch-text"><strong>Verified incidents</strong></span>
+            </span>
+            <span class="toggle-switch"><input type="checkbox" data-layer="curated" checked /><span class="toggle-track"></span></span>
+          </label>
+
+          <label class="switch-row">
+            <span class="switch-info">
+              <i class="swatch swatch--aircraft"></i>
+              <span class="switch-text"><strong>Military aviation (ADS-B)</strong><small id="count-aircraft">—</small></span>
+            </span>
+            <span class="toggle-switch"><input type="checkbox" data-layer="aircraft" checked /><span class="toggle-track"></span></span>
+          </label>
+
+          <label class="switch-row">
+            <span class="switch-info">
+              <i class="swatch swatch--tfr"></i>
+              <span class="switch-text"><strong>FAA flight restrictions (TFR)</strong><small id="count-tfrs">—</small></span>
+            </span>
+            <span class="toggle-switch"><input type="checkbox" data-layer="tfrs" checked /><span class="toggle-track"></span></span>
+          </label>
+
+          <label class="switch-row">
+            <span class="switch-info">
+              <i class="swatch swatch--airspace"></i>
+              <span class="switch-text"><strong>Havana FIR (MUFH) advisory</strong></span>
+            </span>
+            <span class="toggle-switch"><input type="checkbox" data-layer="fir" checked /><span class="toggle-track"></span></span>
+          </label>
+
+          <label class="switch-row">
+            <span class="switch-info">
+              <i class="swatch swatch--strike-soft"></i>
+              <span class="switch-text"><strong>Casablanca strike footprint</strong></span>
+            </span>
+            <span class="toggle-switch"><input type="checkbox" data-layer="strike_zone" checked /><span class="toggle-track"></span></span>
+          </label>
+
+          <label class="switch-row">
+            <span class="switch-info">
+              <i class="swatch swatch--posture"></i>
+              <span class="switch-text"><strong>Staging corridors &amp; naval track</strong></span>
+            </span>
+            <span class="toggle-switch"><input type="checkbox" data-layer="vectors" checked /><span class="toggle-track"></span></span>
+          </label>
+
+          <label class="switch-row">
+            <span class="switch-info">
+              <i class="swatch swatch--auto"></i>
+              <span class="switch-text"><strong>Auto-ingested OSINT pins</strong><small>Unverified</small></span>
+            </span>
+            <span class="toggle-switch"><input type="checkbox" data-layer="automated" checked /><span class="toggle-track"></span></span>
+          </label>
+
+          <label class="switch-row">
+            <span class="switch-info">
+              <i class="swatch swatch--seismic"></i>
+              <span class="switch-text"><strong>USGS seismic / blasts (14d)</strong><small id="count-seismic">—</small></span>
+            </span>
+            <span class="toggle-switch"><input type="checkbox" data-layer="seismic" checked /><span class="toggle-track"></span></span>
+          </label>
+
+          <label class="switch-row">
+            <span class="switch-info">
+              <i class="swatch swatch--neutral"></i>
+              <span class="switch-text"><strong>3D terrain &amp; buildings</strong><small>Active in 3D</small></span>
+            </span>
+            <span class="toggle-switch"><input type="checkbox" data-layer="buildings3d" checked /><span class="toggle-track"></span></span>
+          </label>
         </section>
 
         <section class="layer-group">
-          <h2>Overlay Local GeoJSON</h2>
-          <p class="layer-desc">Load your own <code>.geojson</code> or <code>.json</code> FeatureCollection directly in your browser (stays local; never uploaded).</p>
+          <h2>Optional context <span class="group-hint">Off by default</span></h2>
+
+          <label class="switch-row">
+            <span class="switch-info">
+              <i class="swatch swatch--infra"></i>
+              <span class="switch-text"><strong>Military bases, ports &amp; energy</strong><small id="count-infra">20 sites</small></span>
+            </span>
+            <span class="toggle-switch"><input type="checkbox" data-layer="infrastructure" /><span class="toggle-track"></span></span>
+          </label>
+
+          <label class="switch-row">
+            <span class="switch-info">
+              <i class="swatch swatch--gpsjam"></i>
+              <span class="switch-text"><strong>GPS / GNSS interference hexes</strong><small id="count-gpsjam">—</small></span>
+            </span>
+            <span class="toggle-switch"><input type="checkbox" data-layer="gpsjam" /><span class="toggle-track"></span></span>
+          </label>
+        </section>
+
+        <section class="layer-group">
+          <h2>Custom GeoJSON overlay</h2>
+          <p class="layer-desc">Load a local <code>.geojson</code> file directly in your browser. Nothing is uploaded.</p>
           <div class="upload-row">
-            <label class="action-btn" for="geojson-upload">Import GeoJSON…</label>
+            <label class="btn-soft" for="geojson-upload">Import file…</label>
             <input type="file" id="geojson-upload" accept=".geojson,.json,application/geo+json,application/json" hidden />
-            <button type="button" class="action-btn" id="btn-clear-custom" disabled>Clear Overlay</button>
+            <button type="button" class="btn-soft" id="btn-clear-custom" disabled>Clear</button>
           </div>
           <p class="upload-status" id="upload-status"></p>
         </section>
 
         <section class="layer-group">
-          <h2>Verification Tiers &amp; Standards</h2>
-          <dl class="method-list">
-            <dt><span class="badge badge--geolocated">GEOLOCATED</span></dt>
-            <dd>Confirmed via satellite imagery, verified eyewitness video, or major newsroom geolocation (e.g., Reuters, AP, CNN, Sentinel-2).</dd>
-            <dt><span class="badge badge--osint_tracked">OSINT TRACKED</span></dt>
-            <dd>Observed in open-source ADS-B aviation or AIS maritime transponder feeds; operational purpose not officially confirmed.</dd>
-            <dt><span class="badge badge--official_claim">OFFICIAL CLAIM</span></dt>
-            <dd>Stated by U.S. or Cuban officials or attributed media reporting without independent visual confirmation.</dd>
-            <dt><span class="badge badge--advisory">ADVISORY</span></dt>
-            <dd>Formal aviation NOTAM / CZIB, embassy shelter-in-place notice, or diplomatic directive.</dd>
-            <dt><span class="badge badge--automated_osint">AUTO OSINT</span></dt>
-            <dd>Automatically ingested from GDELT 2.0 or news RSS and matched to a gazetteer. Treat as unverified until manually reviewed.</dd>
-          </dl>
-        </section>
-
-        <section class="layer-group">
-          <h2>Repository &amp; Automation</h2>
+          <h2>Data &amp; source transparency</h2>
           <p class="layer-desc">
-            Data refreshes automatically every 30 minutes via GitHub Actions and deploys to GitHub Pages.
+            Every feed is public and keyless, refreshed every 30 minutes via GitHub Actions. Geolocated incidents are separated from official claims and automated feeds.
           </p>
           <div class="repo-links">
-            <a href="https://github.com/mmg327/cuba-osint-map" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Repository ↗</a>
-            <a href="https://github.com/mmg327/cuba-osint-map/actions" target="_blank" rel="noopener noreferrer" class="text-link">Refresh Workflow Logs ↗</a>
-            <a href="./data/events.geojson" target="_blank" rel="noopener noreferrer" class="text-link">Raw events.geojson ↗</a>
+            <a href="https://github.com/mmg327/cuba-osint-map" target="_blank" rel="noopener noreferrer" class="text-link">GitHub repo ↗</a>
+            <a href="./data/events.geojson" target="_blank" rel="noopener noreferrer" class="text-link">events.geojson ↗</a>
+            <a href="./data/aircraft.geojson" target="_blank" rel="noopener noreferrer" class="text-link">aircraft.geojson ↗</a>
+            <a href="./data/tfrs.geojson" target="_blank" rel="noopener noreferrer" class="text-link">tfrs.geojson ↗</a>
+            <a href="./data/ioda.json" target="_blank" rel="noopener noreferrer" class="text-link">ioda.json ↗</a>
+            <a href="./data/gpsjam.geojson" target="_blank" rel="noopener noreferrer" class="text-link">gpsjam.geojson ↗</a>
           </div>
         </section>
       </div>
     </div>
   </aside>
 
-  <!-- Right Floating Detail Inspector (Desktop) / Bottom Detail Sheet (Mobile) -->
-  <section class="inspector hidden" id="inspector" aria-label="Selected Event Details" aria-live="polite">
+  <!-- Floating Detail Inspector (Desktop Right Card / Mobile Bottom Sheet) -->
+  <section class="inspector hidden" id="inspector" aria-label="Selected item details" aria-live="polite">
     <div class="inspector-grab" aria-hidden="true"><span></span></div>
     <div class="inspector-header">
       <div class="inspector-badges" id="inspector-badges"></div>
-      <button type="button" class="icon-btn" id="btn-close-inspector" aria-label="Close detail panel">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+      <button type="button" class="circle-btn" id="btn-close-inspector" aria-label="Close details">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
           <line x1="18" y1="6" x2="6" y2="18" />
           <line x1="6" y1="6" x2="18" y2="18" />
         </svg>
       </button>
     </div>
-
     <div class="inspector-body" id="inspector-body"></div>
   </section>
 
-  <!-- Floating One-Tap Map Layer Toggles (Desktop & Mobile) -->
-  <div class="quick-layer-bar" id="quick-layer-bar" role="group" aria-label="Quick map layers">
+  <!-- Thumb-Friendly Floating Quick Toggles -->
+  <div class="quick-layer-bar" id="quick-layer-bar" role="group" aria-label="Quick layer toggles">
     <button
       type="button"
-      class="quick-pill quick-pill--fir active"
+      class="quick-pill active"
       id="btn-quick-fir"
       aria-pressed="true"
-      title="Toggle Havana FIR (MUFH) airspace advisory zone"
+      title="Toggle Havana FIR (MUFH) airspace advisory"
     >
       <span class="qp-dot qp-dot--fir" aria-hidden="true"></span>
-      <span>MUFH Airspace</span>
+      <span>MUFH</span>
+    </button>
+    <button
+      type="button"
+      class="quick-pill active"
+      id="btn-quick-aircraft"
+      aria-pressed="true"
+      title="Toggle live military ADS-B tracks"
+    >
+      <span class="qp-dot qp-dot--aircraft" aria-hidden="true"></span>
+      <span>Mil Air</span>
+      <span class="qp-count" id="qp-aircraft-count">—</span>
     </button>
   </div>
 
-  <!-- Bottom HUD: Legend & Cursor Telemetry -->
+  <!-- Minimal Desktop Legend & Coordinates Pill -->
   <footer class="map-hud" aria-label="Map legend and coordinates">
     <div class="legend-bar" id="legend-bar">
       <span class="legend-item"><i class="dot dot--strike"></i>Strike</span>
-      <span class="legend-item"><i class="dot dot--airspace"></i>Airspace / NOTAM</span>
+      <span class="legend-item"><i class="dot dot--airspace"></i>Airspace</span>
       <span class="legend-item"><i class="dot dot--naval"></i>Naval</span>
-      <span class="legend-item"><i class="dot dot--posture"></i>Force Posture</span>
-      <span class="legend-item"><i class="dot dot--diplomatic"></i>Diplomatic</span>
-      <span class="legend-item"><i class="dot dot--auto"></i>Auto OSINT</span>
+      <span class="legend-item"><i class="dot dot--aircraft"></i>Mil Air</span>
+      <span class="legend-item"><i class="dot dot--tfr"></i>FAA TFR</span>
     </div>
+    <span class="hud-sep" aria-hidden="true"></span>
     <div class="coord-readout" id="coord-readout">23.1489°N, 82.3418°W</div>
   </footer>
 
-  <script src="./app.js?v=6"></script>
+  <script src="./app.js?v=7"></script>
 </body>
 </html>

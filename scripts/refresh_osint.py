@@ -2,28 +2,40 @@
 """
 Automated OSINT & Open-Source Feed Refresh Pipeline for Cuba OSINT Map.
 
-Zero external dependencies (Python 3.10+ stdlib only) so it runs fast and
-reliably in GitHub Actions on a recurring schedule.
+Runs on a 30-minute GitHub Actions schedule with zero API keys required
+(Python 3.10+ stdlib + optional `h3` for GPSJam hex polygon boundaries).
 
 Sources:
   1. Hand-curated verified baseline: data/curated-events.json
-  2. GDELT 2.0 Doc API (breaking news & OSINT wire)
-  3. GDELT 2.0 Geo API (automatically geolocated Cuba conflict mentions)
-  4. Google News / Guardian / Al Jazeera RSS (Cuba strike / military / NOTAM updates)
+  2. GDELT 2.0 Doc & Geo APIs (breaking news & auto-geolocated reports)
+  3. Google News / Guardian / Al Jazeera RSS (Cuba strike / military / NOTAM)
+  4. adsb.fi Open Military ADS-B API (live regional military aircraft)
+  5. FAA TFR GeoServer WFS + TFR List API (live security/VIP airspace polygons)
+  6. Georgia Tech IODA v2 API (live Cuba BGP + active-probing outage telemetry)
+  7. GPSJam daily H3-4 dataset (ADS-B NIC GPS/GNSS interference hexes)
+  8. USGS Earthquake/Blast GeoJSON API (Cuba seismic/explosion feed)
 
 Outputs:
   - data/events.geojson   (merged curated + automated geolocated incidents)
   - data/feed.json        (chronological live OSINT & news wire)
+  - data/aircraft.geojson (live regional military ADS-B tracks)
+  - data/tfrs.geojson     (live FAA security/VIP TFR polygons)
+  - data/ioda.json        (Cuba 48h internet/grid connectivity telemetry)
+  - data/gpsjam.geojson   (daily regional GPS/GNSS interference H3 polygons)
+  - data/seismic.geojson  (14-day Cuba USGS seismic / blast feed)
   - data/meta.json        (refresh timestamp, counts, source health)
 """
 
 from __future__ import annotations
 
+import csv
 import email.utils
 import hashlib
+import io
 import json
 import math
 import re
+import statistics
 import sys
 import urllib.error
 import urllib.parse
@@ -33,18 +45,30 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+try:
+    import h3  # type: ignore
+except ImportError:
+    h3 = None
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
 CURATED_PATH = DATA_DIR / "curated-events.json"
 EVENTS_GEOJSON_PATH = DATA_DIR / "events.geojson"
 FEED_JSON_PATH = DATA_DIR / "feed.json"
+AIRCRAFT_GEOJSON_PATH = DATA_DIR / "aircraft.geojson"
+TFRS_GEOJSON_PATH = DATA_DIR / "tfrs.geojson"
+IODA_JSON_PATH = DATA_DIR / "ioda.json"
+GPSJAM_GEOJSON_PATH = DATA_DIR / "gpsjam.geojson"
+SEISMIC_GEOJSON_PATH = DATA_DIR / "seismic.geojson"
 META_JSON_PATH = DATA_DIR / "meta.json"
 
 USER_AGENT = "CubaOSINTMapBot/1.0 (+https://github.com/mmg327/cuba-osint-map)"
-HTTP_TIMEOUT = 18
+HTTP_TIMEOUT = 20
 
-# Bounding box for Cuba + Florida Straits + adjacent waters
+# Bounding box for Cuba + Florida Straits + adjacent waters (events/seismic)
 CUBA_BBOX = (-85.8, 19.0, -73.4, 28.5)
+# Wider Florida–Cuba–Caribbean operational theater (military ADS-B, FAA TFRs, GPSJam)
+THEATER_BBOX = (-87.5, 16.5, -64.5, 31.5)
 
 # Gazetteer for automatic geolocation of subsequent OSINT reports
 GAZETTEER: list[dict[str, Any]] = [
@@ -352,14 +376,449 @@ def fetch_google_news_rss() -> tuple[list[dict[str, Any]], dict[str, Any]]:
     return [], {"status": "ok", "count": 0, "error": None}
 
 
-def load_previous_feed() -> list[dict[str, Any]]:
-    if not FEED_JSON_PATH.exists():
-        return []
+def load_previous_json(path: Path, default: Any) -> Any:
+    if not path.exists():
+        return default
     try:
-        data = json.loads(FEED_JSON_PATH.read_text(encoding="utf-8"))
-        return data.get("items", []) or []
+        return json.loads(path.read_text(encoding="utf-8"))
     except Exception:
+        return default
+
+
+def load_previous_feed() -> list[dict[str, Any]]:
+    data = load_previous_json(FEED_JSON_PATH, {})
+    return data.get("items", []) or []
+
+
+def fetch_military_adsb(now_iso: str) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Fetch live keyless military ADS-B tracks from adsb.fi filtered to the Florida–Cuba–Caribbean theater."""
+    url = "https://opendata.adsb.fi/api/v2/mil"
+    min_lon, min_lat, max_lon, max_lat = THEATER_BBOX
+    try:
+        payload = json.loads(http_get_text(url))
+        features: list[dict[str, Any]] = []
+        for ac in payload.get("ac", []) or []:
+            lat = ac.get("lat")
+            lon = ac.get("lon")
+            if lat is None or lon is None:
+                continue
+            lat_f, lon_f = float(lat), float(lon)
+            if not (min_lat <= lat_f <= max_lat and min_lon <= lon_f <= max_lon):
+                continue
+            hex_code = (ac.get("hex") or "").strip().lower()
+            callsign = (ac.get("flight") or "").strip() or (ac.get("r") or "").strip() or hex_code.upper()
+            alt_raw = ac.get("alt_baro")
+            if alt_raw == "ground":
+                alt_display = "Ground"
+                alt_ft = 0
+            elif isinstance(alt_raw, (int, float)):
+                alt_ft = int(round(alt_raw))
+                alt_display = f"{alt_ft:,} ft"
+            else:
+                alt_ft = None
+                alt_display = "Unknown"
+            gs = ac.get("gs")
+            track = ac.get("track")
+            features.append(
+                {
+                    "type": "Feature",
+                    "id": f"adsb-{hex_code or stable_id('ac', callsign)}",
+                    "properties": {
+                        "id": f"adsb-{hex_code or stable_id('ac', callsign)}",
+                        "hex": hex_code,
+                        "callsign": callsign,
+                        "aircraft_type": (ac.get("t") or "MIL").strip(),
+                        "description": (ac.get("desc") or "Military / State Aircraft").strip(),
+                        "registration": (ac.get("r") or "").strip(),
+                        "altitude_ft": alt_ft,
+                        "altitude_display": alt_display,
+                        "groundspeed_kt": round(float(gs), 1) if isinstance(gs, (int, float)) else None,
+                        "track": round(float(track), 1) if isinstance(track, (int, float)) else 0.0,
+                        "squawk": str(ac.get("squawk") or ""),
+                        "category": str(ac.get("category") or ""),
+                        "timestamp_utc": now_iso,
+                        "tracking_url": f"https://globe.adsb.fi/?icao={hex_code}" if hex_code else "https://globe.adsb.fi/",
+                    },
+                    "geometry": {
+                        "type": "Point",
+                        "coordinates": [round(lon_f, 5), round(lat_f, 5)],
+                    },
+                }
+            )
+        features.sort(key=lambda f: f["properties"]["callsign"])
+        fc = {
+            "type": "FeatureCollection",
+            "generated_utc": now_iso,
+            "source": "opendata.adsb.fi/api/v2/mil",
+            "features": features,
+        }
+        return fc, {"status": "ok", "count": len(features), "error": None}
+    except Exception as exc:
+        prev = load_previous_json(
+            AIRCRAFT_GEOJSON_PATH,
+            {"type": "FeatureCollection", "generated_utc": now_iso, "features": []},
+        )
+        return prev, {"status": "error", "count": len(prev.get("features", [])), "error": str(exc)[:180]}
+
+
+def _first_lon_lat(coords: Any) -> tuple[float, float] | None:
+    c = coords
+    while isinstance(c, list) and c and isinstance(c[0], list):
+        c = c[0]
+    if isinstance(c, list) and len(c) >= 2:
+        return float(c[0]), float(c[1])
+    return None
+
+
+def fetch_faa_tfrs(now_iso: str) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Fetch live FAA TFR polygons in EPSG:4326 from FAA GeoServer WFS joined with TFR List metadata."""
+    wfs_url = (
+        "https://tfr.faa.gov/geoserver/TFR/ows?service=WFS&version=1.1.0"
+        "&request=GetFeature&typeName=TFR:V_TFR_LOC&maxFeatures=300"
+        "&outputFormat=application/json&srsname=EPSG:4326"
+    )
+    list_url = "https://tfr.faa.gov/tfrapi/exportTfrList"
+    min_lon, min_lat, max_lon, max_lat = THEATER_BBOX
+    try:
+        wfs = json.loads(http_get_text(wfs_url))
+        meta_by_notam: dict[str, dict[str, Any]] = {}
+        try:
+            tfr_list = json.loads(http_get_text(list_url))
+            for item in tfr_list or []:
+                nid = (item.get("notam_id") or "").strip()
+                if nid:
+                    meta_by_notam[nid] = item
+        except Exception:
+            pass
+
+        features: list[dict[str, Any]] = []
+        for idx, feat in enumerate(wfs.get("features", []) or []):
+            geom = feat.get("geometry")
+            if not geom or not geom.get("coordinates"):
+                continue
+            pt = _first_lon_lat(geom["coordinates"])
+            if not pt:
+                continue
+            lon, lat = pt
+            if not (min_lat <= lat <= max_lat and min_lon <= lon <= max_lon):
+                continue
+
+            props = feat.get("properties") or {}
+            title = (props.get("TITLE") or "FAA TFR").strip()
+            # Filter out routine theme-park TFRs to keep operational airspace uncluttered
+            if re.search(r"\b(disney|universal studios|theme park)\b", title, re.I):
+                continue
+
+            notam_key = (props.get("NOTAM_KEY") or "").strip()
+            notam_id = notam_key.split("-")[0] if notam_key else f"TFR-{idx}"
+            meta = meta_by_notam.get(notam_id, {})
+            tfr_type = (meta.get("type") or props.get("LEGAL") or "SECURITY").strip()
+            state_code = (meta.get("state") or props.get("STATE") or "").strip()
+            facility = (meta.get("facility") or props.get("CNS_LOCATION_ID") or "").strip()
+            description = (meta.get("description") or title).strip()
+            slug = notam_id.replace("/", "_")
+            features.append(
+                {
+                    "type": "Feature",
+                    "id": f"tfr-{slug}-{idx}",
+                    "properties": {
+                        "id": f"tfr-{slug}-{idx}",
+                        "notam_id": notam_id,
+                        "notam_key": notam_key,
+                        "title": f"FAA TFR {notam_id} — {title}",
+                        "tfr_type": tfr_type,
+                        "state": state_code,
+                        "facility": facility,
+                        "description": description,
+                        "creation_date": meta.get("creation_date") or "",
+                        "last_modified": props.get("LAST_MODIFICATION_DATETIME") or "",
+                        "faa_url": f"https://tfr.faa.gov/tfr3/?page=detail_{slug}",
+                    },
+                    "geometry": geom,
+                }
+            )
+        fc = {
+            "type": "FeatureCollection",
+            "generated_utc": now_iso,
+            "source": "tfr.faa.gov WFS",
+            "features": features,
+        }
+        return fc, {"status": "ok", "count": len(features), "error": None}
+    except Exception as exc:
+        prev = load_previous_json(
+            TFRS_GEOJSON_PATH,
+            {"type": "FeatureCollection", "generated_utc": now_iso, "features": []},
+        )
+        return prev, {"status": "error", "count": len(prev.get("features", [])), "error": str(exc)[:180]}
+
+
+def _downsample_numeric(values: list[Any], start_ts: int, step: int, target_points: int = 48) -> list[dict[str, Any]]:
+    pairs: list[tuple[int, float]] = []
+    for i, v in enumerate(values or []):
+        if isinstance(v, (int, float)) and not math.isnan(v):
+            pairs.append((start_ts + i * step, float(v)))
+    if not pairs:
         return []
+    if len(pairs) <= target_points:
+        return [{"ts": ts, "v": round(val, 4)} for ts, val in pairs]
+    stride = len(pairs) / target_points
+    out: list[dict[str, Any]] = []
+    for k in range(target_points):
+        lo = int(k * stride)
+        hi = max(lo + 1, int((k + 1) * stride))
+        chunk = pairs[lo:hi]
+        out.append({"ts": chunk[-1][0], "v": round(sum(x[1] for x in chunk) / len(chunk), 4)})
+    return out
+
+
+def fetch_ioda_cuba(now: datetime, now_iso: str) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Fetch 48h Cuba internet/grid connectivity signals & outage alerts from Georgia Tech IODA v2."""
+    until_ts = int(now.timestamp())
+    from_ts = until_ts - 48 * 3600
+    sig_url = f"https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/CU?from={from_ts}&until={until_ts}"
+    alerts_url = f"https://api.ioda.inetintel.cc.gatech.edu/v2/outages/alerts?entityType=country&entityCode=CU&from={from_ts}&until={until_ts}"
+    try:
+        sig_payload = json.loads(http_get_text(sig_url))
+        raw_series = (sig_payload.get("data") or [[]])[0] or []
+        by_ds: dict[str, dict[str, Any]] = {}
+        for s in raw_series:
+            ds = s.get("datasource")
+            if ds:
+                by_ds[ds] = s
+
+        def extract(ds_name: str) -> dict[str, Any]:
+            s = by_ds.get(ds_name) or {}
+            pts = _downsample_numeric(s.get("values") or [], int(s.get("from") or from_ts), int(s.get("step") or 300), 48)
+            vals = [p["v"] for p in pts]
+            latest = vals[-1] if vals else None
+            baseline = round(statistics.median(vals), 4) if vals else None
+            pct_vs_baseline = (
+                round(((latest - baseline) / baseline) * 100.0, 1)
+                if latest is not None and baseline and baseline > 0
+                else 0.0
+            )
+            return {
+                "latest": latest,
+                "baseline_48h": baseline,
+                "delta_pct": pct_vs_baseline,
+                "points": pts,
+            }
+
+        bgp = extract("bgp")
+        ping = extract("ping-slash24")
+        gtr = extract("gtr-norm")
+
+        alerts_clean: list[dict[str, Any]] = []
+        try:
+            al_payload = json.loads(http_get_text(alerts_url))
+            for a in (al_payload.get("data") or [])[:10]:
+                alerts_clean.append(
+                    {
+                        "datasource": a.get("datasource"),
+                        "level": a.get("level"),
+                        "time": a.get("time"),
+                        "value": a.get("value"),
+                    }
+                )
+        except Exception:
+            pass
+
+        # Classify overall Cuba connectivity health
+        bgp_drop = -(bgp["delta_pct"] or 0.0)
+        ping_drop = -(ping["delta_pct"] or 0.0)
+        if any(a.get("level") == "critical" for a in alerts_clean) or bgp_drop >= 20.0 or ping_drop >= 25.0:
+            status_level = "outage"
+            status_label = "OUTAGE DETECTED"
+        elif alerts_clean or bgp_drop >= 8.0 or ping_drop >= 12.0:
+            status_level = "degraded"
+            status_label = "DEGRADED"
+        else:
+            status_level = "nominal"
+            status_label = "NOMINAL"
+
+        doc = {
+            "generated_utc": now_iso,
+            "country": "CU",
+            "status": status_level,
+            "status_label": status_label,
+            "window_hours": 48,
+            "dashboard_url": "https://ioda.inetintel.cc.gatech.edu/country/CU",
+            "alerts_count": len(alerts_clean),
+            "alerts": alerts_clean,
+            "signals": {
+                "bgp": bgp,
+                "ping_slash24": ping,
+                "gtr_norm": gtr,
+            },
+        }
+        return doc, {"status": "ok", "count": len(bgp["points"]), "error": None}
+    except Exception as exc:
+        prev = load_previous_json(
+            IODA_JSON_PATH,
+            {
+                "generated_utc": now_iso,
+                "country": "CU",
+                "status": "unknown",
+                "status_label": "UNAVAILABLE",
+                "dashboard_url": "https://ioda.inetintel.cc.gatech.edu/country/CU",
+                "alerts_count": 0,
+                "alerts": [],
+                "signals": {},
+            },
+        )
+        return prev, {"status": "error", "count": 0, "error": str(exc)[:180]}
+
+
+def fetch_gpsjam(now_iso: str) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Fetch latest daily GPS/GNSS interference H3-4 hex polygons from gpsjam.org for Cuba/Caribbean."""
+    if h3 is None:
+        prev = load_previous_json(
+            GPSJAM_GEOJSON_PATH,
+            {"type": "FeatureCollection", "generated_utc": now_iso, "date": None, "features": []},
+        )
+        return prev, {"status": "unconfigured", "count": len(prev.get("features", [])), "error": "h3 package not installed"}
+
+    min_lon, min_lat, max_lon, max_lat = THEATER_BBOX
+    try:
+        manifest_lines = [
+            ln.strip()
+            for ln in http_get_text("https://gpsjam.org/data/manifest.csv").splitlines()
+            if ln.strip() and not ln.startswith("date")
+        ]
+        if not manifest_lines:
+            raise ValueError("Empty GPSJam manifest")
+        latest_date = manifest_lines[-1].split(",")[0].strip()
+        csv_text = http_get_text(f"https://gpsjam.org/data/{latest_date}-h3_4.csv")
+        reader = csv.DictReader(io.StringIO(csv_text))
+
+        features: list[dict[str, Any]] = []
+        monitored_cells = 0
+        for row in reader:
+            cell = (row.get("hex") or "").strip()
+            if not cell:
+                continue
+            lat, lon = h3.cell_to_latlng(cell)
+            if not (min_lat <= lat <= max_lat and min_lon <= lon <= max_lon):
+                continue
+            monitored_cells += 1
+            good = int(row.get("count_good_aircraft") or 0)
+            bad = int(row.get("count_bad_aircraft") or 0)
+            if bad <= 0:
+                continue
+            total = good + bad
+            pct_bad = round((100.0 * bad) / max(1, total), 2)
+            severity = "high" if pct_bad >= 10.0 else "medium" if pct_bad >= 2.0 else "low"
+            boundary = h3.cell_to_boundary(cell)
+            ring = [[round(pt_lon, 5), round(pt_lat, 5)] for pt_lat, pt_lon in boundary]
+            if ring and ring[0] != ring[-1]:
+                ring.append(ring[0])
+            features.append(
+                {
+                    "type": "Feature",
+                    "id": f"gpsjam-{cell}",
+                    "properties": {
+                        "id": f"gpsjam-{cell}",
+                        "hex": cell,
+                        "date": latest_date,
+                        "good_aircraft": good,
+                        "bad_aircraft": bad,
+                        "total_aircraft": total,
+                        "pct_bad": pct_bad,
+                        "severity": severity,
+                        "center_lat": round(lat, 4),
+                        "center_lon": round(lon, 4),
+                        "source_url": f"https://gpsjam.org/?lat={lat:.3f}&lon={lon:.3f}&z=6&date={latest_date}",
+                    },
+                    "geometry": {
+                        "type": "Polygon",
+                        "coordinates": [ring],
+                    },
+                }
+            )
+        features.sort(key=lambda f: f["properties"]["pct_bad"], reverse=True)
+        fc = {
+            "type": "FeatureCollection",
+            "generated_utc": now_iso,
+            "date": latest_date,
+            "monitored_cells": monitored_cells,
+            "source": "gpsjam.org",
+            "features": features,
+        }
+        return fc, {"status": "ok", "count": len(features), "date": latest_date, "error": None}
+    except Exception as exc:
+        prev = load_previous_json(
+            GPSJAM_GEOJSON_PATH,
+            {"type": "FeatureCollection", "generated_utc": now_iso, "date": None, "features": []},
+        )
+        return prev, {"status": "error", "count": len(prev.get("features", [])), "error": str(exc)[:180]}
+
+
+def fetch_usgs_seismic(now: datetime, now_iso: str) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Fetch 14-day USGS seismic / large-blast GeoJSON feed over Cuba."""
+    start_date = (now - timedelta(days=14)).strftime("%Y-%m-%d")
+    params = urllib.parse.urlencode(
+        {
+            "format": "geojson",
+            "starttime": start_date,
+            "minlatitude": "18.5",
+            "maxlatitude": "24.8",
+            "minlongitude": "-85.8",
+            "maxlongitude": "-73.0",
+            "minmagnitude": "2.0",
+        }
+    )
+    url = f"https://earthquake.usgs.gov/fdsnws/event/1/query?{params}"
+    try:
+        payload = json.loads(http_get_text(url))
+        features: list[dict[str, Any]] = []
+        for feat in payload.get("features", []) or []:
+            geom = feat.get("geometry") or {}
+            coords = geom.get("coordinates") or []
+            if len(coords) < 2:
+                continue
+            props = feat.get("properties") or {}
+            ts_ms = props.get("time")
+            ts_iso = (
+                iso_utc(datetime.fromtimestamp(ts_ms / 1000.0, tz=timezone.utc))
+                if isinstance(ts_ms, (int, float))
+                else now_iso
+            )
+            mag = props.get("mag")
+            depth_km = round(float(coords[2]), 1) if len(coords) >= 3 and coords[2] is not None else None
+            features.append(
+                {
+                    "type": "Feature",
+                    "id": f"usgs-{feat.get('id') or stable_id('eq', str(ts_ms))}",
+                    "properties": {
+                        "id": f"usgs-{feat.get('id') or stable_id('eq', str(ts_ms))}",
+                        "title": props.get("title") or f"M{mag} Seismic Event",
+                        "mag": round(float(mag), 1) if isinstance(mag, (int, float)) else None,
+                        "place": props.get("place") or "Cuba Region",
+                        "depth_km": depth_km,
+                        "event_type": props.get("type") or "earthquake",
+                        "timestamp_utc": ts_iso,
+                        "source_url": props.get("url") or "https://earthquake.usgs.gov/",
+                    },
+                    "geometry": {
+                        "type": "Point",
+                        "coordinates": [round(float(coords[0]), 4), round(float(coords[1]), 4)],
+                    },
+                }
+            )
+        fc = {
+            "type": "FeatureCollection",
+            "generated_utc": now_iso,
+            "window_days": 14,
+            "source": "earthquake.usgs.gov",
+            "features": features,
+        }
+        return fc, {"status": "ok", "count": len(features), "error": None}
+    except Exception as exc:
+        prev = load_previous_json(
+            SEISMIC_GEOJSON_PATH,
+            {"type": "FeatureCollection", "generated_utc": now_iso, "features": []},
+        )
+        return prev, {"status": "error", "count": len(prev.get("features", [])), "error": str(exc)[:180]}
 
 
 def curated_to_feature(ev: dict[str, Any]) -> dict[str, Any]:
@@ -404,6 +863,11 @@ def main() -> int:
     gdelt_items, gdelt_health = fetch_gdelt_doc()
     gdelt_geo_pts, gdelt_geo_health = fetch_gdelt_geo()
     rss_items, rss_health = fetch_google_news_rss()
+    aircraft_fc, adsb_health = fetch_military_adsb(now_iso)
+    tfrs_fc, tfr_health = fetch_faa_tfrs(now_iso)
+    ioda_doc, ioda_health = fetch_ioda_cuba(now, now_iso)
+    gpsjam_fc, gpsjam_health = fetch_gpsjam(now_iso)
+    seismic_fc, seismic_health = fetch_usgs_seismic(now, now_iso)
 
     # Merge & deduplicate live wire items (keep recent items up to 72h if feeds fail)
     cutoff = now - timedelta(hours=72)
@@ -538,6 +1002,11 @@ def main() -> int:
             "curated_features": len(curated_events),
             "automated_features": auto_count,
             "live_wire_items": len(wire_list),
+            "military_aircraft": len(aircraft_fc.get("features", [])),
+            "faa_tfrs": len(tfrs_fc.get("features", [])),
+            "gpsjam_hexes": len(gpsjam_fc.get("features", [])),
+            "seismic_events": len(seismic_fc.get("features", [])),
+            "ioda_status": ioda_doc.get("status", "unknown"),
             "by_category": category_counts,
             "by_verification": verification_counts,
         },
@@ -545,17 +1014,30 @@ def main() -> int:
             "gdelt_doc": gdelt_health,
             "gdelt_geo": gdelt_geo_health,
             "google_news_rss": rss_health,
+            "adsb_mil": adsb_health,
+            "faa_tfr": tfr_health,
+            "ioda_cuba": ioda_health,
+            "gpsjam": gpsjam_health,
+            "usgs_seismic": seismic_health,
         },
     }
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     EVENTS_GEOJSON_PATH.write_text(json.dumps(events_fc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     FEED_JSON_PATH.write_text(json.dumps(feed_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    AIRCRAFT_GEOJSON_PATH.write_text(json.dumps(aircraft_fc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    TFRS_GEOJSON_PATH.write_text(json.dumps(tfrs_fc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    IODA_JSON_PATH.write_text(json.dumps(ioda_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    GPSJAM_GEOJSON_PATH.write_text(json.dumps(gpsjam_fc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    SEISMIC_GEOJSON_PATH.write_text(json.dumps(seismic_fc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     META_JSON_PATH.write_text(json.dumps(meta_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     print(
         f"Refresh complete @ {now_iso} | curated={len(curated_events)} "
-        f"auto_pins={auto_count} wire={len(wire_list)}"
+        f"auto_pins={auto_count} wire={len(wire_list)} "
+        f"mil_air={len(aircraft_fc.get('features', []))} tfrs={len(tfrs_fc.get('features', []))} "
+        f"gpsjam={len(gpsjam_fc.get('features', []))} seismic={len(seismic_fc.get('features', []))} "
+        f"ioda={ioda_doc.get('status')}"
     )
     print("Source health:", json.dumps(meta_doc["sources"]))
     return 0
