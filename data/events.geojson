@@ -1,7 +1,75 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-29T22:20:25Z",
+  "generated_utc": "2026-12-30T02:55:34Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-5d5f21e3df4e",
+      "properties": {
+        "id": "rss-5d5f21e3df4e",
+        "title": "US Strikes Cuba: Trump: Military facility and naval shipyard destroyed in 'precision strike' on Havana",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-29T22:29:09Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Casablanca / Port of Havana",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from CGTN matched to Casablanca / Port of Havana. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "CGTN",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xU0pSVTNyLWVNRUVHUHVuQmNTdXdhWVNsNklSVmZrSGI5aEVYNDYzLW5XRW9kUWkyR1BKLXNncUxxbWdDdjhzeWk3aDFQckplQk1VdlFaTUEtVzMyUkktZXpHVGp2V2VkQU1qbkVLOHFhRzZUN3R3aw?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35321,
+          23.1392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-a60c5f37a81d",
+      "properties": {
+        "id": "rss-a60c5f37a81d",
+        "title": "US Strikes Cuba, Targeting Drone and Missile Program in Havana",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-29T18:50:34Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Media Line matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Media Line",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMHJhR09tTjFISEIyc2pfcFUtbGI5YlE4NnpRcUFNODZRWVNwNWlHSTRFM3RhUTlBUlIzZG9XdkZuOVEtVHFiMk5mazRuRTVLZVlMblYxd1dOZWM2Y01hOWZ1XzV2SGJSZERXeFFoY2J3N2Vpcjk3UVlqemI2MlVBbjI1Rm1xcU5id3h1U0hZTDZWYThXZGpYWVU0NHBEZw?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.38451,
+          23.1217
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-40cb7f540eee",
@@ -101,40 +169,6 @@
         "coordinates": [
           -82.35985,
           23.10745
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-88753a7fca63",
-      "properties": {
-        "id": "rss-88753a7fca63",
-        "title": "Cuba vows no surrender after U.S. bombs Havana shipyard",
-        "category": "posture",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-28T23:18:58Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Canadian Affairs matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Canadian Affairs",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTDhrcFF6ajBsakFoM2ljMm5va2J2Yk52SjE1QS13WTJjWmg2Ykx3aHRGUERFME1zVGRtWlJYT2VrNHJCeTk4ZF9tbDdZRnZKZndjbUJKdXVlSzNJLTNPSkJ4Q2NrZW9fUHB0czBEUzROak84bl9hb0lyaFRTV0Y3RUtnZklHQ3JYVGpldUlnd0ZMWi05ajY4MmtNeTE4T21M?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.37665,
-          23.10094
         ]
       }
     },

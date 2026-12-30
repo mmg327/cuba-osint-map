@@ -1,7 +1,82 @@
 {
-  "generated_utc": "2026-12-29T22:20:25Z",
+  "generated_utc": "2026-12-30T02:55:34Z",
   "count": 60,
   "items": [
+    {
+      "id": "rss-f58044e5067c",
+      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMW1HNUhxNElnRFBMdTV5NklGZXFPVnJiYUNmOVVBLVlvb2E1TFdTVkZnWm8yekREM2dCUGs1MjNETlNZZTJVTUZqeFdhT2xyRkdvZ2hRRERmRHc3RXZwZFdlaVNicVBJSjZVdUxSWjRBZkJxazVVVEJobFlTV0xybGdVUTI0WjdpRFRoZllHckxLZmRlWDIyVjhDWkV0ZU4tSmQweGxqMnMtRWMzNHR6emJSa3QxcUZWSkdqdmhseFNBdVVRb3Q2c2FkQVFGUlhZWUh2RzN3?oc=5",
+      "source": "Internazionale",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-30T01:08:58Z",
+      "language": "English",
+      "category": "airspace",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-8d40ff46de79",
+      "title": "Canadian airlines avoiding Cuba's airspace after U.S. strikes",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWXExbkdJQkM2NUhlMHBFSnF3SVZRNzZIZVcxSlFQbEVpUkhhS1Vqb1d6Y0Y5QnREUnBTU0ZaSUxHb1o0ZExIQ3FjSFpFeDBRbEc0NmpnbUp4MmpRNHdsNkNKWWp0TzRHWEFpZDE4ZUY0d2hIRENuWEtMSWhxcjRpR205NmZmN1Y1U1E?oc=5",
+      "source": "Yahoo News Canada",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-30T01:07:00Z",
+      "language": "English",
+      "category": "airspace",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-5f18967b20f0",
+      "title": "Cuba Airspace Limits Reroute Caribbean Flights - WSB-TV",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2t6MHh0RGxBdUplNURfWk9EcDgwNGxibkFZVGI5SVk2YzRTeW9feExZUmZpOWFKVl82MVpNWU5SYnhWc1NMVmF0aF9RR1djWk9lMnk3RFVPLXNFTkNlVHR3b2hhaDVyZVFfdWZYV1lpZ2ZOcF94Z3hqT1BJNmNjNjRhaVlXT0NuVXEzNWVUYkJ2bS1HTjJYMVprMG9QYnV2RTR3?oc=5",
+      "source": "WSB-TV",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-30T00:54:51Z",
+      "language": "English",
+      "category": "airspace",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-f2902e65c987",
+      "title": "US eases Cuba airspace restrictions as flight disruptions persist | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSlRFb2J5RzVaUDgzQi1rMFdYM3NEZWNXX1Z3bGpmS2d3RHNVX19HQzBVUDk1aXl0S3d4Mm1UeHRJczB6ZmhOY2UxdmJRYmdheE9CWDdPaTNtODhJdEEyUFVFS3hlNkZPaDN3UnBvTHRSaUc5eEVFTUhBa01hNEo4ZzJRaVlITHdEbW9oMXJfSjZNUFQ2bUhiVTdVSTNIcERBenRWMy0zS2lRcERIaWtyS0VTTEF5VW9lV1k1ZFQ0Vmw1VTItWVo2a2otLTRlcHpWUlHSAdcBQVVfeXFMTkIyRk9LZE11QjBBSUFvTTA5WW1YdmdIVHBBYVpxSl9sbXVOdFlIR1g2Q0wwZnpjX2VDWF9pV3lMMmtaWHVNei1zQXdpbjRXSmhrcldRdXpuUG1hczZMRDZTVnJyZFRfcUhMZ19mXzl4Vm9xVkJFbjlmRWtxY1VFWHNpUWFFMkY1b0tPd2NHNE5wZ2FVMjZCU3IteWtqQmZIRzcwa2hGcUtucnZmLWxGUE5qVlFHVjNZWHp5eFNRRC1tVTlONEloU09YSjdMRUduZlRLeWtDZ2c?oc=5",
+      "source": "Hindustan Times",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-30T00:42:31Z",
+      "language": "English",
+      "category": "airspace",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-8e1cb5a9b105",
+      "title": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN – video",
+      "url": "https://www.theguardian.com/world/video/2026/dec/29/video-mike-waltz-un-cuba-attack-trump",
+      "source": "The Guardian",
+      "feed": "The Guardian RSS",
+      "timestamp_utc": "2026-12-30T00:03:19Z",
+      "language": "English",
+      "category": "diplomatic",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-5d5f21e3df4e",
+      "title": "US Strikes Cuba: Trump: Military facility and naval shipyard destroyed in 'precision strike' on Havana",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xU0pSVTNyLWVNRUVHUHVuQmNTdXdhWVNsNklSVmZrSGI5aEVYNDYzLW5XRW9kUWkyR1BKLXNncUxxbWdDdjhzeWk3aDFQckplQk1VdlFaTUEtVzMyUkktZXpHVGp2V2VkQU1qbkVLOHFhRzZUN3R3aw?oc=5",
+      "source": "CGTN",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-29T22:29:09Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Casablanca / Port of Havana",
+      "coordinates": [
+        -82.3418,
+        23.1489
+      ]
+    },
     {
       "id": "rss-54f6e6c39154",
       "title": "Cuba airstrike brings flight cancellations",
@@ -11,18 +86,6 @@
       "timestamp_utc": "2026-12-29T21:57:37Z",
       "language": "English",
       "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-f58044e5067c",
-      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcHAxbG5nbDJNbGJPX2RoYi00aVc3U1RXUzcxbTJDMjFYRWlWRExwZ1ZpRVRPR3RFV09FSy1PVVVZb2NJYVZCNGtIUkVETVAySE1pYzhscVZlMEtYeWNZeGNqT0s5RVl2dnFVRHNXM05NWENUMjI2WE0xQi1xSDZiRFNlSUkwWk1hUlZOek9EZkU1aXd1cnJwdXVfc19oMUhNZzhhcXo3SFFqSGEzbUFyNXBfWlBBTExQY0FkbktEYXluYnpiNHJjQ3RKWEpZcDk3NTNNUnJhVzZ4ZHlEdWVmTDhESUNpelBqRGVxNklKcFViR3NWa0NiNGlvYlhRelI5ZUNNTGl3?oc=5",
-      "source": "The Lufkin Daily News",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-29T21:57:00Z",
-      "language": "English",
-      "category": "airspace",
       "location_name": null,
       "coordinates": null
     },
@@ -51,6 +114,18 @@
       "coordinates": null
     },
     {
+      "id": "rss-0943b2883ba8",
+      "title": "Did US strike Cuba to give Trump allies access to cobalt mines?",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTTRnZzY1c2M0bjR2cWk2czZZQmdSQnBvYmhpdVVXZ3BDUVpZTWxiYmRFNjJDdlAyNTVuLVVqcXFsWnE2T2dhWUdYaGx5UWt6aTltVzV3dHdhVThoWEhvT1RXWmZGclc4ZVE3NHE5aDhUeWt6MEF0V3RvRWdER0c3VUd5OEM0Q2hubUFLdWVPMThzdDN5akZfQnFRMVE2MlI1SHQzZE1qY3E?oc=5",
+      "source": "Snopes",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-29T19:59:57Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
       "id": "rss-878bade4e118",
       "title": "UN Security Council members spar over US strike on Cuba, international law",
       "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
@@ -61,6 +136,21 @@
       "category": "diplomatic",
       "location_name": null,
       "coordinates": null
+    },
+    {
+      "id": "rss-a60c5f37a81d",
+      "title": "US Strikes Cuba, Targeting Drone and Missile Program in Havana",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMHJhR09tTjFISEIyc2pfcFUtbGI5YlE4NnpRcUFNODZRWVNwNWlHSTRFM3RhUTlBUlIzZG9XdkZuOVEtVHFiMk5mazRuRTVLZVlMblYxd1dOZWM2Y01hOWZ1XzV2SGJSZERXeFFoY2J3N2Vpcjk3UVlqemI2MlVBbjI1Rm1xcU5id3h1U0hZTDZWYThXZGpYWVU0NHBEZw?oc=5",
+      "source": "The Media Line",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-29T18:50:34Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
     },
     {
       "id": "rss-a96ba9d0caa5",
@@ -236,10 +326,10 @@
     {
       "id": "rss-fc5dbe202811",
       "title": "Travel alert: Miami flights delayed, canceled as FAA extends Cuba airspace ban",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVHQxN3hrNGlZdF8wTGJYM1VxLUM0R0kwRGxlTFM1c3VyWV9wQjZvMkRqUGI2enlHaDNmTEllNmw4RjZpLW5UNHZuZVNpYVh3eFRGSmZpZXVESjRKZmp0VGxfX2dMcW0xYnhKLWFuX2NKMjdycnJ5OHcyd3JuNmhDMy1Dd2I5ekpoSmdTNkJGQzViVzVaOW9zbkRUUldoeE9QTC1EdGRfNlJKNk01YUsxYTB2bTVjaEViQmVhS2tMN1EyektPQ3ltLTcteGMzWnlyVWhj?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wX1I2cFpUWnJTQk16V3ZETExqZ2NQejlJRGxCTEJOcnBwQ2Y1QzM0R1pHVkplbkdxMUNIMEg5UXBPVzZGWGNPMTJ1akI3OWhZc1VQQWNJS0NXQnUxaDdSWkx5Uk5tZERKN0NWbV9jMTnSAXBBVV95cUxNeU5UM2tqeHZPSUc2M0NMWnBvVlVYLVRNX2gtNDRINV9GbENDYl8tQ0FYdGhsT3JLaWwyaXVXUnpfaURDUktEX09Hbzl5aHBzR3JTZi1MSnVZSU9yTUJoOG1EdERKSWdiY2hOQ1pKalVt?oc=5",
+      "source": "Miami Herald",
       "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-29T15:19:43Z",
+      "timestamp_utc": "2026-12-29T15:18:00Z",
       "language": "English",
       "category": "airspace",
       "location_name": null,
@@ -642,93 +732,6 @@
       "source": "The Guardian",
       "feed": "The Guardian RSS",
       "timestamp_utc": "2026-12-29T00:25:58Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-e935468f4b3e",
-      "title": "Why did the US attack Cuba?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-29T00:09:28Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-100f4ae99847",
-      "title": "Cuba Airspace Closure: What It Means for Caribbean and Latin America Flights",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakEzLTdYTUsyRHIxWG9FcnA5OGZMTDNkaWdvRDVsT2t6cEdicGNrY1hVUzRoUkVnYy1zZWM4eURib0ctQUFMQ1lCWEpqX0o0QllhYUpWRE5naGVraTdVT3ZBR0JlQ3U1WDVTR0RDWTZtXzExS2FqZ1hhSDZmNUNHRXRRYTMzX09vejlkbmpReXgwengwd2FtR2haWUdKQ3hYc0E0bEU0cG9jdW9panhXOWpWcw?oc=5",
-      "source": "Around Prague",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T23:59:34Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-88753a7fca63",
-      "title": "Cuba vows no surrender after U.S. bombs Havana shipyard",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTDhrcFF6ajBsakFoM2ljMm5va2J2Yk52SjE1QS13WTJjWmg2Ykx3aHRGUERFME1zVGRtWlJYT2VrNHJCeTk4ZF9tbDdZRnZKZndjbUJKdXVlSzNJLTNPSkJ4Q2NrZW9fUHB0czBEUzROak84bl9hb0lyaFRTV0Y3RUtnZklHQ3JYVGpldUlnd0ZMWi05ajY4MmtNeTE4T21M?oc=5",
-      "source": "Canadian Affairs",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T23:18:58Z",
-      "language": "English",
-      "category": "posture",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
-    },
-    {
-      "id": "rss-440edf357264",
-      "title": "US strikes Cuba: Looking at how and why the attack happened",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRjBYamJzNUhKWnVNT3FoVmVyMFNJcVJyeTdUVXVvQ1VhWHlTVjNZLTNnR3Y1UnlET2dqR2VNakl5SXNuQ0YtcHVaNUhoaGNXQlJJaDBaRUhDVEtfYk5aRENFcXRSQ1V4XzZaN2x2dFNoX2dGRDNqMl9iQjYzYjNpZTJJSjZMVGlfZmd2bFFyVDFsaEd4My1yRmVheUxmdWd5dDJSbFNrVXNGTFJXOHJFZ1ktVm1sQ0hsY1pfeGtjaGlFZGI0OTFtN2FuRndhSjRJemVrQ1VEY3JHc0dHejFDbzNiaGdTMW8?oc=5",
-      "source": "weareiowa.com",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T23:16:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-073f8ed31e9a",
-      "title": "What does Donald Trump want from Cuba after US attack? – video explainer",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/28/donald-trump-cuba-video-explainer",
-      "source": "The Guardian",
-      "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-28T23:08:48Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-d9d8a373ca7f",
-      "title": "Trump’s goal remains “free Cuba” after “precision” strike",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jcG5fWGxHdkdRZG9zYXcwa2pydjBra05CUmNaTEptT2xXZUFzaEVDdXNKdnA0UE9yN1djY29DWlNzN1I2bVQ3SHFfc0lQS0x5ZUF6TVZGeDVWbDJBRjAxazVOOHhHQUFIemc?oc=5",
-      "source": "Semafor",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T22:54:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-3aeb674747ad",
-      "title": "U.S. strikes Cuba: Metro Detroiters sound off on overnight attack",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZThITGNfZ0ZxbjZON25lQ2kyNUg5a0Z6bUNfd2luNndPU1dQN2xPaVB0eERILXRWY1o1Y2RrZ2dna0JhdlhDbHJrNDZ4ZUlZR055YU5nazViQm5Wd1M0WVRwdU9pRVNqckV6V1d1OUctT2NpYUgwUTdZMG5oc19sZnhmWGtucTk2N3dxM0g2TTdsUm9DMUp1RNIBngFBVV95cUxQSUwtbzBEa3BNSEs4cDJrMzhlWWVBT2dtdUozVXBaTFNRMHpzbmNMS09yRjhMYkxGcXVDcENqMmZjV1BJWTd1eWFSZkF2RVJRakJ3M0E2ZGFublVkd3lBcjdkT1RuUVVvQUFBNkJtMzVwTTdXamJ1c2Utb2JBcW1Wd0FaUW50bW9Wa1BsSWpKa3MwNTUxdEtQekJ6Sm1SUQ?oc=5",
-      "source": "FOX 2 Detroit",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-28T22:39:24Z",
       "language": "English",
       "category": "strike",
       "location_name": null,
