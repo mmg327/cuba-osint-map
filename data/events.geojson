@@ -1,7 +1,143 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-30T10:27:52Z",
+  "generated_utc": "2026-12-30T17:55:58Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-a09757a957c6",
+      "properties": {
+        "id": "rss-a09757a957c6",
+        "title": "Why Guantanamo Bay matters after U.S. military strikes on Cuba - Corpus Christi Caller-Times",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-30T16:42:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Naval Station Guantánamo Bay",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Corpus Christi Caller-Times matched to Naval Station Guantánamo Bay. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Corpus Christi Caller-Times",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU3BGV2ltNEZqSDEyRGRNVklhLWo2WHNoUHhqZ3cyNVJTTzFRRWxpdk02cTZ1ZWlaSjEyTU55S1VsLXhPUHZzS0gzd3E2YTgxOEliaVFUMVAzYnJMUy0zNldwZmx2Z1BvYlFGS1QyMTBOY2JMdEJSMFFqeGdDcmFGV1RDZ1JJNkdZZG12cG41VmlxWHNRU0pYUnFEQzVNN2QyNXloTk53bjhsZTU2VTluY2pIWGYxcWNQU3N3UjBR?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.09589,
+          19.88855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-c4fbd0f1b0f5",
+      "properties": {
+        "id": "rss-c4fbd0f1b0f5",
+        "title": "New Mexico Republicans Back Trump's Strike on Havana Shipyard as State's All-Democratic Delegation Cites War Powers",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-30T13:31:33Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from 2nd Life Media Alamogordo Town News matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "2nd Life Media Alamogordo Town News",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOFZiNjBLRGRIQXlxZ1NTYkFReXlrcU5melFiTzI1Z19oTDQzRGhvYzl2UnJKa0Z6NHJGd0tlLW0wZEhTWnZoa0NITkc3MnU0VTNLcG1WZ1M3bmQ4TTZoTTdNcWFSTGhkNVlCTGtzRnRFN0NVY0dEajJMZWJERUNtb2hmRjhPYW5tVG1UQUhGckgtbDBEZ0xXUkdSVjc3VUVYV01wYjU3Z2U2bGNyak1KN0RrdTE2cVFvaTNIT0FNTm9vQVpmXzZiMTB5MTAtdmM?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35158,
+          23.10466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-c5f6e1a2834b",
+      "properties": {
+        "id": "rss-c5f6e1a2834b",
+        "title": "Pope Leo calls for US-Cuba dialogue after Havana shipyard attack",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-30T13:20:32Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from www.dukagjini.com matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "www.dukagjini.com",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEdjc2M3dUZnRG5pc3Z6a2VfR0puaEZOVlVWTkpaYzRBWDdyVWpmX0J6a3huMEhKbXBmQzZTTnlFc3lSa2E4WTlHdXVMSTNfMUJmVk1mNnBTRGFxREl4SFhnSEY5ZmhVbVZuSjJsazc2SHkyeHViUUNNTTdySTZFMUV3OTFQRDVQaUc3NDFxRXdNWU5DVmkzdDlXXzdiRUo1bWI4eQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.37569,
+          23.10532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-98edd940b2f6",
+      "properties": {
+        "id": "rss-98edd940b2f6",
+        "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-30T13:02:45Z",
+        "local_time_note": "Auto-ingested via The Guardian RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Guardian matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35017,
+          23.10767
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-05ea5822f47e",
@@ -135,40 +271,6 @@
         "coordinates": [
           -82.35597,
           23.11602
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-b8868939f6e6",
-      "properties": {
-        "id": "rss-b8868939f6e6",
-        "title": "Thousands march in Havana to condemn US military strikes",
-        "category": "diplomatic",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-29T05:22:18Z",
-        "local_time_note": "Auto-ingested via Al Jazeera RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.37378,
-          23.10345
         ]
       }
     },
