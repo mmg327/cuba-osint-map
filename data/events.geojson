@@ -1,7 +1,75 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-30T17:55:58Z",
+  "generated_utc": "2026-12-30T23:28:21Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-0e88abd21295",
+      "properties": {
+        "id": "rss-0e88abd21295",
+        "title": "How are Cubans reacting to the US attack on Havana?",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-30T22:42:02Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.37583,
+          23.11027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-a598e59440ea",
+      "properties": {
+        "id": "rss-a598e59440ea",
+        "title": "Díaz-Canel Says Cuba Will Not Kneel After US Attack on Havana Shipyard: 15 outlets compared",
+        "category": "diplomatic",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-30T18:21:39Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from NewsCord matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "NewsCord",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRGJudXFnY3NrSVMxZ3VGTE9YSUkyX2Vod3JILUZranpVS0VZb2xQUWV5N004RW80MGJVMGxQZFBlcmN0cXBUUnNCc21pU2l2LUwydXBWdGJQaW8zSXptU3RqblcxRXY4ZHRYZUo2UklfVjRBc0p3M0N2SDdqMGdsaTBLQVFqcnBqek5SUTFtdXhkdW9HMDFBUlJsM0FOYmNRMXFPRDh4N1hWbkg4c0hTU3NzUlBibzNWbmkwUmttWWVTMXJzeGlIQktodkhUYmVlOUx5dWdOd0ZmNzQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.37181,
+          23.10206
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-a09757a957c6",
@@ -86,12 +154,12 @@
         "actors": [
           "Automated OSINT Ingestion (Unverified)"
         ],
-        "summary": "Automated news/OSINT dispatch from www.dukagjini.com matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "summary": "Automated news/OSINT dispatch from dukagjini.com matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
         "counter_claim": "Automated feed item — independent geolocation pending.",
         "casualties": null,
         "sources": [
           {
-            "name": "www.dukagjini.com",
+            "name": "dukagjini.com",
             "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEdjc2M3dUZnRG5pc3Z6a2VfR0puaEZOVlVWTkpaYzRBWDdyVWpmX0J6a3huMEhKbXBmQzZTTnlFc3lSa2E4WTlHdXVMSTNfMUJmVk1mNnBTRGFxREl4SFhnSEY5ZmhVbVZuSjJsazc2SHkyeHViUUNNTTdySTZFMUV3OTFQRDVQaUc3NDFxRXdNWU5DVmkzdDlXXzdiRUo1bWI4eQ?oc=5"
           }
         ]
@@ -101,6 +169,40 @@
         "coordinates": [
           -82.37569,
           23.10532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-6df9be328741",
+      "properties": {
+        "id": "rss-6df9be328741",
+        "title": "Video | US Strikes Cuba | Cuba: Satellite Images Show Damage At Havana Shipyard After US Airstrikes",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-30T13:18:11Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from NDTV matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "NDTV",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQUFOenQ5ODh1NUxHWHlyc1Z2RTFvSWx2TFF4OUhDcEdENmlRNk5YZGpfQTNvU1UwZ0pWTVlpdThiWUNLcTlpWTg3ekZCaE00SDBEdm5qTVptSEZUTnNYeTdOUFc4OGFtWHFLMnYxaE9vR3U2VVFhbzJ5cnNFX0pqWU45V2huNTJ5clBKWVhhWjNxZmpZdl9RY19GdmxxemxqRzhHb0NqZHNWU2dpbERqdTdEcXBuNHhrMjRhdFNPZU0?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.38294,
+          23.12195
         ]
       }
     },

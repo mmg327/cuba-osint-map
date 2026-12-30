@@ -1,27 +1,27 @@
 {
   "project": "Cuba OSINT Situation Map",
-  "last_refresh_utc": "2026-12-30T17:55:58Z",
+  "last_refresh_utc": "2026-12-30T23:28:21Z",
   "curated_updated_utc": "2026-12-28T15:55:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
-    "total_map_features": 17,
+    "total_map_features": 20,
     "curated_features": 9,
-    "automated_features": 8,
+    "automated_features": 11,
     "live_wire_items": 60,
-    "military_aircraft": 20,
+    "military_aircraft": 11,
     "faa_tfrs": 9,
     "gpsjam_hexes": 62,
     "seismic_events": 1,
     "ioda_status": "nominal",
     "by_category": {
-      "strike": 7,
-      "diplomatic": 3,
+      "strike": 9,
+      "diplomatic": 4,
       "airspace": 2,
       "posture": 3,
       "naval": 2
     },
     "by_verification": {
-      "automated_osint": 8,
+      "automated_osint": 11,
       "advisory": 2,
       "osint_tracked": 4,
       "geolocated": 2,
@@ -41,12 +41,12 @@
     },
     "google_news_rss": {
       "status": "ok",
-      "count": 41,
+      "count": 43,
       "error": null
     },
     "adsb_mil": {
       "status": "ok",
-      "count": 20,
+      "count": 11,
       "error": null
     },
     "faa_tfr": {
