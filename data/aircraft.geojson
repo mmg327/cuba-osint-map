@@ -1,61 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-30T02:55:34Z",
+  "generated_utc": "2026-12-30T10:27:52Z",
   "source": "opendata.adsb.fi/api/v2/mil",
-  "features": [
-    {
-      "type": "Feature",
-      "id": "adsb-0be2b0",
-      "properties": {
-        "id": "adsb-0be2b0",
-        "hex": "0be2b0",
-        "callsign": "EAGLE06",
-        "aircraft_type": "B350",
-        "description": "BEECHCRAFT Super King Air 350",
-        "registration": "JDFT-11",
-        "altitude_ft": 9500,
-        "altitude_display": "9,500 ft",
-        "groundspeed_kt": 159.5,
-        "track": 94.3,
-        "squawk": "5060",
-        "category": "A2",
-        "timestamp_utc": "2026-12-30T02:55:34Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=0be2b0"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -76.7422,
-          18.41616
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "adsb-e880e8",
-      "properties": {
-        "id": "adsb-e880e8",
-        "hex": "e880e8",
-        "callsign": "FAP02",
-        "aircraft_type": "C680",
-        "description": "CESSNA 680 Citation Sovereign",
-        "registration": "FAP3001",
-        "altitude_ft": 10150,
-        "altitude_display": "10,150 ft",
-        "groundspeed_kt": 277.7,
-        "track": 266.1,
-        "squawk": "3367",
-        "category": "A2",
-        "timestamp_utc": "2026-12-30T02:55:34Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=e880e8"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.46117,
-          26.66533
-        ]
-      }
-    }
-  ]
+  "features": []
 }

@@ -1,7 +1,41 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-30T02:55:34Z",
+  "generated_utc": "2026-12-30T10:27:52Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-05ea5822f47e",
+      "properties": {
+        "id": "rss-05ea5822f47e",
+        "title": "UN Members Condemn US Attack on Havana Shipyard: how 136 outlets framed it",
+        "category": "diplomatic",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-30T03:37:30Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from NewsCord matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "NewsCord",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2VYVDNRS3E5X2V4ZmFsWUdPV2VJUHdQREsxRmtadGdyTkZlM2JFRmxZeXpCV0lKSG82cmdORU5ZMmhWazBfamVfUmhLRHJ3dXNsQTdNSlhLZHN3V3VteE5UamVpT1FKTkRwNV9Ba1pvcUhuZnFhc0wzMVUxTmVWa1VPdHBBN3FqTEpnYzM5NlJvSXVQLXVWZzVZM0ZFa1h4cVU1TlBkYldEVDk3bHVwaXFaRzRyX1piY2FlQTdR?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35312,
+          23.12506
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-5d5f21e3df4e",
@@ -135,40 +169,6 @@
         "coordinates": [
           -82.37378,
           23.10345
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-407f8617f826",
-      "properties": {
-        "id": "rss-407f8617f826",
-        "title": "Cuban exile involved in Brothers to the Rescue organization reacts to strikes on Havana shipyard",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-29T03:40:55Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from WSVN matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "WSVN",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTElKOUlQdXRGWmpGQ1I2QlhfNElVeU9ORFdFVFhzMVVjakJLSExIRXVDZGZ1eUxwa3l4d1E0QTVFTG83bEpNM0FMZHI0WjZNWVlHRDhkX2xjRzVTdzRlZnByZW5aR2o2VVpVWGZ2dTNJOGJ6ZGFDV1VvbmxJMWJlS1l4R1JkdGxBeldqT3NrTnYxU2VXT3piZ0hIX0hJX3plbTE2ZTdLS0tIeFg5R2xUdDg4ZkNiRDFjVm1KNXhla1lXMFRrQWR3?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.35985,
-          23.10745
         ]
       }
     },
