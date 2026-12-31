@@ -7,7 +7,7 @@ Runs on a 30-minute GitHub Actions schedule with zero API keys required
 
 Sources:
   1. Hand-curated verified baseline: data/curated-events.json
-  2. GDELT 2.0 Doc & Geo APIs (breaking news & auto-geolocated reports)
+  2. GDELT 2.0 Doc API (breaking news & OSINT wire)
   3. Google News / Guardian / Al Jazeera RSS (Cuba strike / military / NOTAM)
   4. adsb.fi Open Military ADS-B API (live regional military aircraft)
   5. FAA TFR GeoServer WFS + TFR List API (live security/VIP airspace polygons)
@@ -37,6 +37,7 @@ import math
 import re
 import statistics
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -220,81 +221,41 @@ def fetch_gdelt_doc() -> tuple[list[dict[str, Any]], dict[str, Any]]:
     )
     url = f"https://api.gdeltproject.org/api/v2/doc/doc?{params}"
     items: list[dict[str, Any]] = []
-    try:
-        payload = json.loads(http_get_text(url))
-        for art in payload.get("articles", []) or []:
-            title = (art.get("title") or "").strip()
-            link = (art.get("url") or "").strip()
-            domain = (art.get("domain") or "").strip()
-            if not title or not link:
+    last_exc: Exception | None = None
+    for attempt in range(2):
+        try:
+            payload = json.loads(http_get_text(url))
+            for art in payload.get("articles", []) or []:
+                title = (art.get("title") or "").strip()
+                link = (art.get("url") or "").strip()
+                domain = (art.get("domain") or "").strip()
+                if not title or not link:
+                    continue
+                if not (RELEVANCE_KEYWORDS.search(title) and MILITARY_CONTEXT.search(title)):
+                    continue
+                items.append(
+                    {
+                        "id": stable_id("gdelt", link),
+                        "title": title,
+                        "url": link,
+                        "source": domain or "GDELT",
+                        "feed": "GDELT Doc API",
+                        "timestamp_utc": parse_gdelt_date(art.get("seendate")),
+                        "language": art.get("language") or "English",
+                        "category": classify_category(title),
+                    }
+                )
+            return items, {"status": "ok", "count": len(items), "error": None}
+        except urllib.error.HTTPError as exc:
+            last_exc = exc
+            if exc.code in (429, 500, 502, 503, 504) and attempt == 0:
+                time.sleep(5)
                 continue
-            if not (RELEVANCE_KEYWORDS.search(title) and MILITARY_CONTEXT.search(title)):
-                continue
-            items.append(
-                {
-                    "id": stable_id("gdelt", link),
-                    "title": title,
-                    "url": link,
-                    "source": domain or "GDELT",
-                    "feed": "GDELT Doc API",
-                    "timestamp_utc": parse_gdelt_date(art.get("seendate")),
-                    "language": art.get("language") or "English",
-                    "category": classify_category(title),
-                }
-            )
-        return items, {"status": "ok", "count": len(items), "error": None}
-    except Exception as exc:
-        return [], {"status": "error", "count": 0, "error": str(exc)[:180]}
-
-
-def fetch_gdelt_geo() -> tuple[list[dict[str, Any]], dict[str, Any]]:
-    query = "(cuba OR havana) (strike OR airstrike OR explosion OR missile OR drone OR shipyard OR military)"
-    params = urllib.parse.urlencode(
-        {
-            "query": query,
-            "mode": "pointdata",
-            "timespan": "48h",
-            "format": "geojson",
-            "maxpoints": "50",
-        }
-    )
-    url = f"https://api.gdeltproject.org/api/v2/geo/geo?{params}"
-    points: list[dict[str, Any]] = []
-    try:
-        payload = json.loads(http_get_text(url))
-        min_lon, min_lat, max_lon, max_lat = CUBA_BBOX
-        for feat in payload.get("features", []) or []:
-            geom = feat.get("geometry") or {}
-            coords = geom.get("coordinates") or []
-            if geom.get("type") != "Point" or len(coords) < 2:
-                continue
-            lon, lat = float(coords[0]), float(coords[1])
-            if not (min_lon <= lon <= max_lon and min_lat <= lat <= max_lat):
-                continue
-            props = feat.get("properties") or {}
-            name = (props.get("name") or "Cuba Location").strip()
-            html_blob = props.get("html") or ""
-            m_link = re.search(r'href="([^"]+)"[^>]*>([^<]+)</a>', html_blob, re.I)
-            link = m_link.group(1) if m_link else ""
-            headline = re.sub(r"\s+", " ", m_link.group(2)).strip() if m_link else f"GDELT Geo Cluster: {name}"
-            if not RELEVANCE_KEYWORDS.search(f"{name} {headline}"):
-                continue
-            points.append(
-                {
-                    "id": stable_id("gdeltgeo", f"{name}:{headline}:{round(lon,2)}:{round(lat,2)}"),
-                    "title": headline,
-                    "location_name": name,
-                    "coordinates": [round(lon, 5), round(lat, 5)],
-                    "timestamp_utc": iso_utc(utc_now()),
-                    "category": classify_category(headline),
-                    "source_name": "GDELT Geo 2.0",
-                    "source_url": link or "https://www.gdeltproject.org/",
-                    "mention_count": props.get("count", 1),
-                }
-            )
-        return points, {"status": "ok", "count": len(points), "error": None}
-    except Exception as exc:
-        return [], {"status": "error", "count": 0, "error": str(exc)[:180]}
+            break
+        except Exception as exc:
+            last_exc = exc
+            break
+    return [], {"status": "error", "count": 0, "error": str(last_exc)[:180] if last_exc else "Unknown error"}
 
 
 def fetch_google_news_rss() -> tuple[list[dict[str, Any]], dict[str, Any]]:
@@ -861,7 +822,6 @@ def main() -> int:
 
     # Fetch live open-source feeds
     gdelt_items, gdelt_health = fetch_gdelt_doc()
-    gdelt_geo_pts, gdelt_geo_health = fetch_gdelt_geo()
     rss_items, rss_health = fetch_google_news_rss()
     aircraft_fc, adsb_health = fetch_military_adsb(now_iso)
     tfrs_fc, tfr_health = fetch_faa_tfrs(now_iso)
@@ -903,37 +863,6 @@ def main() -> int:
     features: list[dict[str, Any]] = [curated_to_feature(ev) for ev in curated_events]
     seen_auto_keys: set[str] = set()
     auto_count = 0
-
-    for pt in gdelt_geo_pts[:18]:
-        dedup = re.sub(r"[^a-z0-9]+", "", pt["title"].lower())[:60]
-        if dedup in seen_auto_keys:
-            continue
-        seen_auto_keys.add(dedup)
-        coords = deterministic_offset(pt["coordinates"], pt["id"], radius_deg=0.014)
-        features.append(
-            {
-                "type": "Feature",
-                "id": pt["id"],
-                "properties": {
-                    "id": pt["id"],
-                    "title": pt["title"],
-                    "category": pt["category"],
-                    "verification": "automated_osint",
-                    "is_curated": False,
-                    "timestamp_utc": pt["timestamp_utc"],
-                    "local_time_note": "Auto-ingested via GDELT Geo 2.0",
-                    "location_name": pt["location_name"],
-                    "precision": "automated_geocoder",
-                    "actors": ["Automated OSINT Ingestion (Unverified)"],
-                    "summary": f"Automatically geolocated media/OSINT report referencing {pt['location_name']}. Treat coordinates and claims as unverified until corroborated by primary imagery or official reporting.",
-                    "counter_claim": "Automated feed item — click source link to verify.",
-                    "casualties": None,
-                    "sources": [{"name": pt["source_name"], "url": pt["source_url"]}],
-                },
-                "geometry": {"type": "Point", "coordinates": coords},
-            }
-        )
-        auto_count += 1
 
     for item in wire_list:
         if auto_count >= 25:
@@ -1012,7 +941,6 @@ def main() -> int:
         },
         "sources": {
             "gdelt_doc": gdelt_health,
-            "gdelt_geo": gdelt_geo_health,
             "google_news_rss": rss_health,
             "adsb_mil": adsb_health,
             "faa_tfr": tfr_health,

@@ -498,7 +498,6 @@
       const labels = {
         google_news_rss: 'News RSS',
         gdelt_doc: 'GDELT Doc',
-        gdelt_geo: 'GDELT Geo',
         adsb_mil: 'ADS-B Mil',
         faa_tfr: 'FAA TFR',
         ioda_cuba: 'IODA CU',
