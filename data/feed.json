@@ -1,7 +1,19 @@
 {
-  "generated_utc": "2026-12-31T03:50:11Z",
+  "generated_utc": "2026-12-31T03:55:28Z",
   "count": 60,
   "items": [
+    {
+      "id": "rss-9840bbf5e2bf",
+      "title": "Protest in Seattle against Cuba airstrike part of national movement",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOERwTXVzLUd2T1RUMUJsQTNWRHVia0QybHFrX09tMGlwckFyOTdBLXdISEVyU2ExTnl6QUc3WVczV3FiNXlCTjhJREF1ekhJSXB5OTQzZXRpRkFhVl9YRlFHa1ZZajRHMGFOcGJORzNFMzdndVhDUkd1S2VwR2JoNG5WRHNFWDRyNUVyUHdWY0Z5WmhPdjhxRlNnVdIBoAFBVV95cUxOSWZSZVpJckhMSWdXcGVUVXBfQ2FuTWs0YmR0M0RhdnEzbU1LVURGSURPMTNUV0lHRzJZa2R3V1dYS3FOdmUta1IwMGFxa2QyMVF2TU4zamJCcUxIS3FTcDdrMW0tdkUtOEg5WjE5T3pnZUt2ZUloa05zNHp6U1BrcHBtWDhsZTUxdFAxbFI0T2VqeUpVcUd3cEpPeEJ0RUU1?oc=5",
+      "source": "FOX 13 Seattle",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T03:45:28Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
     {
       "id": "gdelt-12617800c826",
       "title": "CIA assessment on Cuba drone capabilities challenges Trump justification for strikes : Reports",
@@ -363,6 +375,18 @@
       "coordinates": null
     },
     {
+      "id": "rss-53be623e73cf",
+      "title": "FL: CUBA AIRSPACE RULES DISRUPT HOLIDAY TRAVEL",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGZZbTRiNC1pUmxlZjBVZFBmY0dweGw3NHJLdzNMMlgwMWZJMm5UdVBsM1d5OWROT1BHbXl0dGRxVTg2TXA0cmFoWHNEOXZkcHBNY193MjdkSFEzUE0tSVF6aGF4NUQ5SG9kMHNqUzVtNFJoMjZxb0FXMnM4YlhBaEYtUGlRQ2dINXpLdXA5MjlJZ2c?oc=5",
+      "source": "Houston Style Magazine",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-30T07:38:54Z",
+      "language": "English",
+      "category": "airspace",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
       "id": "rss-a594d899b0b9",
       "title": "American Airlines Group (AAL) Faces Cuba Airspace Ban As Valuation Debate Intensifies",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWlF1QkpvZElZeFVUWjhyX0JrZEoxc0d0bkItVzg1cXBYR1U5emdaZEpiN0lER0JvNmxWbG1zZXlEZG90U2NESnlCUTZjejFGWjk5c0I4VU9jUDJDcEtDTVBueU1HUko5bnU4VzdNRy1lSXZabU5LT05ibmFQRkNYR0E4SW10ejB6eGFoVjVjTDFpZlVaX0xEZ2hYMUctVFJJSlQxdWFpYWVleWlJSmtWcXUwbjIxT3pYeUxvMkdPSjNhYl9nUzlPWFpaQkw1a2tjWjUtdFpIMHRKLUx5WUNnRdIB5gFBVV95cUxNWmdzczBnY011c0dpOUNhVkY5aHM1cWtXdExCSFYxcjRnYnB2eGJEc2pFc1dRQkVfV3JjbE5UREc0bV91cTNtUUF0dUtGSUxMbzJrazRmQUVOSjU2R0xlS3BQbjVoYXhCS2ZCbk9kVjVsbFRjRl9aM2lBTHB2OE1Qc3dOWFpjTnJmMDludUF3cVFKenBPRkhBZi1qUDZya0w2bFVuNlVTWm5hdmhjUHkyMjA2azFRdzlNMTNzNU1zU0hJZXN3YndpRDU0T0hHY01wNVlUZC1vMUZrZlgyWFExMUE0MzFrdw?oc=5",
@@ -405,18 +429,6 @@
       "source": "The Hans India",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-30T05:54:22Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-53be623e73cf",
-      "title": "FL: CUBA AIRSPACE RULES DISRUPT HOLIDAY TRAVEL",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSEV1a0JBVWtWaWJxaENvaTNONHFLRkdLa0U2TGVzOTY3SC10bEJFV21haGhwVDJsSVJTT24yYzU4dHJXMHV0MnNRZmIyT3RsWlctY0s4dnU5SjU0ZXJPcDFPblc3NDRlNFdqaUN2cnkzd2Eyei10a2oxWkxrYXRabktVazQ2UzhuYkpOT3hpYTZrMkhad3g1cDJZM254cnMyZ0dlenJkOXJLWlRWWXdJdVgtRGx3c3puZkMzT3NHRllsaWlsb2lkLVNHcW1rWU9Ubl92VA?oc=5",
-      "source": "Local 3 News",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T04:03:42Z",
       "language": "English",
       "category": "airspace",
       "location_name": null,
@@ -741,18 +753,6 @@
       "source": "HuffPost",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-29T15:23:57Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-fc5dbe202811",
-      "title": "Travel alert: Miami flights delayed, canceled as FAA extends Cuba airspace ban",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wX1I2cFpUWnJTQk16V3ZETExqZ2NQejlJRGxCTEJOcnBwQ2Y1QzM0R1pHVkplbkdxMUNIMEg5UXBPVzZGWGNPMTJ1akI3OWhZc1VQQWNJS0NXQnUxaDdSWkx5Uk5tZERKN0NWbV9jMTnSAXBBVV95cUxNeU5UM2tqeHZPSUc2M0NMWnBvVlVYLVRNX2gtNDRINV9GbENDYl8tQ0FYdGhsT3JLaWwyaXVXUnpfaURDUktEX09Hbzl5aHBzR3JTZi1MSnVZSU9yTUJoOG1EdERKSWdiY2hOQ1pKalVt?oc=5",
-      "source": "Miami Herald",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-29T15:18:00Z",
       "language": "English",
       "category": "airspace",
       "location_name": null,

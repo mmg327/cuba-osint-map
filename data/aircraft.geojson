@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-31T03:50:11Z",
+  "generated_utc": "2026-12-31T03:55:28Z",
   "source": "opendata.adsb.fi/api/v2/mil",
   "features": [
     {
@@ -13,20 +13,20 @@
         "aircraft_type": "K35R",
         "description": "BOEING KC-135R/T Stratotanker",
         "registration": "59-1515",
-        "altitude_ft": 1325,
-        "altitude_display": "1,325 ft",
-        "groundspeed_kt": 221.2,
-        "track": 299.2,
+        "altitude_ft": 1125,
+        "altitude_display": "1,125 ft",
+        "groundspeed_kt": 140.7,
+        "track": 39.2,
         "squawk": "3373",
         "category": "A5",
-        "timestamp_utc": "2026-12-31T03:50:11Z",
+        "timestamp_utc": "2026-12-31T03:55:28Z",
         "tracking_url": "https://globe.adsb.fi/?icao=ae07a9"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.56389,
-          27.60278
+          -82.58019,
+          27.78355
         ]
       }
     },
@@ -40,47 +40,20 @@
         "aircraft_type": "K35R",
         "description": "BOEING KC-135R/T Stratotanker",
         "registration": "59-1521",
-        "altitude_ft": 27025,
-        "altitude_display": "27,025 ft",
-        "groundspeed_kt": 446.0,
-        "track": 127.4,
+        "altitude_ft": 27000,
+        "altitude_display": "27,000 ft",
+        "groundspeed_kt": 436.0,
+        "track": 127.8,
         "squawk": "1405",
         "category": "",
-        "timestamp_utc": "2026-12-31T03:50:11Z",
+        "timestamp_utc": "2026-12-31T03:55:28Z",
         "tracking_url": "https://globe.adsb.fi/?icao=ae0598"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.76977,
-          27.29789
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "adsb-ae07bb",
-      "properties": {
-        "id": "adsb-ae07bb",
-        "hex": "ae07bb",
-        "callsign": "62-3561",
-        "aircraft_type": "K35R",
-        "description": "BOEING KC-135R/T Stratotanker",
-        "registration": "62-3561",
-        "altitude_ft": 29000,
-        "altitude_display": "29,000 ft",
-        "groundspeed_kt": 490.0,
-        "track": 110.9,
-        "squawk": "3756",
-        "category": "",
-        "timestamp_utc": "2026-12-31T03:50:11Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=ae07bb"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.1365,
-          26.70829
+          -79.22252,
+          26.92859
         ]
       }
     },
@@ -94,20 +67,47 @@
         "aircraft_type": "C172",
         "description": "CESSNA 172 Skyhawk",
         "registration": "N5916J",
-        "altitude_ft": 4300,
-        "altitude_display": "4,300 ft",
-        "groundspeed_kt": 109.3,
-        "track": 214.6,
+        "altitude_ft": 4275,
+        "altitude_display": "4,275 ft",
+        "groundspeed_kt": 108.5,
+        "track": 220.9,
         "squawk": "5530",
         "category": "A1",
-        "timestamp_utc": "2026-12-31T03:50:11Z",
+        "timestamp_utc": "2026-12-31T03:55:28Z",
         "tracking_url": "https://globe.adsb.fi/?icao=a7a451"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.94367,
-          31.12207
+          -86.05508,
+          31.00593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-ae574e",
+      "properties": {
+        "id": "adsb-ae574e",
+        "hex": "ae574e",
+        "callsign": "SHELL44",
+        "aircraft_type": "B762",
+        "description": "Boeing KC-46A Pegasus",
+        "registration": "19-46008",
+        "altitude_ft": 28000,
+        "altitude_display": "28,000 ft",
+        "groundspeed_kt": null,
+        "track": 0.0,
+        "squawk": "1505",
+        "category": "",
+        "timestamp_utc": "2026-12-31T03:55:28Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=ae574e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.83786,
+          26.30288
         ]
       }
     },
@@ -121,20 +121,20 @@
         "aircraft_type": "EC45",
         "description": "Airbus Helicopters UH-72A Lakota",
         "registration": "19-72436",
-        "altitude_ft": 2450,
-        "altitude_display": "2,450 ft",
-        "groundspeed_kt": 106.6,
-        "track": 60.8,
+        "altitude_ft": 875,
+        "altitude_display": "875 ft",
+        "groundspeed_kt": 83.7,
+        "track": 60.7,
         "squawk": "4576",
         "category": "A7",
-        "timestamp_utc": "2026-12-31T03:50:11Z",
+        "timestamp_utc": "2026-12-31T03:55:28Z",
         "tracking_url": "https://globe.adsb.fi/?icao=ae632b"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.89596,
-          31.18584
+          -85.7657,
+          31.2487
         ]
       }
     }
