@@ -1,7 +1,143 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-31T12:00:22Z",
+  "generated_utc": "2026-12-31T20:05:16Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-564a12e2f1c0",
+      "properties": {
+        "id": "rss-564a12e2f1c0",
+        "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T18:24:38Z",
+        "local_time_note": "Auto-ingested via The Guardian RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Guardian matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35999,
+          23.12054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-a34186dc1c4a",
+      "properties": {
+        "id": "rss-a34186dc1c4a",
+        "title": "Cuba deploys military vehicle in Havana after US strike",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T18:16:35Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.37744,
+          23.10181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-2c463b4e0762",
+      "properties": {
+        "id": "rss-2c463b4e0762",
+        "title": "American Airlines Resumes Cuba Airspace Flights as Carriers Pause Havana Routes",
+        "category": "airspace",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T15:51:44Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from cwibc.co.id matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "cwibc.co.id",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFRlFLUGdiNm83MkZjUnVvVTZhNE8zc2VZRmVDanp1WHNZZVRqQ1A2YlpvVTRxTTJBUUk1ZjVsRUNMSHE4V1E2bnZ6Z040czRuTUU3Mmp0Q3pMZHN2Y2JOQm5RbmNlbVpUZjhXc3hB?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35234,
+          23.12572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-1e49ed909550",
+      "properties": {
+        "id": "rss-1e49ed909550",
+        "title": "Cuba Severs Diplomatic Ties With US After F-35 Strike on Havana Shipyard; FAA Eases Airspace Ban - Avi-Go",
+        "category": "airspace",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T10:31:38Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Avi-Go matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Avi-Go",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Fal9jRlFNaXVWSllLcm9MMDJ0OEVWWFZLOGRheDAybWRQODZWVVNNXzd3ZHUwV3d4Vy1tYXdsejl3WUdoMzlYNjB1TjF3Y1lUSy1uTlVNdTduS3hKY0QzLVI5eml0SjIwTmFlRk5aVU8yQ3c?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.36679,
+          23.12305
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-6c52d310fa75",
@@ -33,6 +169,40 @@
         "coordinates": [
           -82.38225,
           23.11197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-e8046df1d569",
+      "properties": {
+        "id": "rss-e8046df1d569",
+        "title": "United States Bombs Havana Shipyard, Citing Alleged Cuban Drone And Missile Threat: 238 outlets compared",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T10:23:18Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from NewsCord matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "NewsCord",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV3cyRDJ4MEtZR1Q1bTRJLWpyTnNxSGFGc2plOTMxS0FWdVowT2xMZFl5QWZYaVVfNHRiQ3RQb3hLNFBPSFN4NTN5ME1IZ0gtOXZVM3JVamhJYXNINXBTa0lGQUoxVC1ZOG81NG5YWHdKWU9aaVdPRnZfbWl4OUdQMllWdnNsZE5meU1mMXBJVFI2WWx6ZnVEXzRZdnRIODByUWR3c0JGdlNxMkM3U0c5T05hamNYYkJueFBQYVJiZ0FfdUlHc2pFM2FOaUREd2h3Q1FyLUVn?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.36625,
+          23.13064
         ]
       }
     },
@@ -407,108 +577,6 @@
         "coordinates": [
           -82.35312,
           23.12506
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-5d5f21e3df4e",
-      "properties": {
-        "id": "rss-5d5f21e3df4e",
-        "title": "US Strikes Cuba: Trump: Military facility and naval shipyard destroyed in 'precision strike' on Havana",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-29T22:29:09Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Casablanca / Port of Havana",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from CGTN matched to Casablanca / Port of Havana. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "CGTN",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xU0pSVTNyLWVNRUVHUHVuQmNTdXdhWVNsNklSVmZrSGI5aEVYNDYzLW5XRW9kUWkyR1BKLXNncUxxbWdDdjhzeWk3aDFQckplQk1VdlFaTUEtVzMyUkktZXpHVGp2V2VkQU1qbkVLOHFhRzZUN3R3aw?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.35321,
-          23.1392
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-a60c5f37a81d",
-      "properties": {
-        "id": "rss-a60c5f37a81d",
-        "title": "US Strikes Cuba, Targeting Drone and Missile Program in Havana",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-29T18:50:34Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Media Line matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Media Line",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMHJhR09tTjFISEIyc2pfcFUtbGI5YlE4NnpRcUFNODZRWVNwNWlHSTRFM3RhUTlBUlIzZG9XdkZuOVEtVHFiMk5mazRuRTVLZVlMblYxd1dOZWM2Y01hOWZ1XzV2SGJSZERXeFFoY2J3N2Vpcjk3UVlqemI2MlVBbjI1Rm1xcU5id3h1U0hZTDZWYThXZGpYWVU0NHBEZw?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.38451,
-          23.1217
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-40cb7f540eee",
-      "properties": {
-        "id": "rss-40cb7f540eee",
-        "title": "Cuba severs diplomatic ties with US after strikes on Havana shipyard",
-        "category": "diplomatic",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-29T15:59:04Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Jerusalem Post matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Jerusalem Post",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDhHTjZwdF9RcU1WbjFETjFJd3hRTUNuVlFqaDJNNUxBbEpJN3pkSVZZdHZRRXBaV0dHaHM4elJYenltUFlIVGk4ZTNPVWFBUnk1SjFNckNDYkRSVHg4?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.35597,
-          23.11602
         ]
       }
     },
