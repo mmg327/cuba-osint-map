@@ -1,10 +1,67 @@
 {
-  "generated_utc": "2026-12-31T03:55:28Z",
+  "generated_utc": "2026-12-31T12:00:22Z",
   "count": 60,
   "items": [
     {
+      "id": "rss-6c52d310fa75",
+      "title": "Trump Orders Airstrikes on Havana Shipyard, Claiming Cuban Threat: 141 outlets compared",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0RRZlgwaFRnZUExay0ySjdWVlVSUHBGMXRhTVU5dmxURWp5ckRjNndMczJFZlk2MURlOF9za1paTFhLXzlhT2cwdkl3WVFnQTFHT2dSdDRZd183VS1sX2tsYXlrTEZ4N3NNeG9Hdkloc1N5ZXZaU0VQcHlrbWxyLVBGeUY0VXdkeUpSVkdWNzI5R2FWcUlMNlZqMzB6WDBWTGd3bVhkR0RTTG05UGd4YXdLMnlQQUtva1NYamFJdV84MWR6MTVid0lRQ0ZrSVlBLWJMYQ?oc=5",
+      "source": "NewsCord",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T10:24:46Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
+      "id": "rss-68045fa36afb",
+      "title": "Who can hold the US accountable for the Havana strike?",
+      "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2026-12-31T07:24:23Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
+      "id": "rss-e4122e72e7a7",
+      "title": "Cuba’s president vows defiance after US strike on Havana shipyard",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMWpYTlR4MWtydnQxTy1obk9yQTY2amtPOG5NbWpnaDhRM0pLazlxMWlOYTBLVHZ3dW5YdU9RWElERHV5bmEyTDEwQjMyMG1Ydm5LLXNzUV9iSXNwNGhSY0VpblFrRmpVQjJYc1lBc1dwUlM3RzFTdXhOVTFBc2xIM3g1Zy1FZ3BJc3JhZ3QzejZ3b2pO?oc=5",
+      "source": "Goa Chronicle",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T04:39:21Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
       "id": "rss-9840bbf5e2bf",
       "title": "Protest in Seattle against Cuba airstrike part of national movement",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOERwTXVzLUd2T1RUMUJsQTNWRHVia0QybHFrX09tMGlwckFyOTdBLXdISEVyU2ExTnl6QUc3WVczV3FiNXlCTjhJREF1ekhJSXB5OTQzZXRpRkFhVl9YRlFHa1ZZajRHMGFOcGJORzNFMzdndVhDUkd1S2VwR2JoNG5WRHNFWDRyNUVyUHdWY0Z5WmhPdjhxRlNnVdIBoAFBVV95cUxOSWZSZVpJckhMSWdXcGVUVXBfQ2FuTWs0YmR0M0RhdnEzbU1LVURGSURPMTNUV0lHRzJZa2R3V1dYS3FOdmUta1IwMGFxa2QyMVF2TU4zamJCcUxIS3FTcDdrMW0tdkUtOEg5WjE5T3pnZUt2ZUloa05zNHp6U1BrcHBtWDhsZTUxdFAxbFI0T2VqeUpVcUd3cEpPeEJ0RUU1?oc=5",
+      "source": "FOX 13 Seattle",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T03:45:28Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-913a00e68934",
+      "title": "Protest in Seattle against Cuba airstrike as part of national movement",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOERwTXVzLUd2T1RUMUJsQTNWRHVia0QybHFrX09tMGlwckFyOTdBLXdISEVyU2ExTnl6QUc3WVczV3FiNXlCTjhJREF1ekhJSXB5OTQzZXRpRkFhVl9YRlFHa1ZZajRHMGFOcGJORzNFMzdndVhDUkd1S2VwR2JoNG5WRHNFWDRyNUVyUHdWY0Z5WmhPdjhxRlNnVdIBoAFBVV95cUxOSWZSZVpJckhMSWdXcGVUVXBfQ2FuTWs0YmR0M0RhdnEzbU1LVURGSURPMTNUV0lHRzJZa2R3V1dYS3FOdmUta1IwMGFxa2QyMVF2TU4zamJCcUxIS3FTcDdrMW0tdkUtOEg5WjE5T3pnZUt2ZUloa05zNHp6U1BrcHBtWDhsZTUxdFAxbFI0T2VqeUpVcUd3cEpPeEJ0RUU1?oc=5",
       "source": "FOX 13 Seattle",
       "feed": "Google News RSS",
@@ -709,54 +766,6 @@
         -82.3666,
         23.1136
       ]
-    },
-    {
-      "id": "rss-2b4cc1aa105d",
-      "title": "Cuba airspace ban extended for airlines after military strikes",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUlhN1R2Q1FyOWYxZmd3N0hMYnUyOWxORW02WlJFTEN1c0FYQ3RVN1JnRy11amZyQ2FsWHRMU0tyaGpwRUV4TFprU21WSjlCRTktOEZYNUpCRmpnNHktTkNITkx1LXpwbmZDNm42REVRNmduTVFsak9xNE9IU1dJZWNaYVNnTG1xTHc4ZUduUjVTeHktUGc4UkFqbXdWcDV4VldrdDk0cWxyWmFMdXZxeA?oc=5",
-      "source": "Sowetan",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-29T15:42:40Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-22ae21461d35",
-      "title": "FAA extends Cuba airspace ban for US airlines after military strikes By Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc0JGRWYwaGdGc0h1YmhYVDZiQlpROE5Yc2lWVU4wNFZsem9jV2l3akNKaF9sbmp3OG9mUE5CMEZNMENRZm5jUnc1U1ByUzNzNzJoQ093a2RRbDVSWlRaWGEzYjM2OGtZa0FWZVdhSWZwdDJWOFBVaGl1eVM2T0VLVS1iM0JGc0xIaVkxbUZfcHA0ZHBxd1NTdm13VkJYOU1yd25wODBfM2Rfb2RpWlJSNFRzWUVXV2JOZDZLQnNTSW55Yk5kSEV5NjZ6c1NkZw?oc=5",
-      "source": "Investing.com",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-29T15:37:38Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-f786207e72d8",
-      "title": "Cuba airspace shutdown disrupts flights across South Florida. What travelers need to know",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTh3a2Y1blBrc2x0VnZJZXN4RDhxSS10RFBKa0thWkh6azdybFFoNjh0bUE1bjdWX2FPYXdDOV9LZXA5R1hCcXZuN2tlRXRQMy1xNXd0Z2h0Y0tFM0pnM1VYTFl2VndMVE1TX2l4a1M1bHFuZWJwak5wU082Q2N2d0FFOEZqY21iR3Fjd1M0dGZBcEs1b0hWNQ?oc=5",
-      "source": "Yahoo",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-29T15:35:42Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-50074c8e028d",
-      "title": "FAA Extends Cuba Airspace Ban For U.S. Airlines After Trump's Military Strikes",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaEVjaENLUjJPcmZnWHM0UmppY1V2bjhzQlJYUGpZcWpBSDlwTURkLXVfRUFjNkFJUVVoclkwSERuMUc3bHBic3NFUFY1TUVqV0Jsa2tTNGM4SmFmWUxURDdFTzRVNVBxSFl3eEUwNFoycWstcS0zNE5la2xJMUdmN0lfQnpGVGxKc0RKMTJyQlAwSlNQN0NNZXZxd29OMWJpQ0ZGRWM4OFctRjEwZGh5ek5EWVk3VzBHSnIwLXBSdktWNnJ2M2FwTU9CWlVod9IB0wFBVV95cUxNQ3Qya04xMW90SzgzaXl2cEphMndBNXVIQkNWLVN6VmxESGFlQVZBY0piR0ppZTdHaGRvT1d5UWVUa09ZcmEyeEVpUjdfcE9USHg5SGVfYmFZNktLbVphb3FGOG5TU2FRRm1HSUNlVjJyX3FRRUFCY3draFh6UzctcmF2Ujh0X2JLaUdrUE02ZXdwZnJ5OFlSSFc2TmxYdU5NVmw4YUl5SzBIeEVVNkV2OFVncGZzUWtWSW9WTVE1YzJJZDhtSU9Ba0QxbFlyWlZ4R1Rr?oc=5",
-      "source": "HuffPost",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-29T15:23:57Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
     }
   ]
 }

@@ -1,7 +1,109 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-31T03:55:28Z",
+  "generated_utc": "2026-12-31T12:00:22Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-6c52d310fa75",
+      "properties": {
+        "id": "rss-6c52d310fa75",
+        "title": "Trump Orders Airstrikes on Havana Shipyard, Claiming Cuban Threat: 141 outlets compared",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T10:24:46Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from NewsCord matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "NewsCord",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0RRZlgwaFRnZUExay0ySjdWVlVSUHBGMXRhTVU5dmxURWp5ckRjNndMczJFZlk2MURlOF9za1paTFhLXzlhT2cwdkl3WVFnQTFHT2dSdDRZd183VS1sX2tsYXlrTEZ4N3NNeG9Hdkloc1N5ZXZaU0VQcHlrbWxyLVBGeUY0VXdkeUpSVkdWNzI5R2FWcUlMNlZqMzB6WDBWTGd3bVhkR0RTTG05UGd4YXdLMnlQQUtva1NYamFJdV84MWR6MTVid0lRQ0ZrSVlBLWJMYQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.38225,
+          23.11197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-68045fa36afb",
+      "properties": {
+        "id": "rss-68045fa36afb",
+        "title": "Who can hold the US accountable for the Havana strike?",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T07:24:23Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.38046,
+          23.11698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-e4122e72e7a7",
+      "properties": {
+        "id": "rss-e4122e72e7a7",
+        "title": "Cuba’s president vows defiance after US strike on Havana shipyard",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T04:39:21Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Goa Chronicle matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Goa Chronicle",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMWpYTlR4MWtydnQxTy1obk9yQTY2amtPOG5NbWpnaDhRM0pLazlxMWlOYTBLVHZ3dW5YdU9RWElERHV5bmEyTDEwQjMyMG1Ydm5LLXNzUV9iSXNwNGhSY0VpblFrRmpVQjJYc1lBc1dwUlM3RzFTdXhOVTFBc2xIM3g1Zy1FZ3BJc3JhZ3QzejZ3b2pO?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.36467,
+          23.12396
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-172a076f3b0d",

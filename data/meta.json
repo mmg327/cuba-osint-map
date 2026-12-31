@@ -1,27 +1,27 @@
 {
   "project": "Cuba OSINT Situation Map",
-  "last_refresh_utc": "2026-12-31T03:55:28Z",
+  "last_refresh_utc": "2026-12-31T12:00:22Z",
   "curated_updated_utc": "2026-12-28T15:55:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
-    "total_map_features": 21,
+    "total_map_features": 24,
     "curated_features": 9,
-    "automated_features": 12,
+    "automated_features": 15,
     "live_wire_items": 60,
-    "military_aircraft": 5,
-    "faa_tfrs": 9,
+    "military_aircraft": 1,
+    "faa_tfrs": 5,
     "gpsjam_hexes": 30,
     "seismic_events": 1,
     "ioda_status": "nominal",
     "by_category": {
+      "strike": 12,
       "diplomatic": 5,
-      "strike": 9,
       "airspace": 2,
       "posture": 3,
       "naval": 2
     },
     "by_verification": {
-      "automated_osint": 12,
+      "automated_osint": 15,
       "advisory": 2,
       "osint_tracked": 4,
       "geolocated": 2,
@@ -30,23 +30,23 @@
   },
   "sources": {
     "gdelt_doc": {
-      "status": "ok",
-      "count": 6,
-      "error": null
+      "status": "error",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "google_news_rss": {
       "status": "ok",
-      "count": 41,
-      "error": null
+      "count": 14,
+      "error": "Google News RSS: HTTP Error 429: Too Many Requests"
     },
     "adsb_mil": {
       "status": "ok",
-      "count": 5,
+      "count": 1,
       "error": null
     },
     "faa_tfr": {
       "status": "ok",
-      "count": 9,
+      "count": 5,
       "error": null
     },
     "ioda_cuba": {
