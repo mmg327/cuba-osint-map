@@ -1,7 +1,41 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-30T23:28:21Z",
+  "generated_utc": "2026-12-31T03:50:11Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-172a076f3b0d",
+      "properties": {
+        "id": "rss-172a076f3b0d",
+        "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+        "category": "diplomatic",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T01:26:12Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Fox News matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Fox News",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOWJkaGxYRllEejd5dnhveUJxQUJjbFRGZ2hjODNHa3d5M29vMHlIVndpSVh3anUtQUN2ZEg2MVZ0QVlsWG52VmpHSFBrWlUzT1FIS09xSFN1RkxEd0twT2x4RUxOcngwOXhvQ2xIVmNtV3FpNHBFOEduT0o0MTRuQUlUUUZVNFFRQk04NDNMczVhZUFYTkl0a1FScThBTjl6Q05XQWs3aDJzb19yNmFKRdIBtgFBVV95cUxNODZ6eWJoX0xQUTRnTGxXRzJrbUwyUTMyT0FDSlRPNDAwbVZMaWxKTktBOTB1RnpvRW9TUU5sMU5nVUdRaUZKeTIyZU9JalZqbnhZeFJNSTlVdGZwVFJUVGRJWjN1elo4T1p1aW5YMmNoMmwyVmNiUzltc3pxdEZvemZNaGpEb2FrdFUzeXBiLVYzM1hTTW5fcGtWUWVkaUlkc3NxWXA1bzFxbEU4QVNOTE45aUNuUQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3636,
+          23.12463
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-0e88abd21295",
