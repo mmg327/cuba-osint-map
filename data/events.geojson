@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-31T20:05:16Z",
+  "generated_utc": "2027-01-01T01:32:07Z",
   "features": [
     {
       "type": "Feature",
@@ -67,6 +67,74 @@
         "coordinates": [
           -82.37744,
           23.10181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-0840315de1d0",
+      "properties": {
+        "id": "rss-0840315de1d0",
+        "title": "American Airlines Reopens Cuba Airspace Routes While Havana Flights Stay Suspended",
+        "category": "airspace",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T16:03:38Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from gadget.qoo10.co.id matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "gadget.qoo10.co.id",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVhCRnk4enpGcy05aTU4VXlzVEp2WmQ5RjBsX3ZzWnloTUVsdGMyWTNKa29uSmU0OFNjbHJvczV1djV2TXIzTGRhVF9KeWp3XzZqcDlUaWl6SUJpV1ZObG9tdzVJeFNNNGdKWTJ2TjVwQktweDhUS09rZkZOa2Z1cWRKdXY2QWE2RHg4?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35905,
+          23.09849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-4f426fc4396a",
+      "properties": {
+        "id": "rss-4f426fc4396a",
+        "title": "American Airlines Resumes Cuba Airspace Flights as Havana Service Pauses",
+        "category": "airspace",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T15:53:38Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from gadget.qoo10.co.id matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "gadget.qoo10.co.id",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2M3MjJZTTRNUlJ4ZjRaSXkyRTUtM1hzM3VLQVhKdjRRWEFjUi1mN0pHdzhseElFamFDc1hpWXhmOGZrX2F2d3hOczQ3RWNZT29jSGhDaTNxSVU0SnpUNm5UUjJaUFF3X3U5aG5FaFkzVkhjOTZXXzRjQlctWktpQ01UNGFMc0hHY2FwbzBWZU0zSnJOYnlDcC1aOXkxQQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.36995,
+          23.10296
         ]
       }
     },
@@ -310,6 +378,40 @@
     },
     {
       "type": "Feature",
+      "id": "rss-a5be38ebbb41",
+      "properties": {
+        "id": "rss-a5be38ebbb41",
+        "title": "Havana Flights Begin Returning After US Strikes Disrupt Cuba Airspace",
+        "category": "airspace",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T00:05:47Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from gadget.qoo10.co.id matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "gadget.qoo10.co.id",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnZyOG0wRjd0UWZmRkY2QzZKNDhwcmlIWXVXRzJiZ0NBT2gtSkxTTk5JMk0tSDNRdTIyemFlTzY0MEN0aVd3N3A4ei1haWktejZtNlJWSWk5b0JQQjQ5cFVvM05UbTdBNmtOMGNwNm9vUHhRQm5uTTZfTW1HWENvQnlNYzU3Y0Y5RnFzZTdRR1llSnQzZjk0QTkyVQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35417,
+          23.12814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "rss-0e88abd21295",
       "properties": {
         "id": "rss-0e88abd21295",
@@ -543,40 +645,6 @@
         "coordinates": [
           -82.35017,
           23.10767
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-05ea5822f47e",
-      "properties": {
-        "id": "rss-05ea5822f47e",
-        "title": "UN Members Condemn US Attack on Havana Shipyard: how 136 outlets framed it",
-        "category": "diplomatic",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-30T03:37:30Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from NewsCord matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "NewsCord",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2VYVDNRS3E5X2V4ZmFsWUdPV2VJUHdQREsxRmtadGdyTkZlM2JFRmxZeXpCV0lKSG82cmdORU5ZMmhWazBfamVfUmhLRHJ3dXNsQTdNSlhLZHN3V3VteE5UamVpT1FKTkRwNV9Ba1pvcUhuZnFhc0wzMVUxTmVWa1VPdHBBN3FqTEpnYzM5NlJvSXVQLXVWZzVZM0ZFa1h4cVU1TlBkYldEVDk3bHVwaXFaRzRyX1piY2FlQTdR?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.35312,
-          23.12506
         ]
       }
     },
