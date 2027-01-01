@@ -1,6 +1,34 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2027-01-01T01:32:07Z",
+  "generated_utc": "2027-01-01T09:29:25Z",
   "source": "opendata.adsb.fi/api/v2/mil",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "adsb-ae0272",
+      "properties": {
+        "id": "adsb-ae0272",
+        "hex": "ae0272",
+        "callsign": "64-14840",
+        "aircraft_type": "K35R",
+        "description": "BOEING KC-135R/T Stratotanker",
+        "registration": "64-14840",
+        "altitude_ft": 10800,
+        "altitude_display": "10,800 ft",
+        "groundspeed_kt": 333.0,
+        "track": 176.0,
+        "squawk": "1453",
+        "category": "",
+        "timestamp_utc": "2027-01-01T09:29:25Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=ae0272"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.36172,
+          27.58047
+        ]
+      }
+    }
+  ]
 }

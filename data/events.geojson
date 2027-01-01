@@ -1,7 +1,75 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2027-01-01T01:32:07Z",
+  "generated_utc": "2027-01-01T09:29:25Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-bb5195a10d62",
+      "properties": {
+        "id": "rss-bb5195a10d62",
+        "title": "From Havana: Cuba on edge amid fears of another US attack",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T08:12:45Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.36116,
+          23.13086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-954b8dd383ec",
+      "properties": {
+        "id": "rss-954b8dd383ec",
+        "title": "U.S. launches predawn airstrikes on Havana shipyard",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T00:18:56Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from FOX 35 Orlando matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "FOX 35 Orlando",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FLS11bXNsbTZUTTdLS0ppSU81a1U3RS13ckxoSkhSV245OG8xZ0JBa2pPRWwyZmZsV0FQamc4ZHhNZFBDM1ZoVzd1WWtYTm9jX1cxdGVyWW84X1NSeWM5QVVZTnp4UdIBa0FVX3lxTE01MEt2WEdEN3FvaDhDSWpDYWI1a3p2dU02UEtVa3RqODNremZUcDczLVBUOHB6VFlyeVBqcW5IdENBZ2FIdlhNbmwtY01YNm0zR3ppN1o1MTRCMmpRbTA5YmIwc1c2bU43Umg0?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.37955,
+          23.1216
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-564a12e2f1c0",

@@ -1,7 +1,34 @@
 {
-  "generated_utc": "2027-01-01T01:32:07Z",
+  "generated_utc": "2027-01-01T09:29:25Z",
   "count": 60,
   "items": [
+    {
+      "id": "rss-bb5195a10d62",
+      "title": "From Havana: Cuba on edge amid fears of another US attack",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2027-01-01T08:12:45Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
+      "id": "rss-670459ca15c6",
+      "title": "Before the US strike, Cuba’s tourism industry was already in free fall",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMEFkRXotUEZTR0s5SjgyeWpDbHRKNlZKSDNhTkk5a25JaW56MmUtLWhtd25ob2dnUV9ZUFh1QkJycEpLaGxhS3VIYWRVT3ByX2hzckdPV3hMLXJDbWtfTW02Vmd5WEhHRms1U2o1eEdsajdjX0pqNkhBSXdsRDZWWDhUNERJblBBRm82Z0JwQXYtZmswYjkxZkdrQ3VRODZ4ajFvcS1ySWhxTUh5NmNLdmc0M3dTU21MSkFrTXJYY2NJeVNDLXF4c2dTQUNVOWxMQ3JsRnZEZHVleEo5UmZrbU5MSlI0Zw?oc=5",
+      "source": "The Australian",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T03:27:32Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
     {
       "id": "rss-56bb9b0e18e1",
       "title": "Betting on the Cuba strike: What we know",
@@ -13,6 +40,21 @@
       "category": "strike",
       "location_name": null,
       "coordinates": null
+    },
+    {
+      "id": "rss-954b8dd383ec",
+      "title": "U.S. launches predawn airstrikes on Havana shipyard",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FLS11bXNsbTZUTTdLS0ppSU81a1U3RS13ckxoSkhSV245OG8xZ0JBa2pPRWwyZmZsV0FQamc4ZHhNZFBDM1ZoVzd1WWtYTm9jX1cxdGVyWW84X1NSeWM5QVVZTnp4UdIBa0FVX3lxTE01MEt2WEdEN3FvaDhDSWpDYWI1a3p2dU02UEtVa3RqODNremZUcDczLVBUOHB6VFlyeVBqcW5IdENBZ2FIdlhNbmwtY01YNm0zR3ppN1o1MTRCMmpRbTA5YmIwc1c2bU43Umg0?oc=5",
+      "source": "FOX 35 Orlando",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T00:18:56Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
     },
     {
       "id": "rss-a1dc06181b17",
@@ -162,6 +204,18 @@
       "coordinates": null
     },
     {
+      "id": "rss-df8496f2aa59",
+      "title": "American Airlines resumes flights over most of Cuban airspace, but other carriers remain on hold",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSVgxQzh4NHEtMUZva0VLLWdtQzRYd0J3c0o4QWZsdGhYd0gtYjFmMDZ2dTJqR3dza3pRWlpsNENwLW93Qkh6d0EybUVjc0lpb1hqOFlaT0FHSnNjUm1MeFR5Wm4zclRlQkJNWDNMdHF3Z04tNGZZRDZoRVR2N2owUnJOYXVvYy16RGJj?oc=5",
+      "source": "CBS News",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T15:30:00Z",
+      "language": "English",
+      "category": "airspace",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
       "id": "rss-1b7aa96771ae",
       "title": "US strikes Cuba: Reactions divided in Wisconsin over military action",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRlo2U19RSUpka2k4VXpDNTByV05yMXRmUHVBbzc2RWJZQW5iblVLeFN6Z0ZhT0huUHNSTFJZQXVPb3ZuckI2V0xZckhmRVE0V2J4Nmw1djFxN19tTmFjQ1piai1fNVUyU21mYU5NTVR6SWE1TTk5cEJLYUNHNGU2SmJFeEdpcmREVU1jZzBZMlNzTmNENjNFMg?oc=5",
@@ -275,10 +329,10 @@
     {
       "id": "rss-baab7e0a14de",
       "title": "Cuba airstrike sparks push for regime change after U.S. target",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FVzhoUGgwNXlETDhBS1J2OFJUbGFyRTlvNTVfby1UVmM0aWZ1ZUdOdV9LVHFMYXN5MEJkVlBYUUlVT1poM05UQncxNFdSYklaMi1RZUVXN3lyZldBdzg5S3BSblBBZ9IBa0FVX3lxTE1paWFwcEtsWUtzVV8zXzRiUTRtN2VwUlVoS0RtQ3poMEU3SXNjNDAtZVhsYjZZUFVweXpjdGZ1NWllLW5STk02TU9vTi1QQ1AyWUdVSTc2WUFQTmpsNXhJNVExNDU1bTF3SEZB?oc=5",
-      "source": "FOX 10 Phoenix",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSEZBZDBGc0FXSl9XWkFySEJ6eTlWQTU0OVJkY3RfbnlGbnViUTFWRDF3RWtCRFRjR2xZSVExNUFqaXBTYUYteVpYcnZfSWp6Wk1GZy1IY1ZJZ0liQ1ZJZGhibVItbS1INl82MlVFd2IzVl8tUkZyYV9UQUNDa2FYRzhwdWMxV0k0SXc?oc=5",
+      "source": "Yahoo",
       "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-31T04:24:02Z",
+      "timestamp_utc": "2026-12-31T04:24:00Z",
       "language": "English",
       "category": "strike",
       "location_name": null,
@@ -381,14 +435,14 @@
       "coordinates": null
     },
     {
-      "id": "rss-3b061cc11d7c",
-      "title": "Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRWdBd2hJYXV2NGYzQVY1d1VjblFCUm02aEszOWhYekVvdXpTUHVTUmJRbFFHYzlFc2pKMl9WMW5LV2pmVzM5T0lFYzJ1aEpoTDdRc0pEOVpTU0FxNFF1UnJpb0lYSDNMZ2p5NUFlS3dPUTI3SkNFWFpWRU1uUFhma0duWjFYaVVfUVhhTXlpUC14NUdtWWdMRHNvWEFHNTZSWlFtazY1UWdYLVlzT1VEaUFXWQ?oc=5",
-      "source": "WSJ",
+      "id": "rss-6904e76b4214",
+      "title": "FAA Extends Eastern Cuba Airspace Restrictions Until Friday",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00OGdLai1USzJiM2U4RVBIVWhWY1gxS3ZqdEsyOWs2S0R0SEt1ejFVV2VZc3dzVTVsVy1XVmNNaVhEb0JQRGtuYllJb215dzM0X3Nuck1RMFFNaFlMSnBUNWVuTjNwQi04ZjVJQVVPSjFOb2RQNVBkOXhn?oc=5",
+      "source": "Urban Acres",
       "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-31T02:31:19Z",
+      "timestamp_utc": "2026-12-31T02:53:43Z",
       "language": "English",
-      "category": "strike",
+      "category": "airspace",
       "location_name": null,
       "coordinates": null
     },
@@ -730,54 +784,6 @@
         -82.3666,
         23.1136
       ]
-    },
-    {
-      "id": "rss-f6510a96d2bf",
-      "title": "US Strikes Cuba: Protesters rally outside US embassy in Mexico City in support of Cuba",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HczFUenZBNGtWZHBBMzVYNUNyUkMwaUhPNER5NUxQMDlFYWxnOVcxSXpOX0d3U3lHcWhGeVhMRXg3YUo2U08wckdjSzdUSFp3WTJXR2stZ0tYcktNTmZ5X1pRbTBDWTY5YWY0cVBhSWhJenFtcFFQYw?oc=5",
-      "source": "CGTN",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T13:01:03Z",
-      "language": "English",
-      "category": "diplomatic",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-b6eba275b2d7",
-      "title": "Russia-US flights and Cuba airspace restrictions update",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdmM3amZLUEJzMEFQVy1QbGtwWEFYZGp2d2lVcDN3LVdsYXo5OEdGUXh3TW9qdFktdlNZcm5XT09MajF1eXhCYWFDQkJQUkxxcXNmX3o4VFZuSG5GMXV3WWJDT3RBbnhZQ0lPZGVLY0drSnk0aU9WMllqaTRoWjhJTTFSOHNVaUY2T1BMTWxueWFjSXhiektGVndzSngwVEJ2TndpS2VyRUU0Yy04eFFONDVLZ3JLVGw4?oc=5",
-      "source": "KarloBag.eu",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T12:34:56Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-d3f1698354b4",
-      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes By Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc0JGRWYwaGdGc0h1YmhYVDZiQlpROE5Yc2lWVU4wNFZsem9jV2l3akNKaF9sbmp3OG9mUE5CMEZNMENRZm5jUnc1U1ByUzNzNzJoQ093a2RRbDVSWlRaWGEzYjM2OGtZa0FWZVdhSWZwdDJWOFBVaGl1eVM2T0VLVS1iM0JGc0xIaVkxbUZfcHA0ZHBxd1NTdm13VkJYOU1yd25wODBfM2Rfb2RpWlJSNFRzWUVXV2JOZDZLQnNTSW55Yk5kSEV5NjZ6c1NkZw?oc=5",
-      "source": "Investing.com",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T10:41:05Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-80b5353959ff",
-      "title": "Amsterdam protesters condemn US military strikes on Cuba",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-30T10:15:46Z",
-      "language": "English",
-      "category": "diplomatic",
-      "location_name": null,
-      "coordinates": null
     }
   ]
 }
