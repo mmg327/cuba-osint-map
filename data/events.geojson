@@ -1,7 +1,75 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2027-01-01T17:40:41Z",
+  "generated_utc": "2027-01-01T23:24:37Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-e9a494d3cf7e",
+      "properties": {
+        "id": "rss-e9a494d3cf7e",
+        "title": "US Strike Devastates Havana Shipyard as Cubans Demand Change",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T22:21:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from cwibc.co.id matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "cwibc.co.id",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TTzdSclVCd3N3ZzdDRWpBUGc0Um5zazAzYTBCMTlpSlFrVUEwZzA4M3pLN2RKUnhoalpuT18xYi1tUFc5VExVX3k5ZjJabWs1QVctXzdBU3cwbVNranNlaUY3Zw?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35973,
+          23.12414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-61f000202dd2",
+      "properties": {
+        "id": "rss-61f000202dd2",
+        "title": "United States Bombs Havana Shipyard, Destroying Drone Facility: 73 outlets compared",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T20:25:11Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from NewsCord matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "NewsCord",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWkJxYUxmTGVGTVJrdDAxM0x4UXVpa1pJNFRERUZkR0ZRaEk1WkFvY0Y5TU1wUjM2eHU5RTlhUzRqUVNQbTRTV2VMSXZrNkEwem1WY1BZalFYUENiUGlrZ3k4ZUcxcUFQTjdxakhkWHZNQ0NqOFl5OERjSXN3bkZWaWRlamtNQXgwN0liSGExenB0TWhWOWNxV1hlX3JIdk5hUVVPYWFqQmdkTnZlSTFsYklLMllRZkZMaTJyVXBTQjN3MENlR1B4V0JJWG9XdGdh?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.34757,
+          23.11824
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-184635e3eddb",
@@ -67,6 +135,40 @@
         "coordinates": [
           -82.35977,
           23.09992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-9faa100a5f3a",
+      "properties": {
+        "id": "rss-9faa100a5f3a",
+        "title": "Trump Orders US Airstrikes on Cuban Military Facilities and Havana Shipyard: 106 outlets compared",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T16:36:34Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from NewsCord matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "NewsCord",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOHFtSzE5RmhsSUl4emxDaXFlc3VmNkZOVkZ4aEZXc05nRm1QOHR1U0hFVnNscGVfZWY5VmppSERSMmpGaXQ1TVlBeFUyRDZzaGp6OUNKa3VnSk5TVGszY1hsc1VPek8wSC1DWEt5ZmljMmhWcjB1a2tCd3ZHU3E2ejltQ0FJM0JKZ0ltMmJFc2s4UUZ4SVk0RXNZa29NUnFIMjBOdW1URnlZdU9DNWNEbHdKaTYtU1k0TFp3ZVFRQUl2OHE5ZVBqb21hOGdYMHI3UkUzNmdUU1EyZ3ItajZhNmg1RQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.37103,
+          23.09955
         ]
       }
     },

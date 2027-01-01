@@ -1,7 +1,61 @@
 {
-  "generated_utc": "2027-01-01T17:40:41Z",
+  "generated_utc": "2027-01-01T23:24:37Z",
   "count": 60,
   "items": [
+    {
+      "id": "rss-e9a494d3cf7e",
+      "title": "US Strike Devastates Havana Shipyard as Cubans Demand Change",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TTzdSclVCd3N3ZzdDRWpBUGc0Um5zazAzYTBCMTlpSlFrVUEwZzA4M3pLN2RKUnhoalpuT18xYi1tUFc5VExVX3k5ZjJabWs1QVctXzdBU3cwbVNranNlaUY3Zw?oc=5",
+      "source": "cwibc.co.id",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T22:21:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
+      "id": "rss-61f000202dd2",
+      "title": "United States Bombs Havana Shipyard, Destroying Drone Facility: 73 outlets compared",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWkJxYUxmTGVGTVJrdDAxM0x4UXVpa1pJNFRERUZkR0ZRaEk1WkFvY0Y5TU1wUjM2eHU5RTlhUzRqUVNQbTRTV2VMSXZrNkEwem1WY1BZalFYUENiUGlrZ3k4ZUcxcUFQTjdxakhkWHZNQ0NqOFl5OERjSXN3bkZWaWRlamtNQXgwN0liSGExenB0TWhWOWNxV1hlX3JIdk5hUVVPYWFqQmdkTnZlSTFsYklLMllRZkZMaTJyVXBTQjN3MENlR1B4V0JJWG9XdGdh?oc=5",
+      "source": "NewsCord",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T20:25:11Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
+      "id": "rss-f4d215f77a98",
+      "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
+      "url": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
+      "source": "The Guardian",
+      "feed": "The Guardian RSS",
+      "timestamp_utc": "2027-01-01T19:55:31Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-644d675d81e3",
+      "title": "Cuba Says Drones Built At US-Bombed Military Site Were For Defence, Not Attack",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcFB0bnY3M3JKOVJMYnVpWHlEdXZRWDJwNGJHYW9LbnJidXdQV0Z6WWVJekhKdlViMWZJS1E1WnFrYzVIUTdGSzVCSlJNd3FCTjdDb1lPdlI1RVNRWUhBOXNBNUp3ZXVMcC04dm5ZbWJ1ckNvSHFtMmltTDVBTEliY3BJRDNoM19fa2ctRHJSZ3U2R1M1cGVqY0x3Uml4UnJrSmI1U0E2RFJLNFZiakZtZE1QbWFEOHdRX1VhWNIBygFBVV95cUxOY29rdWR1V21VVlBFZXpVVjBpeUlXcGpMd2NNR29JQ2VLaE9rM3JoakVoVlBxU1NNUmNlNkF4Qk91Rzh1UGppd1NZRUtscWNxcWVpZU9wVDZSazFua2prZnFJUEVNdDBJV0swQlA0bWVYWGlyZnhYcGtidC1yMkRqQ252aUNiZXdNN29zMk51RzVJREFTMU8tRDZoOTVqWVBGM1RCUkJXZlROTE9XclFJdVlsTmlVak9oZ0VBazFuOTV1M1FaWi1rWWZ3?oc=5",
+      "source": "Outlook India",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T17:29:16Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
     {
       "id": "rss-184635e3eddb",
       "title": "Inside the Havana shipyard targeted by US strikes",
@@ -24,6 +78,21 @@
       "source": "Cubanos por el Mundo",
       "feed": "Google News RSS",
       "timestamp_utc": "2027-01-01T16:50:48Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
+      "id": "rss-9faa100a5f3a",
+      "title": "Trump Orders US Airstrikes on Cuban Military Facilities and Havana Shipyard: 106 outlets compared",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOHFtSzE5RmhsSUl4emxDaXFlc3VmNkZOVkZ4aEZXc05nRm1QOHR1U0hFVnNscGVfZWY5VmppSERSMmpGaXQ1TVlBeFUyRDZzaGp6OUNKa3VnSk5TVGszY1hsc1VPek8wSC1DWEt5ZmljMmhWcjB1a2tCd3ZHU3E2ejltQ0FJM0JKZ0ltMmJFc2s4UUZ4SVk0RXNZa29NUnFIMjBOdW1URnlZdU9DNWNEbHdKaTYtU1k0TFp3ZVFRQUl2OHE5ZVBqb21hOGdYMHI3UkUzNmdUU1EyZ3ItajZhNmg1RQ?oc=5",
+      "source": "NewsCord",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T16:36:34Z",
       "language": "English",
       "category": "strike",
       "location_name": "Havana (Citywide / Unspecified)",
@@ -721,66 +790,6 @@
         -75.097,
         19.9065
       ]
-    },
-    {
-      "id": "rss-462ada52e841",
-      "title": "Cuba Airspace Disruptions, Winter Capacity: Week in Aerospace",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcE5mY1FwbTJya3ZSUTd4TGhvWFJJNVBoMzZTTWNnWWI3aEhpbllmbmQtb3Y1NDRYLXpjSmdxWlJna3MtN1FpRnAxZ3pUTmMwT2ZXZUVla25DTjdfWWNZWndiWjd6LVZsTjZWYTEtMGJJUWJpbkpFdDdkRWNwVFlUWkNHWWJnYWZvZHFERWpvSnlwYUp1U2tqWUczVWdLMlFF?oc=5",
-      "source": "Mexico Business News",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T16:14:35Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-a54966d8f0b1",
-      "title": "Nicola Jennings on Donald Trump and the attack on Cuba – cartoon",
-      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/30/nicola-jennings-donald-trump-attack-cuba-cartoon",
-      "source": "The Guardian",
-      "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-30T15:56:06Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-c94c2bdf6d9c",
-      "title": "China and Russia Accuse U.S. of Violating International Law Over Cuba Airstrike",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTTdxTUJzdld3Snctb0d1RExiMGJGeUI1VHpYSktfWFZGa1JFYWI1MEVEakFIVG93Tkl1enk0WFJuelQ5bEZOcWNKM2MybHJRdXg5bTNpdU5EcklQU3ZmeEt1a3lOaENVMWxSdXZiMWM2UWwwUllkbkdET0R6RE9sc3lXaW4?oc=5",
-      "source": "조선일보",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T15:53:03Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-6a9350176c7b",
-      "title": "United Airlines (NASDAQ:UAL) Stock Rises Today as Oil Prices Slip and Cuba Airspace Curbs Ease",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMVV0NWo5N2ktU0dTR0J2WGtjalFWOFZhMGpqQzJIZmU3MnE3MXdXcWRIcEM4Vm1BZGxadWdhYXk1NnljR3lVOFFDRlQ2U0hxSC05ZEpHN0ZSMUhVaUJiT01BTkJfS1N3X05BbV9FYmYtT1dUTHdLSWJHc2xncWVBQjdZMk52ZXJDa0tyTm04SFN5cG9sa1RkYWZlZXQxN3JsajhyTXJMRDZfTnBmZy04ajJWRWc2VXZZbXA5dkhtcmc?oc=5",
-      "source": "kalkine.com",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T15:16:00Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-81746c882eb0",
-      "title": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy",
-      "source": "The Guardian",
-      "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-30T15:13:56Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
     }
   ]
 }
