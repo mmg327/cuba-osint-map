@@ -1,32 +1,59 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2027-01-01T09:29:25Z",
+  "generated_utc": "2027-01-01T17:40:41Z",
   "source": "opendata.adsb.fi/api/v2/mil",
   "features": [
     {
       "type": "Feature",
-      "id": "adsb-ae0272",
+      "id": "adsb-ae07a9",
       "properties": {
-        "id": "adsb-ae0272",
-        "hex": "ae0272",
-        "callsign": "64-14840",
+        "id": "adsb-ae07a9",
+        "hex": "ae07a9",
+        "callsign": "59-1515",
         "aircraft_type": "K35R",
         "description": "BOEING KC-135R/T Stratotanker",
-        "registration": "64-14840",
-        "altitude_ft": 10800,
-        "altitude_display": "10,800 ft",
-        "groundspeed_kt": 333.0,
-        "track": 176.0,
-        "squawk": "1453",
-        "category": "",
-        "timestamp_utc": "2027-01-01T09:29:25Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=ae0272"
+        "registration": "59-1515",
+        "altitude_ft": 0,
+        "altitude_display": "Ground",
+        "groundspeed_kt": 0.0,
+        "track": 0.0,
+        "squawk": "",
+        "category": "A5",
+        "timestamp_utc": "2027-01-01T17:40:41Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=ae07a9"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.36172,
-          27.58047
+          -82.49517,
+          27.85474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-ae2237",
+      "properties": {
+        "id": "adsb-ae2237",
+        "hex": "ae2237",
+        "callsign": "C2301",
+        "aircraft_type": "CN35",
+        "description": "CASA HC-144A Ocean Sentry",
+        "registration": "2301",
+        "altitude_ft": 1250,
+        "altitude_display": "1,250 ft",
+        "groundspeed_kt": 178.9,
+        "track": 225.7,
+        "squawk": "",
+        "category": "A2",
+        "timestamp_utc": "2027-01-01T17:40:41Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=ae2237"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.34109,
+          24.55728
         ]
       }
     }

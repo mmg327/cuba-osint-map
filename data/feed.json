@@ -1,7 +1,49 @@
 {
-  "generated_utc": "2027-01-01T09:29:25Z",
+  "generated_utc": "2027-01-01T17:40:41Z",
   "count": 60,
   "items": [
+    {
+      "id": "rss-184635e3eddb",
+      "title": "Inside the Havana shipyard targeted by US strikes",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaS3Z6N29FS2VoNFlVcXkwV1RuTThCZGE5QU41T2xKYnJFOXNrUGRBandBSGM0Yl9Qc2l4VkZPQ3VjenZFS2JTNDNhbXk5dlNJbTgxVlk2SlNvc3M?oc=5",
+      "source": "BBC",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T17:13:48Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
+      "id": "rss-11f1c4b65cd9",
+      "title": "Castro regime admits it was making drones at the bombed Havana shipyard and shows them to the press",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QblBjQkxMcjdMU3haRm5EdDZXMTdnRENGYkNuMW9tRUFTUW0ybGF5UVREdU80TnNlTmpCZk9LcTRsR25HZS1ldjdadmN0SEtoR0kzWEdlUkNVUTh2TmlKbHZVcDFZdVNickZ5dktPNE4?oc=5",
+      "source": "Cubanos por el Mundo",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T16:50:48Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
+      "id": "rss-19a085922c36",
+      "title": "Cuba’s Castro makes first address since US attack",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2027-01-01T15:30:23Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
     {
       "id": "rss-bb5195a10d62",
       "title": "From Havana: Cuba on edge amid fears of another US attack",
@@ -11,6 +53,21 @@
       "timestamp_utc": "2027-01-01T08:12:45Z",
       "language": "English",
       "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
+      "id": "rss-c0dc466e4a88",
+      "title": "Trump Orders Strike on Havana Shipyard, Citing Attack Drones; Cuba Cuts Diplomatic Ties - immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ3ZzcUdjeFVyaTlGa25jV1NTZ2RvSGYyMTlQLXN2YmRKWUZiV0UyQ2luQ01KREhTaFRObjRfVE1rNEpVQTF5NGJpeWg2T1VYQ09TOWNNNEJuRThGZVRLc3djVlFncVN2ZnVwVTBiRnlLOVkwdWQ1ZVVTZEtUemxZcXpWbTRGN2gwT2F4Zm44NDJ3aGhYY0d0dQ?oc=5",
+      "source": "immigration-analytics.com",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T06:54:07Z",
+      "language": "English",
+      "category": "diplomatic",
       "location_name": "Havana (Citywide / Unspecified)",
       "coordinates": [
         -82.3666,
@@ -603,6 +660,18 @@
       ]
     },
     {
+      "id": "rss-3dabbd7fa26d",
+      "title": "Restrictions Over Eastern Cuban Airspace Extended",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EamIxLWpoa2plMlAwTjNmNE5HdU5uS3poNWhGVTVtNXp1eUpPNUZIOVQxZTFtdE1oQ25HejdqM2Zlb0FmU0ktbDBNS3RUODFhdDV3U2JTaFh5aEVRcXpvYXdFSmtuR1hwWHFSSmxIYVNYa0FFbk5LQkpDeE5tQQ?oc=5",
+      "source": "AVweb",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-30T18:16:57Z",
+      "language": "English",
+      "category": "airspace",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
       "id": "rss-7d0a6b4d1f17",
       "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
       "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
@@ -712,78 +781,6 @@
       "category": "strike",
       "location_name": null,
       "coordinates": null
-    },
-    {
-      "id": "rss-c4fbd0f1b0f5",
-      "title": "New Mexico Republicans Back Trump's Strike on Havana Shipyard as State's All-Democratic Delegation Cites War Powers",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOFZiNjBLRGRIQXlxZ1NTYkFReXlrcU5melFiTzI1Z19oTDQzRGhvYzl2UnJKa0Z6NHJGd0tlLW0wZEhTWnZoa0NITkc3MnU0VTNLcG1WZ1M3bmQ4TTZoTTdNcWFSTGhkNVlCTGtzRnRFN0NVY0dEajJMZWJERUNtb2hmRjhPYW5tVG1UQUhGckgtbDBEZ0xXUkdSVjc3VUVYV01wYjU3Z2U2bGNyak1KN0RrdTE2cVFvaTNIT0FNTm9vQVpmXzZiMTB5MTAtdmM?oc=5",
-      "source": "2nd Life Media Alamogordo Town News",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T13:31:33Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
-    },
-    {
-      "id": "rss-c5f6e1a2834b",
-      "title": "Pope Leo calls for US-Cuba dialogue after Havana shipyard attack",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEdjc2M3dUZnRG5pc3Z6a2VfR0puaEZOVlVWTkpaYzRBWDdyVWpmX0J6a3huMEhKbXBmQzZTTnlFc3lSa2E4WTlHdXVMSTNfMUJmVk1mNnBTRGFxREl4SFhnSEY5ZmhVbVZuSjJsazc2SHkyeHViUUNNTTdySTZFMUV3OTFQRDVQaUc3NDFxRXdNWU5DVmkzdDlXXzdiRUo1bWI4eQ?oc=5",
-      "source": "dukagjini.com",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T13:20:32Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
-    },
-    {
-      "id": "rss-6df9be328741",
-      "title": "Video | US Strikes Cuba | Cuba: Satellite Images Show Damage At Havana Shipyard After US Airstrikes",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQUFOenQ5ODh1NUxHWHlyc1Z2RTFvSWx2TFF4OUhDcEdENmlRNk5YZGpfQTNvU1UwZ0pWTVlpdThiWUNLcTlpWTg3ekZCaE00SDBEdm5qTVptSEZUTnNYeTdOUFc4OGFtWHFLMnYxaE9vR3U2VVFhbzJ5cnNFX0pqWU45V2huNTJ5clBKWVhhWjNxZmpZdl9RY19GdmxxemxqRzhHb0NqZHNWU2dpbERqdTdEcXBuNHhrMjRhdFNPZU0?oc=5",
-      "source": "NDTV",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T13:18:11Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
-    },
-    {
-      "id": "rss-166125332142",
-      "title": "US eases Cuba airspace curbs after strikes; eastern ban stays",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNXVmaDZndEJRaEdIQkhQRTB1YWdqRmtURWNOTUpyUjVPWXBPVjBuWjFpTWI1NXl2RGpPc3pJemhlc2JkQ2U3b29hZ2dQNXhJckFRWE85UGQ1MDJKM2hzZ2tVNU5TSElCYzhOLUlxeWFaVGd1M0lqbHdLdDdUdHdaZTVtRjhKU1FkaUlMYUwzN2tKNG93WkVCY0E0YXZRT0tMVnJzUktpX245eEl1QzVkSndzMA?oc=5",
-      "source": "NewsBytes",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T13:14:25Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-98edd940b2f6",
-      "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
-      "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
-      "source": "The Guardian",
-      "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-30T13:02:45Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
     }
   ]
 }
