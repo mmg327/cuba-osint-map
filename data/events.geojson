@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2027-01-01T23:24:37Z",
+  "generated_utc": "2027-01-02T03:38:28Z",
   "features": [
     {
       "type": "Feature",
@@ -747,40 +747,6 @@
         "coordinates": [
           -82.37181,
           23.10206
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-a09757a957c6",
-      "properties": {
-        "id": "rss-a09757a957c6",
-        "title": "Why Guantanamo Bay matters after U.S. military strikes on Cuba - Corpus Christi Caller-Times",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-30T16:42:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Naval Station Guantánamo Bay",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Corpus Christi Caller-Times matched to Naval Station Guantánamo Bay. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Corpus Christi Caller-Times",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU3BGV2ltNEZqSDEyRGRNVklhLWo2WHNoUHhqZ3cyNVJTTzFRRWxpdk02cTZ1ZWlaSjEyTU55S1VsLXhPUHZzS0gzd3E2YTgxOEliaVFUMVAzYnJMUy0zNldwZmx2Z1BvYlFGS1QyMTBOY2JMdEJSMFFqeGdDcmFGV1RDZ1JJNkdZZG12cG41VmlxWHNRU0pYUnFEQzVNN2QyNXloTk53bjhsZTU2VTluY2pIWGYxcWNQU3N3UjBR?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.09589,
-          19.88855
         ]
       }
     },

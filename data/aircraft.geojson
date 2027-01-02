@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2027-01-01T23:24:37Z",
+  "generated_utc": "2027-01-02T03:38:28Z",
   "source": "opendata.adsb.fi/api/v2/mil",
   "features": [
     {
@@ -13,20 +13,20 @@
         "aircraft_type": "B762",
         "description": "Boeing KC-46A Pegasus",
         "registration": "21-46088",
-        "altitude_ft": 26000,
-        "altitude_display": "26,000 ft",
-        "groundspeed_kt": 448.5,
-        "track": 147.2,
+        "altitude_ft": 27000,
+        "altitude_display": "27,000 ft",
+        "groundspeed_kt": 524.8,
+        "track": 138.3,
         "squawk": "6254",
         "category": "A5",
-        "timestamp_utc": "2027-01-01T23:24:37Z",
+        "timestamp_utc": "2027-01-02T03:38:28Z",
         "tracking_url": "https://globe.adsb.fi/?icao=ae63c4"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.72151,
-          29.4071
+          -78.79944,
+          26.1969
         ]
       }
     }

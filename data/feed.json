@@ -1,7 +1,43 @@
 {
-  "generated_utc": "2027-01-01T23:24:37Z",
+  "generated_utc": "2027-01-02T03:38:28Z",
   "count": 60,
   "items": [
+    {
+      "id": "gdelt-211e7a4b4c2e",
+      "title": "Trump Five Demands to Cuba Amid Potential Military Action",
+      "url": "https://www.cubaheadlines.com/articles/349942",
+      "source": "cubaheadlines.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2027-01-02T03:30:00Z",
+      "language": "English",
+      "category": "posture",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "gdelt-4e47ca7f697a",
+      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+      "url": "https://www.kcci.com/article/us-intel-agencies-brief-congress-on-cuba/74827906",
+      "source": "kcci.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2027-01-02T03:30:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "gdelt-1ed09e5f6dd6",
+      "title": "US Cuba Attack : ಕ್ಯೂಬಾ ಮೇಲಿನ ದಾಳಿ ಅಪರಾಧ ಜಾಗತಿಕ ಶಾಂತಿಗೆ ಟ್ರಂಪ್‌ ಕಂಟಕ",
+      "url": "https://www.prajavani.net/op-ed/editorial/us-airstrike-on-cuba-donald-trump-global-peace-threat-4502351",
+      "source": "prajavani.net",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2027-01-02T03:30:00Z",
+      "language": "Kannada",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
     {
       "id": "rss-e9a494d3cf7e",
       "title": "US Strike Devastates Havana Shipyard as Cubans Demand Change",
@@ -144,18 +180,6 @@
       ]
     },
     {
-      "id": "rss-670459ca15c6",
-      "title": "Before the US strike, Cuba’s tourism industry was already in free fall",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMEFkRXotUEZTR0s5SjgyeWpDbHRKNlZKSDNhTkk5a25JaW56MmUtLWhtd25ob2dnUV9ZUFh1QkJycEpLaGxhS3VIYWRVT3ByX2hzckdPV3hMLXJDbWtfTW02Vmd5WEhHRms1U2o1eEdsajdjX0pqNkhBSXdsRDZWWDhUNERJblBBRm82Z0JwQXYtZmswYjkxZkdrQ3VRODZ4ajFvcS1ySWhxTUh5NmNLdmc0M3dTU21MSkFrTXJYY2NJeVNDLXF4c2dTQUNVOWxMQ3JsRnZEZHVleEo5UmZrbU5MSlI0Zw?oc=5",
-      "source": "The Australian",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T03:27:32Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
       "id": "rss-56bb9b0e18e1",
       "title": "Betting on the Cuba strike: What we know",
       "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
@@ -181,6 +205,18 @@
         -82.3666,
         23.1136
       ]
+    },
+    {
+      "id": "rss-3b061cc11d7c",
+      "title": "Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRWdBd2hJYXV2NGYzQVY1d1VjblFCUm02aEszOWhYekVvdXpTUHVTUmJRbFFHYzlFc2pKMl9WMW5LV2pmVzM5T0lFYzJ1aEpoTDdRc0pEOVpTU0FxNFF1UnJpb0lYSDNMZ2p5NUFlS3dPUTI3SkNFWFpWRU1uUFhma0duWjFYaVVfUVhhTXlpUC14NUdtWWdMRHNvWEFHNTZSWlFtazY1UWdYLVlzT1VEaUFXWQ?oc=5",
+      "source": "WSJ",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T00:00:00Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
     },
     {
       "id": "rss-a1dc06181b17",
@@ -344,8 +380,8 @@
     {
       "id": "rss-1b7aa96771ae",
       "title": "US strikes Cuba: Reactions divided in Wisconsin over military action",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRlo2U19RSUpka2k4VXpDNTByV05yMXRmUHVBbzc2RWJZQW5iblVLeFN6Z0ZhT0huUHNSTFJZQXVPb3ZuckI2V0xZckhmRVE0V2J4Nmw1djFxN19tTmFjQ1piai1fNVUyU21mYU5NTVR6SWE1TTk5cEJLYUNHNGU2SmJFeEdpcmREVU1jZzBZMlNzTmNENjNFMg?oc=5",
-      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcUU2ckwyZDJINGJwcWtoWnBldWRFV2VuMGp4MEpSMGMtbjNZcVZaT2dXM1VGNmtfeXZRWVRDOXlWRFg2d194MFp4S2Jlb0NsLS0xbWlST3BUN3hTd2s3TGUwS2tqaWhhODlycFJXUHI3cEFwM3M0bnNkSFQxbWJHWDJualFEaWctUGMxeFh6em9RRE5RUEN0RdIBngFBVV95cUxQLVBKYXlHNjFRLVB3YWZ3dkJscTktZm5tT2VjQWhQc1pQQjdIVEQyX0lBdGFxQThzU2JWeGtHQ0FNc3hKTjhPeDloVlFKX0lXMmtBdm5UeHZLTVBpSnJDMHRRZGJ6ZGhFRGtZNDdEWGlBcmJPVGpLekEwOUJJemVIS0ZxVS1nTzRyWUFNZDhFVG5YbDRiOUxXanhnQzlKUQ?oc=5",
+      "source": "FOX6 News Milwaukee",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-31T14:54:10Z",
       "language": "English",
@@ -751,45 +787,6 @@
       "category": "strike",
       "location_name": null,
       "coordinates": null
-    },
-    {
-      "id": "rss-dad3d07deb08",
-      "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-30T16:57:55Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-5379d21fbd85",
-      "title": "Birmingham Protest Demands End to US Cuba Military Action",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORi1oLUZyTzNVZzh6cjU5R3JONlVMckgyNUtQYXVqWjZNaVN4ckNoRl96VHdCRFBhaXRUWE4zckh3X2Z5STR2Tmx2SVl3bTkzWUkzZDNOeHlRTmF3YV9mY3VDVVd6amtKTUpReHNJdmJhWEVJSG1OeHdldm04OHZVS0VXXzliVkp1NFlYWHRRa3lQOUhHWjU1dlBsQ0c2eXVqYmVjbEI0M1hUUUNtOWNiVEN1a0pNZw?oc=5",
-      "source": "Hoodline",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T16:53:43Z",
-      "language": "English",
-      "category": "posture",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-a09757a957c6",
-      "title": "Why Guantanamo Bay matters after U.S. military strikes on Cuba - Corpus Christi Caller-Times",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU3BGV2ltNEZqSDEyRGRNVklhLWo2WHNoUHhqZ3cyNVJTTzFRRWxpdk02cTZ1ZWlaSjEyTU55S1VsLXhPUHZzS0gzd3E2YTgxOEliaVFUMVAzYnJMUy0zNldwZmx2Z1BvYlFGS1QyMTBOY2JMdEJSMFFqeGdDcmFGV1RDZ1JJNkdZZG12cG41VmlxWHNRU0pYUnFEQzVNN2QyNXloTk53bjhsZTU2VTluY2pIWGYxcWNQU3N3UjBR?oc=5",
-      "source": "Corpus Christi Caller-Times",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T16:42:00Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": "Naval Station Guantánamo Bay",
-      "coordinates": [
-        -75.097,
-        19.9065
-      ]
     }
   ]
 }
