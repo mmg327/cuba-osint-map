@@ -1,32 +1,32 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2027-01-02T03:38:28Z",
+  "generated_utc": "2027-01-02T11:13:28Z",
   "source": "opendata.adsb.fi/api/v2/mil",
   "features": [
     {
       "type": "Feature",
-      "id": "adsb-ae63c4",
+      "id": "adsb-ae04c5",
       "properties": {
-        "id": "adsb-ae63c4",
-        "hex": "ae63c4",
-        "callsign": "SHELL20",
-        "aircraft_type": "B762",
-        "description": "Boeing KC-46A Pegasus",
-        "registration": "21-46088",
-        "altitude_ft": 27000,
-        "altitude_display": "27,000 ft",
-        "groundspeed_kt": 524.8,
-        "track": 138.3,
-        "squawk": "6254",
-        "category": "A5",
-        "timestamp_utc": "2027-01-02T03:38:28Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=ae63c4"
+        "id": "adsb-ae04c5",
+        "hex": "ae04c5",
+        "callsign": "59-1476",
+        "aircraft_type": "K35R",
+        "description": "BOEING KC-135R/T Stratotanker",
+        "registration": "59-1476",
+        "altitude_ft": 1400,
+        "altitude_display": "1,400 ft",
+        "groundspeed_kt": 214.0,
+        "track": 38.0,
+        "squawk": "7453",
+        "category": "",
+        "timestamp_utc": "2027-01-02T11:13:28Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=ae04c5"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.79944,
-          26.1969
+          -82.60432,
+          27.75487
         ]
       }
     }

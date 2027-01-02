@@ -1,7 +1,37 @@
 {
-  "generated_utc": "2027-01-02T03:38:28Z",
+  "generated_utc": "2027-01-02T11:13:28Z",
   "count": 60,
   "items": [
+    {
+      "id": "rss-c0dc466e4a88",
+      "title": "Trump Orders Strike on Havana Shipyard, Citing Attack Drones; Cuba Cuts Diplomatic Ties - immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ3ZzcUdjeFVyaTlGa25jV1NTZ2RvSGYyMTlQLXN2YmRKWUZiV0UyQ2luQ01KREhTaFRObjRfVE1rNEpVQTF5NGJpeWg2T1VYQ09TOWNNNEJuRThGZVRLc3djVlFncVN2ZnVwVTBiRnlLOVkwdWQ1ZVVTZEtUemxZcXpWbTRGN2gwT2F4Zm44NDJ3aGhYY0d0dQ?oc=5",
+      "source": "immigration-analytics.com",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T10:24:01Z",
+      "language": "English",
+      "category": "diplomatic",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
+    {
+      "id": "rss-3675866a2fb0",
+      "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSFBsT1c1Y1o3VmY5MHpGbzBPSjU4amVVVGEzQ0pqRGVYTVAxQkpMczNJdm8wcWFvV0VjRWl5RnY5TW14V0Nza3lpTjVVME9fa1JfbGR1SVl0VzRvSGhJTkpwYXlrUXRDRGpmLXBRNGt5UGZWdFFNSmlJY2lRYzRzZzI3YjJWaDBqODFYbi1QMTNEek5mMTUzZVNZVnpjRWF5RXVHV2Q2dERZaWh5Zjc4c3dGUUd6bWszTjd0MU82OVRnbUMwQktLb0RVUE82QdIBzgFBVV95cUxQUUlqVTB4Z2ZPaGlpWC13VW42RldRZkpabTZuSHNlOHlYc3J3aTlCWE10dTJPYlhGWHpXN00zVk42UjlRanMxZ1ZsOG8ybmlxVlRDTEloRDFqMmR2bzRsaUQzd0hqTDh5eHlkcGQ5ZnltMUhZbWplNjkySVdjYVJUbWZVdk9tVTdBcjF2QXFvcWJTMncydkhwSi1FWjhldDhXRHRHU0Q0R25vQm9rSUItdFEtR2Zra3NNMjBTdHFQRmFES0h4MHBsUE1QVFYzUQ?oc=5",
+      "source": "South China Morning Post",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T03:55:26Z",
+      "language": "English",
+      "category": "strike",
+      "location_name": "Havana (Citywide / Unspecified)",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ]
+    },
     {
       "id": "gdelt-211e7a4b4c2e",
       "title": "Trump Five Demands to Cuba Amid Potential Military Action",
@@ -34,6 +64,18 @@
       "feed": "GDELT Doc API",
       "timestamp_utc": "2027-01-02T03:30:00Z",
       "language": "Kannada",
+      "category": "strike",
+      "location_name": null,
+      "coordinates": null
+    },
+    {
+      "id": "rss-80b7f72cba5c",
+      "title": "[Weekly News Roundup] December 26–January 1…President's 50 trillion won livelihood project, 1 trillion dollar exports, Cuba airstrike, and more",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zNllsVG82SzRwREpObElpUTlDV0JEUzlWNnBRR3BmTEx0UVJ5LU1MUnBId3FEa3VyTW0yVEJhVmxTZEhXX1ZURHpZQUw0U0NjbmxSUTJ2eFVObHB0ZHQta2hR?oc=5",
+      "source": "재경일보",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T22:45:00Z",
+      "language": "English",
       "category": "strike",
       "location_name": null,
       "coordinates": null
@@ -95,10 +137,10 @@
     {
       "id": "rss-184635e3eddb",
       "title": "Inside the Havana shipyard targeted by US strikes",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaS3Z6N29FS2VoNFlVcXkwV1RuTThCZGE5QU41T2xKYnJFOXNrUGRBandBSGM0Yl9Qc2l4VkZPQ3VjenZFS2JTNDNhbXk5dlNJbTgxVlk2SlNvc3M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Oc2t3cC1KSFpHdUVDRDlvV3lRNmg1cDRUMVBJcThGdjVRSTljUl9jNkZMUFc2M0d2UlJYTHVMMENJZGNteFZmdmI2YTgtVUNCVzN0eW5ycFI?oc=5",
       "source": "BBC",
       "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T17:13:48Z",
+      "timestamp_utc": "2027-01-01T17:12:38Z",
       "language": "English",
       "category": "strike",
       "location_name": "Havana (Citywide / Unspecified)",
@@ -165,21 +207,6 @@
       ]
     },
     {
-      "id": "rss-c0dc466e4a88",
-      "title": "Trump Orders Strike on Havana Shipyard, Citing Attack Drones; Cuba Cuts Diplomatic Ties - immigration-analytics.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ3ZzcUdjeFVyaTlGa25jV1NTZ2RvSGYyMTlQLXN2YmRKWUZiV0UyQ2luQ01KREhTaFRObjRfVE1rNEpVQTF5NGJpeWg2T1VYQ09TOWNNNEJuRThGZVRLc3djVlFncVN2ZnVwVTBiRnlLOVkwdWQ1ZVVTZEtUemxZcXpWbTRGN2gwT2F4Zm44NDJ3aGhYY0d0dQ?oc=5",
-      "source": "immigration-analytics.com",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T06:54:07Z",
-      "language": "English",
-      "category": "diplomatic",
-      "location_name": "Havana (Citywide / Unspecified)",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ]
-    },
-    {
       "id": "rss-56bb9b0e18e1",
       "title": "Betting on the Cuba strike: What we know",
       "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
@@ -194,8 +221,8 @@
     {
       "id": "rss-954b8dd383ec",
       "title": "U.S. launches predawn airstrikes on Havana shipyard",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FLS11bXNsbTZUTTdLS0ppSU81a1U3RS13ckxoSkhSV245OG8xZ0JBa2pPRWwyZmZsV0FQamc4ZHhNZFBDM1ZoVzd1WWtYTm9jX1cxdGVyWW84X1NSeWM5QVVZTnp4UdIBa0FVX3lxTE01MEt2WEdEN3FvaDhDSWpDYWI1a3p2dU02UEtVa3RqODNremZUcDczLVBUOHB6VFlyeVBqcW5IdENBZ2FIdlhNbmwtY01YNm0zR3ppN1o1MTRCMmpRbTA5YmIwc1c2bU43Umg0?oc=5",
-      "source": "FOX 35 Orlando",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wX216b2RQdlZhMVdLZkM0TXViT1RzSWhJYkg4TGk0Wlk2NFQ0dFJWZkI5NFNYSEdkNTJMb3lrY25LS0p3bU8wUXVFMkpJUFlKaHlfdkZoT2c3QVnSAWBBVV95cUxNSU1TQ2hsWlZheWpZTGZkNVZUTGdXNlVMZmVaaldOdmlfVXZJNU1tREdTRWEtMmxmal94Y0Nack41TktIa0N5dHhiTTMwXzZnYXBMc1loa295ZG0yZ1F3d08?oc=5",
+      "source": "FOX 51 Gainesville",
       "feed": "Google News RSS",
       "timestamp_utc": "2027-01-01T00:18:56Z",
       "language": "English",
@@ -380,8 +407,8 @@
     {
       "id": "rss-1b7aa96771ae",
       "title": "US strikes Cuba: Reactions divided in Wisconsin over military action",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcUU2ckwyZDJINGJwcWtoWnBldWRFV2VuMGp4MEpSMGMtbjNZcVZaT2dXM1VGNmtfeXZRWVRDOXlWRFg2d194MFp4S2Jlb0NsLS0xbWlST3BUN3hTd2s3TGUwS2tqaWhhODlycFJXUHI3cEFwM3M0bnNkSFQxbWJHWDJualFEaWctUGMxeFh6em9RRE5RUEN0RdIBngFBVV95cUxQLVBKYXlHNjFRLVB3YWZ3dkJscTktZm5tT2VjQWhQc1pQQjdIVEQyX0lBdGFxQThzU2JWeGtHQ0FNc3hKTjhPeDloVlFKX0lXMmtBdm5UeHZLTVBpSnJDMHRRZGJ6ZGhFRGtZNDdEWGlBcmJPVGpLekEwOUJJemVIS0ZxVS1nTzRyWUFNZDhFVG5YbDRiOUxXanhnQzlKUQ?oc=5",
-      "source": "FOX6 News Milwaukee",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRlo2U19RSUpka2k4VXpDNTByV05yMXRmUHVBbzc2RWJZQW5iblVLeFN6Z0ZhT0huUHNSTFJZQXVPb3ZuckI2V0xZckhmRVE0V2J4Nmw1djFxN19tTmFjQ1piai1fNVUyU21mYU5NTVR6SWE1TTk5cEJLYUNHNGU2SmJFeEdpcmREVU1jZzBZMlNzTmNENjNFMg?oc=5",
+      "source": "Yahoo",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-31T14:54:10Z",
       "language": "English",
@@ -763,30 +790,6 @@
         -82.3666,
         23.1136
       ]
-    },
-    {
-      "id": "rss-3dabbd7fa26d",
-      "title": "Restrictions Over Eastern Cuban Airspace Extended",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EamIxLWpoa2plMlAwTjNmNE5HdU5uS3poNWhGVTVtNXp1eUpPNUZIOVQxZTFtdE1oQ25HejdqM2Zlb0FmU0ktbDBNS3RUODFhdDV3U2JTaFh5aEVRcXpvYXdFSmtuR1hwWHFSSmxIYVNYa0FFbk5LQkpDeE5tQQ?oc=5",
-      "source": "AVweb",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T18:16:57Z",
-      "language": "English",
-      "category": "airspace",
-      "location_name": null,
-      "coordinates": null
-    },
-    {
-      "id": "rss-7d0a6b4d1f17",
-      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian",
-      "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-30T17:17:26Z",
-      "language": "English",
-      "category": "strike",
-      "location_name": null,
-      "coordinates": null
     }
   ]
 }

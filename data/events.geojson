@@ -1,7 +1,75 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2027-01-02T03:38:28Z",
+  "generated_utc": "2027-01-02T11:13:28Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-c0dc466e4a88",
+      "properties": {
+        "id": "rss-c0dc466e4a88",
+        "title": "Trump Orders Strike on Havana Shipyard, Citing Attack Drones; Cuba Cuts Diplomatic Ties - immigration-analytics.com",
+        "category": "diplomatic",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T10:24:01Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from immigration-analytics.com matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "immigration-analytics.com",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ3ZzcUdjeFVyaTlGa25jV1NTZ2RvSGYyMTlQLXN2YmRKWUZiV0UyQ2luQ01KREhTaFRObjRfVE1rNEpVQTF5NGJpeWg2T1VYQ09TOWNNNEJuRThGZVRLc3djVlFncVN2ZnVwVTBiRnlLOVkwdWQ1ZVVTZEtUemxZcXpWbTRGN2gwT2F4Zm44NDJ3aGhYY0d0dQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.38552,
+          23.11162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-3675866a2fb0",
+      "properties": {
+        "id": "rss-3675866a2fb0",
+        "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T03:55:26Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana (Citywide / Unspecified)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from South China Morning Post matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSFBsT1c1Y1o3VmY5MHpGbzBPSjU4amVVVGEzQ0pqRGVYTVAxQkpMczNJdm8wcWFvV0VjRWl5RnY5TW14V0Nza3lpTjVVME9fa1JfbGR1SVl0VzRvSGhJTkpwYXlrUXRDRGpmLXBRNGt5UGZWdFFNSmlJY2lRYzRzZzI3YjJWaDBqODFYbi1QMTNEek5mMTUzZVNZVnpjRWF5RXVHV2Q2dERZaWh5Zjc4c3dGUUd6bWszTjd0MU82OVRnbUMwQktLb0RVUE82QdIBzgFBVV95cUxQUUlqVTB4Z2ZPaGlpWC13VW42RldRZkpabTZuSHNlOHlYc3J3aTlCWE10dTJPYlhGWHpXN00zVk42UjlRanMxZ1ZsOG8ybmlxVlRDTEloRDFqMmR2bzRsaUQzd0hqTDh5eHlkcGQ5ZnltMUhZbWplNjkySVdjYVJUbWZVdk9tVTdBcjF2QXFvcWJTMncydkhwSi1FWjhldDhXRHRHU0Q0R25vQm9rSUItdFEtR2Zra3NNMjBTdHFQRmFES0h4MHBsUE1QVFYzUQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3822,
+          23.10465
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-e9a494d3cf7e",
@@ -79,7 +147,7 @@
         "category": "strike",
         "verification": "automated_osint",
         "is_curated": false,
-        "timestamp_utc": "2027-01-01T17:13:48Z",
+        "timestamp_utc": "2027-01-01T17:12:38Z",
         "local_time_note": "Auto-ingested via Google News RSS",
         "location_name": "Havana (Citywide / Unspecified)",
         "precision": "gazetteer_match",
@@ -92,7 +160,7 @@
         "sources": [
           {
             "name": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaS3Z6N29FS2VoNFlVcXkwV1RuTThCZGE5QU41T2xKYnJFOXNrUGRBandBSGM0Yl9Qc2l4VkZPQ3VjenZFS2JTNDNhbXk5dlNJbTgxVlk2SlNvc3M?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Oc2t3cC1KSFpHdUVDRDlvV3lRNmg1cDRUMVBJcThGdjVRSTljUl9jNkZMUFc2M0d2UlJYTHVMMENJZGNteFZmdmI2YTgtVUNCVzN0eW5ycFI?oc=5"
           }
         ]
       },
@@ -208,40 +276,6 @@
     },
     {
       "type": "Feature",
-      "id": "rss-c0dc466e4a88",
-      "properties": {
-        "id": "rss-c0dc466e4a88",
-        "title": "Trump Orders Strike on Havana Shipyard, Citing Attack Drones; Cuba Cuts Diplomatic Ties - immigration-analytics.com",
-        "category": "diplomatic",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T06:54:07Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana (Citywide / Unspecified)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from immigration-analytics.com matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "immigration-analytics.com",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ3ZzcUdjeFVyaTlGa25jV1NTZ2RvSGYyMTlQLXN2YmRKWUZiV0UyQ2luQ01KREhTaFRObjRfVE1rNEpVQTF5NGJpeWg2T1VYQ09TOWNNNEJuRThGZVRLc3djVlFncVN2ZnVwVTBiRnlLOVkwdWQ1ZVVTZEtUemxZcXpWbTRGN2gwT2F4Zm44NDJ3aGhYY0d0dQ?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.38552,
-          23.11162
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "rss-954b8dd383ec",
       "properties": {
         "id": "rss-954b8dd383ec",
@@ -256,13 +290,13 @@
         "actors": [
           "Automated OSINT Ingestion (Unverified)"
         ],
-        "summary": "Automated news/OSINT dispatch from FOX 35 Orlando matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
+        "summary": "Automated news/OSINT dispatch from FOX 51 Gainesville matched to Havana (Citywide / Unspecified). Verify independently via the linked primary source.",
         "counter_claim": "Automated feed item — independent geolocation pending.",
         "casualties": null,
         "sources": [
           {
-            "name": "FOX 35 Orlando",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FLS11bXNsbTZUTTdLS0ppSU81a1U3RS13ckxoSkhSV245OG8xZ0JBa2pPRWwyZmZsV0FQamc4ZHhNZFBDM1ZoVzd1WWtYTm9jX1cxdGVyWW84X1NSeWM5QVVZTnp4UdIBa0FVX3lxTE01MEt2WEdEN3FvaDhDSWpDYWI1a3p2dU02UEtVa3RqODNremZUcDczLVBUOHB6VFlyeVBqcW5IdENBZ2FIdlhNbmwtY01YNm0zR3ppN1o1MTRCMmpRbTA5YmIwc1c2bU43Umg0?oc=5"
+            "name": "FOX 51 Gainesville",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wX216b2RQdlZhMVdLZkM0TXViT1RzSWhJYkg4TGk0Wlk2NFQ0dFJWZkI5NFNYSEdkNTJMb3lrY25LS0p3bU8wUXVFMkpJUFlKaHlfdkZoT2c3QVnSAWBBVV95cUxNSU1TQ2hsWlZheWpZTGZkNVZUTGdXNlVMZmVaaldOdmlfVXZJNU1tREdTRWEtMmxmal94Y0Nack41TktIa0N5dHhiTTMwXzZnYXBMc1loa295ZG0yZ1F3d08?oc=5"
           }
         ]
       },
